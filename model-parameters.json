@@ -9307,6 +9307,7 @@
     "supports_embedding_image_input": true,
     "supports_image_input": true,
     "provider": "bedrock",
+    "is_deprecated": true,
     "max_tokens": 77
   },
   "us.twelvelabs.marengo-embed-2-7-v1:0": {
@@ -9320,6 +9321,7 @@
     "supports_embedding_image_input": true,
     "supports_image_input": true,
     "provider": "bedrock",
+    "is_deprecated": true,
     "max_tokens": 77
   },
   "eu.twelvelabs.marengo-embed-2-7-v1:0": {
@@ -9333,6 +9335,7 @@
     "supports_embedding_image_input": true,
     "supports_image_input": true,
     "provider": "bedrock",
+    "is_deprecated": true,
     "max_tokens": 77
   },
   "twelvelabs.pegasus-1-2-v1:0": {
@@ -10337,6 +10340,9 @@
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
     "source": "https://aws.amazon.com/bedrock/pricing/",
+    "is_deprecated": true,
+    "deprecation_date": "2026-02-19",
+    "deprecation_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
     "max_tokens": 8192,
     "model_parameters": [
       {
@@ -11281,6 +11287,9 @@
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
     "source": "https://aws.amazon.com/bedrock/pricing/",
+    "is_deprecated": true,
+    "deprecation_date": "2026-11-13",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "max_tokens": 8192,
     "model_parameters": [
       {
@@ -11609,7 +11618,7 @@
   "anthropic.claude-3-haiku-20240307-v1:0": {
     "mode": "chat",
     "base_model": "claude-3-haiku",
-    "deprecation_date": "2026-09-10",
+    "deprecation_date": "2026-11-27",
     "max_input_tokens": 200000,
     "max_output_tokens": 4096,
     "max_tokens": 4096,
@@ -11644,6 +11653,7 @@
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "is_deprecated": true,
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -11758,6 +11768,9 @@
     "provider": "bedrock",
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
+    "is_deprecated": true,
+    "deprecation_date": "2026-01-05",
+    "deprecation_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
     "max_tokens": 4096,
     "model_parameters": [
       {
@@ -11963,7 +11976,7 @@
   "anthropic.claude-3-sonnet-20240229-v1:0": {
     "mode": "chat",
     "base_model": "claude-3-sonnet",
-    "deprecation_date": "2026-07-30",
+    "deprecation_date": "2026-11-27",
     "max_input_tokens": 200000,
     "max_output_tokens": 4096,
     "max_tokens": 4096,
@@ -11977,6 +11990,7 @@
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "is_deprecated": true,
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -17104,7 +17118,7 @@
   "apac.anthropic.claude-3-5-sonnet-20240620-v1:0": {
     "mode": "chat",
     "base_model": "claude-3-5-sonnet",
-    "deprecation_date": "2026-07-30",
+    "deprecation_date": "2026-11-13",
     "max_input_tokens": 200000,
     "max_output_tokens": 4096,
     "max_tokens": 4096,
@@ -17118,6 +17132,7 @@
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "is_deprecated": true,
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -17322,7 +17337,7 @@
   "apac.anthropic.claude-3-5-sonnet-20241022-v2:0": {
     "mode": "chat",
     "base_model": "claude-3-5-sonnet",
-    "deprecation_date": "2026-07-30",
+    "deprecation_date": "2026-11-13",
     "max_input_tokens": 200000,
     "max_output_tokens": 8192,
     "max_tokens": 8192,
@@ -17338,6 +17353,7 @@
     "provider": "bedrock",
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "is_deprecated": true,
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -17542,7 +17558,7 @@
   "apac.anthropic.claude-3-haiku-20240307-v1:0": {
     "mode": "chat",
     "base_model": "claude-3-haiku",
-    "deprecation_date": "2026-09-10",
+    "deprecation_date": "2026-11-13",
     "max_input_tokens": 200000,
     "max_output_tokens": 4096,
     "max_tokens": 4096,
@@ -17556,6 +17572,7 @@
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "is_deprecated": true,
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -17949,7 +17966,7 @@
   "apac.anthropic.claude-3-sonnet-20240229-v1:0": {
     "mode": "chat",
     "base_model": "claude-3-sonnet",
-    "deprecation_date": "2026-07-30",
+    "deprecation_date": "2026-11-13",
     "max_input_tokens": 200000,
     "max_output_tokens": 4096,
     "max_tokens": 4096,
@@ -17963,6 +17980,7 @@
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "is_deprecated": true,
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -20432,6 +20450,7 @@
     "prompt_cache_min_tokens": 1024,
     "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
     "provider": "azure",
+    "is_deprecated": true,
     "max_tokens": 64000,
     "model_parameters": [
       {
@@ -91932,6 +91951,9 @@
     "supports_vision": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
+    "is_deprecated": true,
+    "deprecation_date": "2026-11-13",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "max_tokens": 8192,
     "model_parameters": [
       {
@@ -96825,6 +96847,9 @@
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
     "source": "https://aws.amazon.com/bedrock/pricing/",
+    "is_deprecated": true,
+    "deprecation_date": "2026-02-19",
+    "deprecation_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
     "max_tokens": 8192,
     "model_parameters": [
       {
@@ -147684,6 +147709,9 @@
     "prompt_cache_min_tokens": 2048,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
+    "is_deprecated": true,
+    "deprecation_date": "2026-02-19",
+    "deprecation_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
     "max_tokens": 8192,
     "model_parameters": [
       {
@@ -148837,6 +148865,7 @@
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "is_deprecated": true,
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -149050,6 +149079,9 @@
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
     "supports_cache_point": false,
+    "is_deprecated": true,
+    "deprecation_date": "2026-01-05",
+    "deprecation_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
     "max_tokens": 4096,
     "model_parameters": [
       {
@@ -149255,7 +149287,7 @@
   "eu.anthropic.claude-3-sonnet-20240229-v1:0": {
     "mode": "chat",
     "base_model": "claude-3-sonnet",
-    "deprecation_date": "2026-07-30",
+    "deprecation_date": "2026-11-13",
     "max_input_tokens": 200000,
     "max_output_tokens": 4096,
     "max_tokens": 4096,
@@ -149269,6 +149301,7 @@
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "is_deprecated": true,
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -303506,14 +303539,14 @@
   "openrouter/qwen/qwen3-235b-a22b-thinking-2507": {
     "mode": "chat",
     "base_model": "qwen3-235b-a22b-thinking",
-    "provider": "openrouter",
     "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_reasoning": true,
     "source": "https://openrouter.ai/qwen/qwen3-235b-a22b-thinking-2507",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "provider": "openrouter",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -303713,7 +303746,9 @@
           "/v1/responses"
         ]
       }
-    ]
+    ],
+    "supports_parallel_function_calling": true,
+    "supports_system_messages": true
   },
   "openrouter/switchpoint/router": {
     "mode": "chat",
@@ -359231,6 +359266,7 @@
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "is_deprecated": true,
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -359445,6 +359481,9 @@
     "provider": "bedrock",
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
+    "is_deprecated": true,
+    "deprecation_date": "2026-01-05",
+    "deprecation_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
     "max_tokens": 4096,
     "model_parameters": [
       {
@@ -418891,9 +418930,12 @@
       "text",
       "image"
     ],
+    "deprecation_date": "2026-05-15",
+    "deprecation_source": "https://docs.x.ai/developers/migration/may-15-retirement",
     "max_input_tokens": 256000,
     "max_output_tokens": 256000,
     "source": "https://docs.x.ai/docs/models",
+    "successor_model": "xai/grok-build-0.1",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -418904,6 +418946,7 @@
     "supported_output_modalities": [
       "text"
     ],
+    "is_deprecated": true,
     "max_tokens": 256000,
     "model_parameters": [
       {
@@ -419339,9 +419382,12 @@
       "text",
       "image"
     ],
+    "deprecation_date": "2026-05-15",
+    "deprecation_source": "https://docs.x.ai/developers/migration/may-15-retirement",
     "max_input_tokens": 256000,
     "max_output_tokens": 256000,
     "source": "https://docs.x.ai/docs/models",
+    "successor_model": "xai/grok-build-0.1",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -419352,6 +419398,7 @@
     "supported_output_modalities": [
       "text"
     ],
+    "is_deprecated": true,
     "max_tokens": 256000,
     "model_parameters": [
       {
@@ -1010543,8 +1010590,6 @@
     "max_input_tokens": 63000,
     "max_output_tokens": 63000,
     "max_tokens": 63000,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
     "model_parameters": [
       {
         "id": "promptTools",
@@ -1010745,6 +1010790,8 @@
         ]
       }
     ],
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
     "source": "merged_from_llm_models_csv"
   },
   "openrouter/thudm/glm-4.1v-9b-thinking": {
@@ -1026980,6 +1027027,7 @@
     "max_tokens": 131072,
     "supports_response_schema": true,
     "supports_vision": true,
+    "supports_prompt_caching": true,
     "model_parameters": [
       {
         "id": "temperature",
@@ -1076406,6 +1076454,9 @@
     "supports_vision": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
+    "is_deprecated": true,
+    "deprecation_date": "2026-11-13",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "promptTools",
@@ -1157312,20 +1157363,20 @@
   "openrouter/nvidia/nemotron-3.5-content-safety": {
     "mode": "chat",
     "base_model": "nemotron-3.5-content-safety",
-    "provider": "openrouter",
     "max_input_tokens": 131072,
     "max_output_tokens": 117964,
     "max_tokens": 117964,
-    "supports_reasoning": true,
-    "supports_vision": true,
     "source": "https://openrouter.ai/api/v1/models",
     "supports_audio_input": false,
     "supports_function_calling": false,
     "supports_pdf_input": false,
     "supports_prompt_caching": false,
     "supports_tool_choice": false,
+    "supports_reasoning": true,
     "supports_response_schema": false,
+    "supports_vision": true,
     "supports_web_search": false,
+    "provider": "openrouter",
     "model_parameters": [
       {
         "id": "max_tokens",
@@ -1158297,10 +1158348,10 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_vision": true,
+    "supports_prompt_caching": false,
     "source": "https://openrouter.ai/api/v1/models",
     "supports_audio_input": false,
     "supports_pdf_input": false,
-    "supports_prompt_caching": false,
     "supports_web_search": false,
     "model_parameters": [
       {
@@ -1175923,6 +1175974,9 @@
     "mode": "chat",
     "base_model": "claude-3-7-sonnet",
     "provider": "bedrock_mantle",
+    "is_deprecated": true,
+    "deprecation_date": "2026-11-13",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_prompt_caching": true,
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "model_parameters": [
@@ -1175945,6 +1175999,9 @@
     "mode": "chat",
     "base_model": "claude-3-5-sonnet",
     "provider": "bedrock_mantle",
+    "is_deprecated": true,
+    "deprecation_date": "2026-07-30",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "model_parameters": [
       {
@@ -1175966,6 +1176023,9 @@
     "mode": "chat",
     "base_model": "claude-3-haiku",
     "provider": "bedrock_mantle",
+    "is_deprecated": true,
+    "deprecation_date": "2026-09-10",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_vision": true,
     "supports_audio_input": false,
     "supports_audio_output": false,
@@ -1176298,6 +1176358,9 @@
     "mode": "chat",
     "base_model": "claude-3-7-sonnet",
     "provider": "bedrock_mantle",
+    "is_deprecated": true,
+    "deprecation_date": "2026-11-13",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_prompt_caching": true,
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "model_parameters": [
@@ -1176320,6 +1176383,9 @@
     "mode": "chat",
     "base_model": "claude-3-5-sonnet",
     "provider": "bedrock_mantle",
+    "is_deprecated": true,
+    "deprecation_date": "2026-07-30",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "model_parameters": [
       {
@@ -1176341,6 +1176407,9 @@
     "mode": "chat",
     "base_model": "claude-3-haiku",
     "provider": "bedrock_mantle",
+    "is_deprecated": true,
+    "deprecation_date": "2026-09-10",
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_vision": true,
     "supports_audio_input": false,
     "supports_audio_output": false,
@@ -1177593,6 +1177662,7 @@
     "provider": "bedrock",
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "is_deprecated": true,
+    "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "model_parameters": [
       {
         "id": "max_tokens",
@@ -1243525,7 +1243595,8 @@
     "source": "https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "base_model": "claude-platform/claude-sonnet-4-5"
+    "base_model": "claude-platform/claude-sonnet-4-5",
+    "is_deprecated": true
   },
   "bedrock/claude_platform/claude-sonnet-4-6": {
     "supports_web_search": true,
@@ -1282899,7 +1282970,8 @@
     "supports_function_calling": true,
     "supports_reasoning": true,
     "provider": "huawei_maas",
-    "base_model": "glm-5.2"
+    "base_model": "glm-5.2",
+    "is_deprecated": true
   },
   "huawei_maas/deepseek-v4.1-flash-1017": {
     "max_input_tokens": 1000000,
@@ -1282939,7 +1283011,8 @@
     "supports_reasoning": true,
     "supports_vision": true,
     "provider": "huawei_maas",
-    "base_model": "deepseek-v4.1-flash"
+    "base_model": "deepseek-v4.1-flash",
+    "is_deprecated": true
   },
   "us-gov.openai.gpt-5.6-cyber": {
     "max_input_tokens": 922000,
@@ -1283111,6 +1283184,79 @@
     "supports_vision": true,
     "provider": "fireworks_ai",
     "base_model": "accounts/fireworks/routers/kimi-k3.1-pro-ultrafast"
+  },
+  "databricks/databricks-gemini-nano-banana-2-1": {
+    "max_input_tokens": 131072,
+    "max_output_tokens": 32768,
+    "metadata": {
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. Image output tokens are billed separately from text output tokens."
+    },
+    "mode": "chat",
+    "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": false,
+    "supports_prompt_caching": true,
+    "supports_vision": true,
+    "provider": "databricks",
+    "base_model": "gemini-nano-banana-2-1"
+  },
+  "databricks/system.ai.gemini-4-neon": {
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "metadata": {
+      "notes": "Databricks publishes no DBU rate for Gemini 4 Neon yet, so costs per token are the Google Vertex AI Global rates. Gemini 4 Neon on Databricks is available only through Unity Gateway with the model service name system.ai.gemini-4-neon."
+    },
+    "mode": "chat",
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "provider": "databricks",
+    "base_model": "system.ai.gemini-4-neon"
+  },
+  "databricks/databricks-kimi-k3-1-pro-fast": {
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "metadata": {
+      "notes": "Databricks publishes no rate for the Kimi K3.1 Pro Fast endpoint yet, so the rates are those of databricks-kimi-k3-1-pro, which serves the same model. Input/output cost per token is dbu cost * $0.070. Billing reads the per-token dollar fields; the '*_dbu_cost_per_token' fields are kept for reference."
+    },
+    "mode": "chat",
+    "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "token_count_framing": 100,
+    "provider": "databricks",
+    "base_model": "kimi-k3-1-pro-fast"
   },
   "openai/gpt-5.4-pro": {
     "max_tokens": 1000000,
@@ -1283695,14 +1283841,6 @@
   "openrouter/recraft/recraft-v4.1-flash-v2": {
     "provider": "openrouter",
     "base_model": "recraft-v4.1-flash-v2",
-    "mode": "image_generation",
-    "max_input_tokens": 65536,
-    "max_output_tokens": 58982,
-    "max_tokens": 58982
-  },
-  "openrouter/recraft/recraft-v4.1-flash-v2:free": {
-    "provider": "openrouter",
-    "base_model": "recraft-v4.1-flash-v2:free",
     "mode": "image_generation",
     "max_input_tokens": 65536,
     "max_output_tokens": 58982,
@@ -1284708,8 +1284846,8 @@
     "base_model": "nemotron-3.5-super-vl",
     "mode": "chat",
     "max_input_tokens": 1048576,
-    "max_output_tokens": 943718,
-    "max_tokens": 943718,
+    "max_output_tokens": 131072,
+    "max_tokens": 131072,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_reasoning": true,
@@ -1285625,19 +1285763,6 @@
     "supports_vision": true,
     "supports_audio_input": true
   },
-  "openrouter/inclusionai/ling-3.0-tiny": {
-    "provider": "openrouter",
-    "base_model": "ling-3.0-tiny",
-    "mode": "chat",
-    "max_input_tokens": 262144,
-    "max_output_tokens": 250000,
-    "max_tokens": 250000,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_reasoning": true,
-    "supports_response_schema": true,
-    "supports_prompt_caching": true
-  },
   "openrouter/qwen/qwen-image-3": {
     "provider": "openrouter",
     "base_model": "qwen-image-3",
@@ -1285876,19 +1286001,6 @@
     "max_tokens": 0,
     "supports_response_schema": true,
     "supports_vision": true
-  },
-  "openrouter/z-ai/glm-5.2:batch": {
-    "provider": "openrouter",
-    "base_model": "glm-5.2:batch",
-    "mode": "chat",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 943718,
-    "max_tokens": 943718,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_reasoning": true,
-    "supports_response_schema": true,
-    "supports_prompt_caching": true
   },
   "openrouter/sourceful/riverflow-v2.5-pro": {
     "provider": "openrouter",
@@ -1291814,6 +1291926,46 @@
     "supports_reasoning": true,
     "provider": "vertex_ai"
   },
+  "cloudflare/workers-ai/@cf/cloudflare/clairic-flash": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 65536,
+    "max_output_tokens": 65536,
+    "max_tokens": 65536,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": false,
+    "supports_response_schema": true,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/cloudflare/clairic-flash": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 65536,
+    "max_output_tokens": 65536,
+    "max_tokens": 65536,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": false,
+    "supports_response_schema": true,
+    "supports_reasoning": false,
+    "provider": "workers-ai"
+  },
   "cloudflare/workers-ai/@cf/thinkingmachines/inkling-2-small": {
     "base_model": "cloudflare/workers-ai/",
     "mode": "chat",
@@ -1291872,80 +1292024,6 @@
     ],
     "provider": "workers-ai"
   },
-  "cloudflare/workers-ai/@cf/daily-co/phonellm-mini-alpha-2": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 262140,
-    "max_output_tokens": 262140,
-    "max_tokens": 262140,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/daily-co/phonellm-mini-alpha-2": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 262140,
-    "max_output_tokens": 262140,
-    "max_tokens": 262140,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/cloudflare/clairic-flash": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 65536,
-    "max_output_tokens": 65536,
-    "max_tokens": 65536,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": false,
-    "supports_response_schema": true,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/cloudflare/clairic-flash": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 65536,
-    "max_output_tokens": 65536,
-    "max_tokens": 65536,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": false,
-    "supports_response_schema": true,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
   "cloudflare/workers-ai/@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
     "base_model": "cloudflare/workers-ai/",
     "mode": "chat",
@@ -1291998,6 +1292076,40 @@
       "high",
       "max"
     ],
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/daily-co/phonellm-mini-alpha-2": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 262140,
+    "max_output_tokens": 262140,
+    "max_tokens": 262140,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/daily-co/phonellm-mini-alpha-2": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 262140,
+    "max_output_tokens": 262140,
+    "max_tokens": 262140,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": false,
     "provider": "workers-ai"
   },
   "azure/cohere-embed-v-4-0": {
