@@ -214,12 +214,14 @@
   },
   "abliteration/abliterated-model-large": {
     "cache_read_input_token_cost": 3E-7,
+    "deprecation_date": "2026-12-24",
     "input_cost_per_token": 0.000003,
     "max_input_tokens": 1000000,
     "max_output_tokens": 999990,
     "mode": "chat",
     "output_cost_per_token": 0.000005,
     "source": "https://abliteration.ai/pricing",
+    "successor_model": "abliteration/abliterated-model-large-v2",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -7014,7 +7016,7 @@
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens_flex": 0.000025
   },
   "azure/gpt-astra-latest": {
-    "alias_of": "azure/gpt-6.2-astra",
+    "alias_of": "azure/gpt-6.3-astra",
     "base_model": "gpt-astra"
   },
   "azure/gpt-6-luna": {
@@ -14892,27 +14894,25 @@
   },
   "azure/tts-1": {
     "successor_model": "azure/gpt-4o-mini-tts",
-    "deprecation_date": "2026-12-15",
+    "deprecation_date": "2027-01-20",
     "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
     "input_cost_per_character": 0.000015,
     "mode": "audio_speech",
     "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
     "provider": "azure",
     "base_model": "tts-1",
-    "input_cost_per_token": 0.000015,
-    "is_deprecated": true
+    "input_cost_per_token": 0.000015
   },
   "azure/tts-1-hd": {
     "successor_model": "azure/gpt-4o-mini-tts",
-    "deprecation_date": "2026-12-15",
+    "deprecation_date": "2027-01-20",
     "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
     "input_cost_per_character": 0.000033,
     "mode": "audio_speech",
     "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
     "provider": "azure",
     "base_model": "tts-1-hd",
-    "input_cost_per_token": 0.00003,
-    "is_deprecated": true
+    "input_cost_per_token": 0.00003
   },
   "azure/us/gpt-4.1-2025-04-14": {
     "deprecation_date": "2027-04-14",
@@ -17399,6 +17399,8 @@
     "input_cost_per_token_batches": 3.6E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "mode": "chat",
@@ -17463,6 +17465,8 @@
     "input_cost_per_token": 6E-7,
     "input_cost_per_token_flex": 3E-7,
     "input_cost_per_token_priority": 0.00000105,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "mode": "chat",
@@ -17606,6 +17610,8 @@
     "input_cost_per_token_batches": 3.6E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "mode": "chat",
@@ -17742,6 +17748,8 @@
     "input_cost_per_token": 7.2E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -17886,6 +17894,8 @@
     "input_cost_per_token_batches": 3.6E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "mode": "chat",
@@ -18571,6 +18581,8 @@
     "input_cost_per_token_batches": 3.6E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "mode": "chat",
@@ -18892,6 +18904,8 @@
     "input_cost_per_token_batches": 3E-7,
     "input_cost_per_token_flex": 3E-7,
     "input_cost_per_token_priority": 0.00000105,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "mode": "chat",
@@ -19032,6 +19046,8 @@
     "input_cost_per_token_batches": 3E-7,
     "input_cost_per_token_flex": 3E-7,
     "input_cost_per_token_priority": 0.00000105,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "mode": "chat",
@@ -19762,6 +19778,8 @@
     "input_cost_per_token_batches": 3E-7,
     "input_cost_per_token_flex": 3E-7,
     "input_cost_per_token_priority": 0.00000105,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "mode": "chat",
@@ -40391,8 +40409,8 @@
   },
   "github_copilot/kimi-k3": {
     "cache_read_input_token_cost": 3E-7,
-    "deprecation_date": "2026-12-14",
-    "deprecation_source": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+    "deprecation_date": "2026-12-18",
+    "deprecation_source": "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
     "input_cost_per_token": 0.000003,
     "max_input_tokens": 917504,
     "max_output_tokens": 131072,
@@ -40407,8 +40425,7 @@
     "supports_response_schema": true,
     "supports_vision": true,
     "provider": "github_copilot",
-    "base_model": "kimi-k3",
-    "is_deprecated": true
+    "base_model": "kimi-k3"
   },
   "github_copilot/kimi-latest": {
     "alias_of": "github_copilot/kimi-k3",
@@ -49772,7 +49789,8 @@
     "supports_web_search": true,
     "supports_xhigh_reasoning_effort": true,
     "provider": "meta",
-    "base_model": "muse-spark-1.2-contributor"
+    "base_model": "muse-spark-1.2-contributor",
+    "is_deprecated": true
   },
   "meta/muse-spark-1.3": {
     "cache_read_input_token_cost": 1.5E-7,
@@ -49857,7 +49875,8 @@
     "supports_web_search": true,
     "supports_xhigh_reasoning_effort": true,
     "provider": "meta",
-    "base_model": "muse-spark-1.3-contributor"
+    "base_model": "muse-spark-1.3-contributor",
+    "is_deprecated": true
   },
   "meta/muse-voice-transcribe-1.0": {
     "input_cost_per_second": 0.00005,
@@ -60825,6 +60844,8 @@
     "supports_bedrock_runtime_chat_completions_tools_with_reasoning": true,
     "supports_bedrock_runtime_chat_completions_response_format": true,
     "token_count_tool_template": "grok-4.3",
+    "token_count_framing": 24,
+    "token_count_tool_framing": 72,
     "max_input_tokens": 500000,
     "max_output_tokens": 500000,
     "mode": "chat",
@@ -61261,14 +61282,17 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html",
     "input_cost_per_token": 0.00000135,
+    "token_count_framing": 0,
     "max_input_tokens": 128000,
     "max_output_tokens": 32768,
     "mode": "chat",
     "output_cost_per_token": 0.0000054,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html",
     "supports_function_calling": false,
+    "supports_pdf_input": true,
     "supports_reasoning": true,
     "supports_tool_choice": false,
+    "supports_vision": false,
     "provider": "bedrock",
     "base_model": "deepseek-r1"
   },
@@ -75848,6 +75872,8 @@
     "input_cost_per_token_flex": 0.0000011,
     "input_cost_per_token_priority": 0.00000385,
     "token_count_tool_template": "grok-4.3",
+    "token_count_framing": 24,
+    "token_count_tool_framing": 72,
     "max_input_tokens": 500000,
     "max_output_tokens": 500000,
     "mode": "chat",
@@ -76183,6 +76209,8 @@
     "supports_bedrock_runtime_chat_completions_tools_with_reasoning": true,
     "supports_bedrock_runtime_chat_completions_response_format": true,
     "token_count_tool_template": "grok-4.3",
+    "token_count_framing": 24,
+    "token_count_tool_framing": 72,
     "max_input_tokens": 500000,
     "max_output_tokens": 524288,
     "mode": "chat",
@@ -76212,6 +76240,8 @@
     "supports_bedrock_runtime_chat_completions_tools_with_reasoning": true,
     "supports_bedrock_runtime_chat_completions_response_format": true,
     "token_count_tool_template": "grok-4.3",
+    "token_count_framing": 24,
+    "token_count_tool_framing": 72,
     "max_input_tokens": 500000,
     "max_output_tokens": 524288,
     "mode": "chat",
@@ -77459,6 +77489,58 @@
     ],
     "provider": "zoom_ai",
     "base_model": "auto"
+  },
+  "zoom_ai/voice-agent": {
+    "input_cost_per_second": 0.000416666666667,
+    "metadata": {
+      "calculation": "$0.025/60 seconds = $0.00041667 per second of session time",
+      "original_pricing_per_minute": 0.025,
+      "pricing_tier": "Voice Agent Standard"
+    },
+    "mode": "realtime",
+    "source": "https://www.zoom.ai/pricing",
+    "supported_endpoints": [
+      "/v1/realtime"
+    ],
+    "supported_modalities": [
+      "text",
+      "audio"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": true,
+    "supports_function_calling": true,
+    "provider": "zoom_ai",
+    "base_model": "voice-agent"
+  },
+  "zoom_ai/voice-agent-byol": {
+    "input_cost_per_second": 0.0003,
+    "metadata": {
+      "calculation": "$0.018/60 seconds = $0.00030000 per second of session time",
+      "original_pricing_per_minute": 0.018,
+      "pricing_tier": "Voice Agent Bring your own LLM"
+    },
+    "mode": "realtime",
+    "source": "https://www.zoom.ai/pricing",
+    "supported_endpoints": [
+      "/v1/realtime"
+    ],
+    "supported_modalities": [
+      "text",
+      "audio"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": true,
+    "supports_function_calling": true,
+    "provider": "zoom_ai",
+    "base_model": "voice-agent-byol"
   },
   "zoom_ai/whisper": {
     "input_cost_per_second": 0.00009667,
@@ -82104,8 +82186,8 @@
     "supports_reasoning": true,
     "max_output_tokens": 262144,
     "max_input_tokens": 262000,
-    "input_cost_per_token": 1.3E-7,
-    "output_cost_per_token": 2.7E-7,
+    "input_cost_per_token": 6E-8,
+    "output_cost_per_token": 1.8E-7,
     "cache_read_input_token_cost": 5E-8,
     "supports_prompt_caching": true,
     "mode": "chat",
@@ -82252,7 +82334,7 @@
     "input_cost_per_token": 5E-7,
     "output_cost_per_token": 0.0000021499999999999997,
     "cache_read_input_token_cost": 1E-7,
-    "deprecation_date": "2027-01-11",
+    "deprecation_date": "2026-12-21",
     "deprecation_source": "https://docs.wandb.ai/inference/lifecycle",
     "supports_prompt_caching": true,
     "mode": "chat",
@@ -82281,8 +82363,8 @@
     "supports_reasoning": true,
     "max_output_tokens": 262144,
     "max_input_tokens": 262000,
-    "input_cost_per_token": 4E-7,
-    "output_cost_per_token": 0.000003,
+    "input_cost_per_token": 3.5E-7,
+    "output_cost_per_token": 0.0000024999999999999998,
     "cache_read_input_token_cost": 1.5E-7,
     "supports_prompt_caching": true,
     "mode": "chat",
@@ -82357,7 +82439,7 @@
   "wandb/deepseek-ai/DeepSeek-V4-Pro-0813": {
     "mode": "chat",
     "supports_reasoning": true,
-    "input_cost_per_token": 0.00000131,
+    "input_cost_per_token": 0.00000127,
     "output_cost_per_token": 0.00000396,
     "cache_read_input_token_cost": 4.4E-8,
     "max_input_tokens": 1049000,
@@ -87179,6 +87261,8 @@
     "input_cost_per_token_flex": 0.00000132,
     "input_cost_per_token_priority": 0.00000462,
     "token_count_tool_template": "grok-4.3",
+    "token_count_framing": 24,
+    "token_count_tool_framing": 72,
     "max_input_tokens": 500000,
     "max_output_tokens": 500000,
     "mode": "chat",
@@ -87775,6 +87859,8 @@
     "input_cost_per_token_flex": 0.00000132,
     "input_cost_per_token_priority": 0.00000462,
     "token_count_tool_template": "grok-4.3",
+    "token_count_framing": 24,
+    "token_count_tool_framing": 72,
     "max_input_tokens": 500000,
     "max_output_tokens": 500000,
     "mode": "chat",
@@ -88780,6 +88866,8 @@
     "input_cost_per_token_batches": 3E-7,
     "input_cost_per_token_flex": 3E-7,
     "input_cost_per_token_priority": 0.00000105,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 256000,
     "max_output_tokens": 262144,
     "mode": "chat",
@@ -96197,14 +96285,17 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html",
     "input_cost_per_token": 0.00000135,
+    "token_count_framing": 0,
     "max_input_tokens": 128000,
     "max_output_tokens": 32768,
     "mode": "chat",
     "output_cost_per_token": 0.0000054,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html",
     "supports_function_calling": false,
+    "supports_pdf_input": true,
     "supports_reasoning": true,
     "supports_tool_choice": false,
+    "supports_vision": false,
     "provider": "bedrock",
     "base_model": "deepseek-r1"
   },
@@ -101297,7 +101388,8 @@
   "azure/MAI-Code-1.1-Flash": {
     "cache_read_input_token_cost": 2E-8,
     "successor_model": "azure_ai/MAI-Cyber-1-Flash",
-    "deprecation_date": "2026-12-09",
+    "deprecation_date": "2027-02-09",
+    "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
     "input_cost_per_token": 2E-7,
     "max_input_tokens": 256000,
     "max_output_tokens": 64000,
@@ -101321,8 +101413,7 @@
     "supports_tool_choice": true,
     "supports_vision": true,
     "provider": "azure",
-    "base_model": "mai-code-1.1-flash",
-    "is_deprecated": true
+    "base_model": "mai-code-1.1-flash"
   },
   "opencode-go/grok-4.7": {
     "token_count_tool_template": "grok-4.3",
@@ -125569,12 +125660,12 @@
   },
   "fal_ai/kling/v4.5-preview/text-to-video": {
     "metadata": {
-      "comment": "per second of generated video, the same rate at 1080p and at 480p Draft Mode; output_cost_per_second is the default resolution 1080p rate; converting a 480p draft to 1080p with kling/v4.5-preview/draft-to-video is billed separately at $0.197 per second"
+      "comment": "per second of generated video by resolution, $0.197 at 1080p and $0.049 at 480p Draft Mode; output_cost_per_second is the default resolution 1080p rate; converting a 480p draft to 1080p with kling/v4.5-preview/draft-to-video is billed separately at $0.197 per second"
     },
     "mode": "video_generation",
     "output_cost_per_second": 0.197,
     "output_cost_per_second_1080p": 0.197,
-    "output_cost_per_second_480p": 0.197,
+    "output_cost_per_second_480p": 0.049,
     "source": "https://fal.ai/models/kling/v4.5-preview/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -125590,12 +125681,12 @@
   },
   "fal_ai/kling/v4.5-preview/image-to-video": {
     "metadata": {
-      "comment": "per second of generated video, the same rate at 1080p and at 480p Draft Mode; output_cost_per_second is the default resolution 1080p rate; converting a 480p draft to 1080p with kling/v4.5-preview/draft-to-video is billed separately at $0.197 per second"
+      "comment": "per second of generated video by resolution, $0.197 at 1080p and $0.049 at 480p Draft Mode; output_cost_per_second is the default resolution 1080p rate; converting a 480p draft to 1080p with kling/v4.5-preview/draft-to-video is billed separately at $0.197 per second"
     },
     "mode": "video_generation",
     "output_cost_per_second": 0.197,
     "output_cost_per_second_1080p": 0.197,
-    "output_cost_per_second_480p": 0.197,
+    "output_cost_per_second_480p": 0.049,
     "source": "https://fal.ai/models/kling/v4.5-preview/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -130666,12 +130757,12 @@
     "base_model": "mai-code-2-flash"
   },
   "openrouter/deepseek/deepseek-v4-pro": {
-    "cache_read_input_token_cost": 2.1E-7,
-    "input_cost_per_token": 6.829E-7,
+    "cache_read_input_token_cost": 2E-7,
+    "input_cost_per_token": 8.88188E-7,
     "max_input_tokens": 1048576,
     "max_output_tokens": 393216,
     "mode": "chat",
-    "output_cost_per_token": 0.0000015592,
+    "output_cost_per_token": 0.0000015082,
     "source": "https://openrouter.ai/api/v1/models?output_modalities=all",
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -133121,6 +133212,8 @@
     "input_cost_per_token": 6.2E-7,
     "input_cost_per_token_flex": 3.1E-7,
     "input_cost_per_token_priority": 0.000001085,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "mode": "chat",
@@ -134124,6 +134217,8 @@
     "input_cost_per_token": 7.2E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -135196,6 +135291,8 @@
     "input_cost_per_token": 7.2E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -136316,6 +136413,8 @@
     "input_cost_per_token": 7.2E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -137014,6 +137113,8 @@
     "input_cost_per_token": 9.3E-7,
     "input_cost_per_token_flex": 4.65E-7,
     "input_cost_per_token_priority": 0.0000016275,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "mode": "chat",
@@ -139892,6 +139993,8 @@
     "input_cost_per_token": 7.2E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 256000,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -141598,6 +141701,8 @@
     "input_cost_per_token": 7.2E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 256000,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -143304,6 +143409,8 @@
     "input_cost_per_token": 6.2E-7,
     "input_cost_per_token_flex": 3.1E-7,
     "input_cost_per_token_priority": 0.000001085,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 256000,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -144973,6 +145080,8 @@
     "input_cost_per_token": 7.2E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 256000,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -148083,6 +148192,8 @@
     "input_cost_per_token": 7.2E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 256000,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -152223,6 +152334,8 @@
     "input_cost_per_token": 9.3E-7,
     "input_cost_per_token_flex": 4.65E-7,
     "input_cost_per_token_priority": 0.0000016275,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 256000,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -153929,6 +154042,8 @@
     "input_cost_per_token": 7.2E-7,
     "input_cost_per_token_flex": 3.6E-7,
     "input_cost_per_token_priority": 0.00000126,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79,
     "max_input_tokens": 256000,
     "max_output_tokens": 16000,
     "mode": "chat",
@@ -158091,6 +158206,39 @@
     "provider": "gemini",
     "base_model": "gemini-nano-banana-3"
   },
+  "azure/FW-Kimi-K3.1-Pro": {
+    "cache_read_input_token_cost": 2.5E-7,
+    "input_cost_per_token": 0.0000024999999999999998,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.000012499999999999999,
+    "reasoning_effort_levels": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": false,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "provider": "azure",
+    "base_model": "fw-kimi-k3.1-pro"
+  },
   "vertex_ai/gemini-robotics-er-2-streaming-preview": {
     "input_cost_per_audio_token": 0.000001,
     "input_cost_per_token": 0.0000010000000000000002,
@@ -159942,6 +160090,431 @@
     "provider": "fireworks_ai",
     "base_model": "accounts/fireworks/routers/deepseek-v4.1-flash-1214-us-spot"
   },
+  "in.anthropic.claude-haiku-5-5": {
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_output_config_effort_ceiling": "xhigh",
+    "cache_creation_input_token_cost": 1.375E-7,
+    "cache_creation_input_token_cost_above_100k_tokens": 6.875E-7,
+    "cache_creation_input_token_cost_above_1hr": 2.2E-7,
+    "cache_creation_input_token_cost_above_1hr_above_100k_tokens": 0.0000011,
+    "cache_read_input_token_cost": 1.1E-8,
+    "cache_read_input_token_cost_above_100k_tokens": 5.5E-8,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 1.1E-7,
+    "input_cost_per_token_above_100k_tokens": 5.5E-7,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 5.5E-7,
+    "output_cost_per_token_above_100k_tokens": 0.00000275,
+    "prompt_cache_min_tokens": 512,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://aws.amazon.com/bedrock/pricing/",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_bedrock_native_structured_output_by_default": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": true,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": false,
+    "thinking_on_by_default": true,
+    "provider": "bedrock",
+    "base_model": "claude-haiku-5-5",
+    "supports_audio_input": false,
+    "supports_audio_output": false,
+    "supported_regions": [
+      "us-east-1",
+      "us-east-2",
+      "us-west-1",
+      "us-west-2",
+      "ca-central-1",
+      "ca-west-1",
+      "us-gov-west-1",
+      "us-gov-east-1",
+      "eu-central-1",
+      "eu-central-2",
+      "eu-north-1",
+      "eu-south-1",
+      "eu-south-2",
+      "eu-west-1",
+      "eu-west-2",
+      "eu-west-3",
+      "ap-east-2",
+      "ap-northeast-1",
+      "ap-northeast-2",
+      "ap-northeast-3",
+      "ap-south-1",
+      "ap-south-2",
+      "ap-southeast-1",
+      "ap-southeast-2",
+      "ap-southeast-3",
+      "ap-southeast-4",
+      "ap-southeast-5",
+      "ap-southeast-6",
+      "ap-southeast-7",
+      "il-central-1",
+      "me-central-1",
+      "me-south-1",
+      "af-south-1",
+      "sa-east-1",
+      "mx-central-1"
+    ],
+    "max_tokens": 128000
+  },
+  "vertex_ai/gemini-decision-2": {
+    "input_cost_per_token": 1E-7,
+    "input_cost_per_token_priority": 1.8E-7,
+    "max_input_tokens": 262144,
+    "mode": "decisions",
+    "output_cost_per_token": 0,
+    "regional_endpoint_uplift_multiplier": 1.1,
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+    "supported_endpoints": [
+      "/v1/decisions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": false,
+    "supports_computer_use": false,
+    "supports_function_calling": false,
+    "supports_parallel_function_calling": false,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": false,
+    "supports_reasoning": false,
+    "supports_response_schema": false,
+    "supports_system_messages": false,
+    "supports_tool_choice": false,
+    "supports_url_context": false,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": false,
+    "provider": "vertex_ai",
+    "base_model": "gemini-decision-2"
+  },
+  "gemini/gemini-decision-2": {
+    "input_cost_per_token": 1E-7,
+    "max_input_tokens": 262144,
+    "mode": "decisions",
+    "output_cost_per_token": 0,
+    "rpm": 4500,
+    "source": "https://ai.google.dev/gemini-api/docs/pricing",
+    "supported_endpoints": [
+      "/v1/decisions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": false,
+    "supports_computer_use": false,
+    "supports_function_calling": false,
+    "supports_parallel_function_calling": false,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": false,
+    "supports_reasoning": false,
+    "supports_response_schema": false,
+    "supports_tool_choice": false,
+    "supports_url_context": false,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": false,
+    "tpm": 3000000,
+    "provider": "gemini",
+    "base_model": "gemini-decision-2"
+  },
+  "github_copilot/kimi-k3.1-pro": {
+    "cache_creation_input_token_cost": 0.000002,
+    "cache_creation_input_token_cost_above_1hr": 0.000004,
+    "cache_read_input_token_cost": 2E-7,
+    "input_cost_per_token": 0.000002,
+    "max_input_tokens": 917504,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supports_function_calling": true,
+    "supports_parallel_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true,
+    "provider": "github_copilot",
+    "base_model": "kimi-k3.1-pro"
+  },
+  "replicate/kwaivgi/kling-v4.5-preview": {
+    "mode": "video_generation",
+    "output_cost_per_second": 0.197,
+    "output_cost_per_second_1080p": 0.197,
+    "output_cost_per_second_480p": 0.049,
+    "source": "https://replicate.com/kwaivgi/kling-v4.5-preview",
+    "provider": "replicate",
+    "base_model": "kwaivgi/kling-v4.5"
+  },
+  "databricks/databricks-deepseek-v4-1-flash-1214": {
+    "cache_creation_input_token_cost": 3E-7,
+    "cache_read_input_token_cost": 6E-9,
+    "input_cost_per_token": 3E-7,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "metadata": {
+      "notes": "Databricks has not published a rate for DeepSeek V4.1 Flash (1214) yet, so the prices are DeepSeek's own peak rates for DeepSeek-V4.1-Flash-1214 ($0.30 input, $1.20 output, $0.006 cache hit per 1M tokens) until the Databricks pricing page lists the model. Cache writes are billed at the input rate, as on every Databricks row with no published cache write DBU."
+    },
+    "mode": "chat",
+    "output_cost_per_token": 0.0000012,
+    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "provider": "databricks",
+    "base_model": "deepseek-v4-1-flash"
+  },
+  "azure/gpt-6.3-astra": {
+    "cache_creation_input_token_cost": 0.00001,
+    "cache_creation_input_token_cost_above_12hr": 0.00002,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.00004,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.00002,
+    "cache_read_input_token_cost": 4E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 8E-7,
+    "deprecation_date": "2027-12-11",
+    "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
+    "input_cost_per_token": 0.000008000000000000001,
+    "input_cost_per_token_above_272k_tokens": 0.000016,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00004,
+    "output_cost_per_token_above_272k_tokens": 0.00006,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.014,
+      "search_context_size_low": 0.014,
+      "search_context_size_medium": 0.014
+    },
+    "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": false,
+    "supports_minimal_reasoning_effort": false,
+    "supports_native_streaming": true,
+    "supports_none_reasoning_effort": false,
+    "supports_parallel_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "provider": "azure",
+    "base_model": "gpt-6.3-astra"
+  },
+  "azure/us/gpt-6.3-astra": {
+    "cache_creation_input_token_cost": 0.000011,
+    "cache_creation_input_token_cost_above_12hr": 0.000022,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000044,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.000022,
+    "cache_read_input_token_cost": 4.4E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 8.8E-7,
+    "deprecation_date": "2027-12-11",
+    "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
+    "input_cost_per_token": 0.0000088,
+    "input_cost_per_token_above_272k_tokens": 0.0000176,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000044,
+    "output_cost_per_token_above_272k_tokens": 0.000066,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.014,
+      "search_context_size_low": 0.014,
+      "search_context_size_medium": 0.014
+    },
+    "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": false,
+    "supports_minimal_reasoning_effort": false,
+    "supports_native_streaming": true,
+    "supports_none_reasoning_effort": false,
+    "supports_parallel_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "provider": "azure",
+    "base_model": "gpt-6.3-astra"
+  },
+  "azure/eu/gpt-6.3-astra": {
+    "cache_creation_input_token_cost": 0.000011,
+    "cache_creation_input_token_cost_above_12hr": 0.000022,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000044,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.000022,
+    "cache_read_input_token_cost": 4.4E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 8.8E-7,
+    "deprecation_date": "2027-12-11",
+    "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
+    "input_cost_per_token": 0.0000088,
+    "input_cost_per_token_above_272k_tokens": 0.0000176,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000044,
+    "output_cost_per_token_above_272k_tokens": 0.000066,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.014,
+      "search_context_size_low": 0.014,
+      "search_context_size_medium": 0.014
+    },
+    "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": false,
+    "supports_minimal_reasoning_effort": false,
+    "supports_native_streaming": true,
+    "supports_none_reasoning_effort": false,
+    "supports_parallel_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "provider": "azure",
+    "base_model": "gpt-6.3-astra"
+  },
+  "azure/apac/gpt-6.3-astra": {
+    "cache_creation_input_token_cost": 0.000011,
+    "cache_creation_input_token_cost_above_12hr": 0.000022,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000044,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.000022,
+    "cache_read_input_token_cost": 4.4E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 8.8E-7,
+    "deprecation_date": "2027-12-11",
+    "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
+    "input_cost_per_token": 0.0000088,
+    "input_cost_per_token_above_272k_tokens": 0.0000176,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000044,
+    "output_cost_per_token_above_272k_tokens": 0.000066,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.014,
+      "search_context_size_low": 0.014,
+      "search_context_size_medium": 0.014
+    },
+    "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": false,
+    "supports_minimal_reasoning_effort": false,
+    "supports_native_streaming": true,
+    "supports_none_reasoning_effort": false,
+    "supports_parallel_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "provider": "azure",
+    "base_model": "apac/gpt-6.3-astra"
+  },
   "cerebras/qwen-3-235b-a22b-instruct-2507": {
     "max_tokens": 131072,
     "max_input_tokens": 131072,
@@ -160231,6 +160804,55 @@
     "output_cost_per_image_above_1024_and_1792_pixels_standard_quality": 0.088,
     "output_cost_per_image_above_1792_and_1024_pixels_standard_quality": 0.088
   },
+  "openrouter/nvidia/nemotron-3.5-decision-8b": {
+    "provider": "openrouter",
+    "base_model": "nemotron-3.5-decision-8b",
+    "mode": "decisions",
+    "input_cost_per_token": 4.2E-8,
+    "output_cost_per_token": 0,
+    "max_input_tokens": 131072,
+    "max_output_tokens": 117964,
+    "max_tokens": 117964,
+    "supports_decisions": true
+  },
+  "openrouter/nvidia/nemotron-3.5-decision-8b:free": {
+    "provider": "openrouter",
+    "base_model": "nemotron-3.5-decision-8b:free",
+    "mode": "decisions",
+    "input_cost_per_token": 0,
+    "output_cost_per_token": 0,
+    "max_input_tokens": 131072,
+    "max_output_tokens": 117964,
+    "max_tokens": 117964,
+    "supports_decisions": true
+  },
+  "openrouter/google/lyria-4": {
+    "provider": "openrouter",
+    "base_model": "lyria-4",
+    "mode": "chat",
+    "input_cost_per_token": 0,
+    "output_cost_per_token": 0,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "max_tokens": 65536,
+    "supports_response_schema": true,
+    "supports_audio_input": true,
+    "supports_audio_output": true
+  },
+  "openrouter/google/gemini-decision-2": {
+    "provider": "openrouter",
+    "base_model": "gemini-decision-2",
+    "mode": "decisions",
+    "input_cost_per_token": 1E-7,
+    "output_cost_per_token": 0,
+    "max_input_tokens": 262144,
+    "max_output_tokens": 235929,
+    "max_tokens": 235929,
+    "supports_vision": true,
+    "supports_audio_input": true,
+    "supports_pdf_input": true,
+    "supports_decisions": true
+  },
   "openrouter/~google/gemini-decision-latest": {
     "provider": "openrouter",
     "base_model": "gemini-decision-latest",
@@ -160266,6 +160888,8 @@
     "max_input_tokens": 262144,
     "max_output_tokens": 32768,
     "max_tokens": 32768,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_vision": true,
@@ -160294,20 +160918,6 @@
     "max_tokens": 90000,
     "supports_function_calling": true,
     "supports_tool_choice": true
-  },
-  "openrouter/google/gemini-decision-2": {
-    "provider": "openrouter",
-    "base_model": "gemini-decision-2",
-    "mode": "decisions",
-    "input_cost_per_token": 1E-7,
-    "output_cost_per_token": 0,
-    "max_input_tokens": 262144,
-    "max_output_tokens": 235929,
-    "max_tokens": 235929,
-    "supports_vision": true,
-    "supports_audio_input": true,
-    "supports_pdf_input": true,
-    "supports_decisions": true
   },
   "openrouter/stepfun/stepaudio-3-asr-max": {
     "provider": "openrouter",
@@ -160464,22 +161074,24 @@
     "supports_reasoning": true,
     "supports_vision": true
   },
-  "openrouter/meta/muse-ember-1.1:free": {
+  "openrouter/meta/muse-ember-1.1": {
     "provider": "openrouter",
-    "base_model": "muse-ember-1.1:free",
+    "base_model": "muse-ember-1.1",
     "mode": "chat",
-    "input_cost_per_token": 0,
-    "output_cost_per_token": 0,
+    "input_cost_per_token": 7E-8,
+    "output_cost_per_token": 3.5E-7,
+    "cache_read_input_token_cost": 2E-9,
     "max_input_tokens": 1048576,
-    "max_output_tokens": 524288,
-    "max_tokens": 524288,
+    "max_output_tokens": 943718,
+    "max_tokens": 943718,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_vision": true,
     "supports_audio_input": true,
-    "supports_pdf_input": true
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true
   },
   "openrouter/cohere/transcribe-2-nano": {
     "provider": "openrouter",
@@ -160828,13 +161440,25 @@
   "openrouter/fish-audio/transcribe-2-pro:free": {
     "provider": "openrouter",
     "base_model": "transcribe-2-pro:free",
-    "mode": "chat",
+    "mode": "audio_transcription",
     "input_cost_per_token": 0,
     "output_cost_per_token": 0,
     "max_input_tokens": 0,
     "max_output_tokens": 0,
     "max_tokens": 0,
-    "supports_audio_input": true
+    "supports_audio_input": true,
+    "input_cost_per_second": 0,
+    "output_cost_per_second": 0,
+    "supported_modalities": [
+      "audio"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supported_endpoints": [
+      "/v1/audio/transcriptions"
+    ],
+    "source": "https://openrouter.ai/fish-audio/transcribe-2-pro%3Afree"
   },
   "openrouter/fish-audio/s3-pro": {
     "provider": "openrouter",
@@ -160955,9 +161579,9 @@
     "input_cost_per_token": 0.000001,
     "output_cost_per_token": 0.0000027,
     "cache_read_input_token_cost": 1E-7,
-    "max_input_tokens": 1000000,
-    "max_output_tokens": 64000,
-    "max_tokens": 64000,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 943718,
+    "max_tokens": 943718,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_reasoning": true,
@@ -161023,9 +161647,9 @@
     "provider": "openrouter",
     "base_model": "solar-mini-4-5",
     "mode": "chat",
-    "input_cost_per_token": 1E-8,
-    "output_cost_per_token": 4E-8,
-    "cache_read_input_token_cost": 1E-9,
+    "input_cost_per_token": 3E-8,
+    "output_cost_per_token": 1.2E-7,
+    "cache_read_input_token_cost": 3E-9,
     "max_input_tokens": 524288,
     "max_output_tokens": 131072,
     "max_tokens": 131072,
@@ -161751,8 +162375,8 @@
     "provider": "openrouter",
     "base_model": "inkling-2-small",
     "mode": "chat",
-    "input_cost_per_token": 3E-7,
-    "output_cost_per_token": 0.000001,
+    "input_cost_per_token": 1.5E-7,
+    "output_cost_per_token": 5E-7,
     "cache_read_input_token_cost": 3E-8,
     "max_input_tokens": 1048576,
     "max_output_tokens": 943718,
@@ -161790,10 +162414,9 @@
     "input_cost_per_token": 1E-7,
     "output_cost_per_token": 5E-7,
     "cache_read_input_token_cost": 4E-9,
-    "cache_creation_input_token_cost": 1.25E-7,
     "max_input_tokens": 1048576,
-    "max_output_tokens": 943718,
-    "max_tokens": 943718,
+    "max_output_tokens": 524288,
+    "max_tokens": 524288,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_reasoning": true,
@@ -162576,9 +163199,9 @@
     "provider": "openrouter",
     "base_model": "minimax-m3.1-flash",
     "mode": "chat",
-    "input_cost_per_token": 7.5E-8,
-    "output_cost_per_token": 3E-7,
-    "cache_read_input_token_cost": 7.5E-9,
+    "input_cost_per_token": 1.5E-7,
+    "output_cost_per_token": 6E-7,
+    "cache_read_input_token_cost": 1.5E-8,
     "max_input_tokens": 1048576,
     "max_output_tokens": 524288,
     "max_tokens": 524288,
@@ -162593,9 +163216,9 @@
     "provider": "openrouter",
     "base_model": "deepseek-v4.1-flash-1017",
     "mode": "chat",
-    "input_cost_per_token": 3.6E-8,
-    "output_cost_per_token": 5E-7,
-    "cache_read_input_token_cost": 1E-8,
+    "input_cost_per_token": 4.5E-8,
+    "output_cost_per_token": 2.5E-7,
+    "cache_read_input_token_cost": 2.5E-9,
     "max_input_tokens": 1048576,
     "max_output_tokens": 943718,
     "max_tokens": 943718,
@@ -164732,9 +165355,9 @@
     "provider": "openrouter",
     "base_model": "deepseek-pro-latest",
     "mode": "chat",
-    "input_cost_per_token": 5.5E-7,
-    "output_cost_per_token": 0.000002,
-    "cache_read_input_token_cost": 3E-7,
+    "input_cost_per_token": 6.6E-7,
+    "output_cost_per_token": 0.00000198,
+    "cache_read_input_token_cost": 2.2E-8,
     "max_input_tokens": 1048576,
     "max_output_tokens": 393216,
     "max_tokens": 393216,
@@ -166177,9 +166800,9 @@
     "provider": "openrouter",
     "base_model": "deepseek-v4-pro-0813",
     "mode": "chat",
-    "input_cost_per_token": 5.5E-7,
-    "output_cost_per_token": 0.000002,
-    "cache_read_input_token_cost": 3E-7,
+    "input_cost_per_token": 6.6E-7,
+    "output_cost_per_token": 0.00000198,
+    "cache_read_input_token_cost": 2.2E-8,
     "max_input_tokens": 1048576,
     "max_output_tokens": 393216,
     "max_tokens": 393216,
@@ -168361,9 +168984,9 @@
     "provider": "openrouter",
     "base_model": "qwen3.6-35b-a3b",
     "mode": "chat",
-    "input_cost_per_token": 1.17E-7,
-    "output_cost_per_token": 8.78E-7,
-    "cache_read_input_token_cost": 1.05E-7,
+    "input_cost_per_token": 1.2E-7,
+    "output_cost_per_token": 9E-7,
+    "cache_read_input_token_cost": 1.08E-7,
     "max_input_tokens": 262144,
     "max_output_tokens": 65536,
     "max_tokens": 65536,
@@ -168693,9 +169316,9 @@
     "provider": "openrouter",
     "base_model": "glm-5.1",
     "mode": "chat",
-    "input_cost_per_token": 9.394E-7,
-    "output_cost_per_token": 0.0000029524,
-    "cache_read_input_token_cost": 1.7446E-7,
+    "input_cost_per_token": 0.0000014,
+    "output_cost_per_token": 0.0000044,
+    "cache_read_input_token_cost": 2.6E-7,
     "max_input_tokens": 202752,
     "max_output_tokens": 131072,
     "max_tokens": 131072,
@@ -168755,9 +169378,9 @@
     "provider": "openrouter",
     "base_model": "gemma-4-26b-a4b-it",
     "mode": "chat",
-    "input_cost_per_token": 7.65E-8,
-    "output_cost_per_token": 2.295E-7,
-    "cache_read_input_token_cost": 3.825E-8,
+    "input_cost_per_token": 9E-8,
+    "output_cost_per_token": 2.7E-7,
+    "cache_read_input_token_cost": 4.5E-8,
     "max_input_tokens": 262144,
     "max_output_tokens": 235929,
     "max_tokens": 235929,
@@ -169157,9 +169780,9 @@
     "provider": "openrouter",
     "base_model": "qwen3.5-9b",
     "mode": "chat",
-    "input_cost_per_token": 7.4E-8,
-    "output_cost_per_token": 1.08E-7,
-    "cache_read_input_token_cost": 6.6E-8,
+    "input_cost_per_token": 8.5E-8,
+    "output_cost_per_token": 1.25E-7,
+    "cache_read_input_token_cost": 7.65E-8,
     "max_input_tokens": 262144,
     "max_output_tokens": 40960,
     "max_tokens": 40960,
@@ -169293,12 +169916,12 @@
     "provider": "openrouter",
     "base_model": "qwen3.5-35b-a3b",
     "mode": "chat",
-    "input_cost_per_token": 1.4E-7,
-    "output_cost_per_token": 0.000001,
-    "cache_read_input_token_cost": 5E-8,
+    "input_cost_per_token": 6.5E-8,
+    "output_cost_per_token": 7.5E-7,
+    "cache_read_input_token_cost": 3.25E-8,
     "max_input_tokens": 262144,
-    "max_output_tokens": 81920,
-    "max_tokens": 81920,
+    "max_output_tokens": 131072,
+    "max_tokens": 131072,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_reasoning": true,
@@ -171609,11 +172232,11 @@
     "provider": "openrouter",
     "base_model": "deepseek-chat",
     "mode": "chat",
-    "input_cost_per_token": 3.2E-7,
-    "output_cost_per_token": 8.9E-7,
-    "max_input_tokens": 163840,
-    "max_output_tokens": 16384,
-    "max_tokens": 16384,
+    "input_cost_per_token": 2.574E-7,
+    "output_cost_per_token": 0.0000010287,
+    "max_input_tokens": 128000,
+    "max_output_tokens": 16000,
+    "max_tokens": 16000,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
@@ -173337,8 +173960,8 @@
     "base_model": "DeepSeek-V4.1-Flash-1214",
     "mode": "chat",
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "input_cost_per_token": 1E-7,
-    "output_cost_per_token": 4.5E-7,
+    "input_cost_per_token": 9E-8,
+    "output_cost_per_token": 3.7999999999999996E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -173351,10 +173974,12 @@
     "base_model": "DeepSeek-V4.1-Flash-1214",
     "mode": "chat",
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "input_cost_per_token": 1E-7,
-    "output_cost_per_token": 6E-7,
+    "input_cost_per_token": 7E-8,
+    "output_cost_per_token": 4.1999999999999995E-7,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
     "supports_response_schema": true,
     "supports_vision": true
   },
@@ -173377,8 +174002,8 @@
     "base_model": "DeepSeek-V4.1-Flash-1214",
     "mode": "chat",
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "input_cost_per_token": 4.9E-8,
-    "output_cost_per_token": 4E-7,
+    "input_cost_per_token": 3.4E-8,
+    "output_cost_per_token": 4.8E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -173421,6 +174046,20 @@
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "input_cost_per_token": 1.25E-7,
     "output_cost_per_token": 5E-7,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/modelrun/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V4.1-Flash-1214",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "input_cost_per_token": 6.2E-8,
+    "output_cost_per_token": 3.2E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -173526,6 +174165,20 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
+  "huggingface/reka/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V4.1-Flash-1214",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "input_cost_per_token": 1.5E-7,
+    "output_cost_per_token": 6E-7,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
   "huggingface/relace/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
     "provider": "huggingface",
     "base_model": "DeepSeek-V4.1-Flash-1214",
@@ -173552,19 +174205,6 @@
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/tenstorrent/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4.1-Flash-1214",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "input_cost_per_token": 5E-8,
-    "output_cost_per_token": 2E-7,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
     "supports_vision": true
   },
   "huggingface/wafer/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
@@ -173600,8 +174240,8 @@
     "base_model": "Qwen4-35B-A3B",
     "mode": "chat",
     "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "input_cost_per_token": 6E-8,
-    "output_cost_per_token": 3.6E-7,
+    "input_cost_per_token": 5.0999999999999993E-8,
+    "output_cost_per_token": 3.0599999999999996E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -173739,8 +174379,8 @@
     "base_model": "Inkling-2-Mini",
     "mode": "chat",
     "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "input_cost_per_token": 7.8E-8,
-    "output_cost_per_token": 2.9249999999999995E-7,
+    "input_cost_per_token": 8E-8,
+    "output_cost_per_token": 3E-7,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
@@ -173821,7 +174461,7 @@
     "mode": "chat",
     "source": "https://huggingface.co/Amazon-FMR/Ergo",
     "input_cost_per_token": 9E-7,
-    "output_cost_per_token": 0.0000027,
+    "output_cost_per_token": 0.0000036499999999999998,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -173833,8 +174473,8 @@
     "base_model": "Ergo",
     "mode": "chat",
     "source": "https://huggingface.co/Amazon-FMR/Ergo",
-    "input_cost_per_token": 7.5E-7,
-    "output_cost_per_token": 0.0000022999999999999996,
+    "input_cost_per_token": 9E-7,
+    "output_cost_per_token": 0.000003,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -173905,19 +174545,6 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/relace/Amazon-FMR/Ergo": {
-    "provider": "huggingface",
-    "base_model": "Ergo",
-    "mode": "chat",
-    "source": "https://huggingface.co/Amazon-FMR/Ergo",
-    "input_cost_per_token": 8E-7,
-    "output_cost_per_token": 0.0000024999999999999998,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
   "huggingface/wafer/Amazon-FMR/Ergo": {
     "provider": "huggingface",
     "base_model": "Ergo",
@@ -173950,8 +174577,8 @@
     "base_model": "DeepSeek-V4.1-Flash-1017",
     "mode": "chat",
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "input_cost_per_token": 3E-7,
-    "output_cost_per_token": 0.0000012,
+    "input_cost_per_token": 2.31E-7,
+    "output_cost_per_token": 9.24E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -174061,8 +174688,8 @@
     "base_model": "DeepSeek-V4.1-Flash-1017",
     "mode": "chat",
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "input_cost_per_token": 2.6E-7,
-    "output_cost_per_token": 0.00000104,
+    "input_cost_per_token": 1.0999999999999999E-7,
+    "output_cost_per_token": 4.3999999999999997E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -174107,20 +174734,6 @@
     "output_cost_per_token": 5E-7,
     "max_input_tokens": 1040000,
     "max_tokens": 1040000,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/ionstream/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4.1-Flash-1017",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "input_cost_per_token": 2.0999999999999997E-7,
-    "output_cost_per_token": 6.2E-7,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
@@ -174173,8 +174786,8 @@
     "base_model": "DeepSeek-V4.1-Flash-1017",
     "mode": "chat",
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "input_cost_per_token": 5.4999999999999996E-8,
-    "output_cost_per_token": 2.9E-7,
+    "input_cost_per_token": 6E-8,
+    "output_cost_per_token": 2.8E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -174377,20 +174990,6 @@
     "supports_tool_choice": true,
     "supports_vision": true
   },
-  "huggingface/together/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4.1-Flash-1017",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "input_cost_per_token": 2E-7,
-    "output_cost_per_token": 8E-7,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/venice/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
     "provider": "huggingface",
     "base_model": "DeepSeek-V4.1-Flash-1017",
@@ -174507,7 +175106,7 @@
     "mode": "chat",
     "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
     "input_cost_per_token": 0.000002,
-    "output_cost_per_token": 0.000009999999999999999,
+    "output_cost_per_token": 0.0000105,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -174562,8 +175161,8 @@
     "base_model": "Kimi-K3.1-Pro",
     "mode": "chat",
     "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-    "input_cost_per_token": 0.000001675,
-    "output_cost_per_token": 0.000010962999999999998,
+    "input_cost_per_token": 0.000001696,
+    "output_cost_per_token": 0.000011098,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -174604,7 +175203,7 @@
     "base_model": "Kimi-K3.1-Pro",
     "mode": "chat",
     "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-    "input_cost_per_token": 0.0000014,
+    "input_cost_per_token": 4E-7,
     "output_cost_per_token": 0.000007,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
@@ -174618,8 +175217,8 @@
     "base_model": "Kimi-K3.1-Pro",
     "mode": "chat",
     "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-    "input_cost_per_token": 0.0000014059999999999998,
-    "output_cost_per_token": 0.000007033,
+    "input_cost_per_token": 0.0000015189999999999998,
+    "output_cost_per_token": 0.000007596,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -174632,8 +175231,8 @@
     "base_model": "Kimi-K3.1-Pro",
     "mode": "chat",
     "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-    "input_cost_per_token": 2.0999999999999997E-7,
-    "output_cost_per_token": 0.000008099999999999999,
+    "input_cost_per_token": 0.000001,
+    "output_cost_per_token": 0.000009,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -174696,20 +175295,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/together/moonshotai/Kimi-K3.1-Pro": {
-    "provider": "huggingface",
-    "base_model": "Kimi-K3.1-Pro",
-    "mode": "chat",
-    "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-    "input_cost_per_token": 0.000002,
-    "output_cost_per_token": 0.000009999999999999999,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/wafer/moonshotai/Kimi-K3.1-Pro": {
     "provider": "huggingface",
     "base_model": "Kimi-K3.1-Pro",
@@ -174733,6 +175318,8 @@
     "output_cost_per_token": 5E-7,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
     "supports_response_schema": true,
     "supports_vision": true
   },
@@ -174770,6 +175357,20 @@
     "source": "https://huggingface.co/Qwen/Qwen3.8-27B",
     "input_cost_per_token": 3.5E-7,
     "output_cost_per_token": 0.0000024999999999999998,
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/crusoe/Qwen/Qwen3.8-27B": {
+    "provider": "huggingface",
+    "base_model": "Qwen3.8-27B",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3.8-27B",
+    "input_cost_per_token": 2.5E-7,
+    "output_cost_per_token": 0.000002,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
@@ -175019,8 +175620,8 @@
     "base_model": "DeepSeek-V4.1-Flash",
     "mode": "chat",
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-    "input_cost_per_token": 2.25E-7,
-    "output_cost_per_token": 9E-7,
+    "input_cost_per_token": 1.9499999999999999E-7,
+    "output_cost_per_token": 7.799999999999999E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -175154,20 +175755,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/together/deepseek-ai/DeepSeek-V4.1-Flash": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4.1-Flash",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-    "input_cost_per_token": 3E-7,
-    "output_cost_per_token": 0.0000012,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/wafer/deepseek-ai/DeepSeek-V4.1-Flash": {
     "provider": "huggingface",
     "base_model": "DeepSeek-V4.1-Flash",
@@ -175200,8 +175787,8 @@
     "base_model": "GLM-5.3",
     "mode": "chat",
     "source": "https://huggingface.co/zai-org/GLM-5.3",
-    "input_cost_per_token": 0.0000014,
-    "output_cost_per_token": 0.0000044,
+    "input_cost_per_token": 0.00000182,
+    "output_cost_per_token": 0.0000057199999999999994,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -175375,6 +175962,19 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
+  "huggingface/ionstream/zai-org/GLM-5.3": {
+    "provider": "huggingface",
+    "base_model": "GLM-5.3",
+    "mode": "chat",
+    "source": "https://huggingface.co/zai-org/GLM-5.3",
+    "input_cost_per_token": 5E-7,
+    "output_cost_per_token": 0.0000018,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
   "huggingface/makora/zai-org/GLM-5.3": {
     "provider": "huggingface",
     "base_model": "GLM-5.3",
@@ -175528,19 +176128,6 @@
     "max_tokens": 1044480,
     "supports_function_calling": true,
     "supports_tool_choice": true
-  },
-  "huggingface/together/zai-org/GLM-5.3": {
-    "provider": "huggingface",
-    "base_model": "GLM-5.3",
-    "mode": "chat",
-    "source": "https://huggingface.co/zai-org/GLM-5.3",
-    "input_cost_per_token": 0.00000126,
-    "output_cost_per_token": 0.00000396,
-    "max_input_tokens": 1048575,
-    "max_tokens": 1048575,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
   },
   "huggingface/wafer/zai-org/GLM-5.3": {
     "provider": "huggingface",
@@ -175698,27 +176285,13 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/together/thinkingmachines/Inkling-2-Small": {
-    "provider": "huggingface",
-    "base_model": "Inkling-2-Small",
-    "mode": "chat",
-    "source": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-    "input_cost_per_token": 3E-7,
-    "output_cost_per_token": 0.000001,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/baseten/zai-org/GLM-5.3-Flash": {
     "provider": "huggingface",
     "base_model": "GLM-5.3-Flash",
     "mode": "chat",
     "source": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-    "input_cost_per_token": 1.5E-7,
-    "output_cost_per_token": 5E-7,
+    "input_cost_per_token": 1.155E-7,
+    "output_cost_per_token": 3.8499999999999997E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -175787,8 +176360,8 @@
     "base_model": "GLM-5.3-Flash",
     "mode": "chat",
     "source": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-    "input_cost_per_token": 1.125E-7,
-    "output_cost_per_token": 3.75E-7,
+    "input_cost_per_token": 9.749999999999999E-8,
+    "output_cost_per_token": 3.25E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -175801,8 +176374,8 @@
     "base_model": "GLM-5.3-Flash",
     "mode": "chat",
     "source": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-    "input_cost_per_token": 1.5E-7,
-    "output_cost_per_token": 5E-7,
+    "input_cost_per_token": 1E-7,
+    "output_cost_per_token": 3.4000000000000003E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -175857,8 +176430,8 @@
     "base_model": "GLM-5.3-Flash",
     "mode": "chat",
     "source": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-    "input_cost_per_token": 1.15E-7,
-    "output_cost_per_token": 2.8E-7,
+    "input_cost_per_token": 1.3E-7,
+    "output_cost_per_token": 4E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -175915,8 +176488,8 @@
     "source": "https://huggingface.co/zai-org/GLM-5.3-Flash",
     "input_cost_per_token": 1.5E-7,
     "output_cost_per_token": 5E-7,
-    "max_input_tokens": 393216,
-    "max_tokens": 393216,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
@@ -176076,20 +176649,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/together/zai-org/GLM-5.3-Flash": {
-    "provider": "huggingface",
-    "base_model": "GLM-5.3-Flash",
-    "mode": "chat",
-    "source": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-    "input_cost_per_token": 1.5E-7,
-    "output_cost_per_token": 5E-7,
-    "max_input_tokens": 1048575,
-    "max_tokens": 1048575,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/wafer/zai-org/GLM-5.3-Flash": {
     "provider": "huggingface",
     "base_model": "GLM-5.3-Flash",
@@ -176103,6 +176662,19 @@
     "supports_tool_choice": true,
     "supports_response_schema": true,
     "supports_vision": true
+  },
+  "huggingface/liquid/LiquidAI/LFM3-1.7B": {
+    "provider": "huggingface",
+    "base_model": "LFM3-1.7B",
+    "mode": "chat",
+    "source": "https://huggingface.co/LiquidAI/LFM3-1.7B",
+    "input_cost_per_token": 8E-8,
+    "output_cost_per_token": 2E-7,
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
   },
   "huggingface/deepinfra/Qwen/Qwen3.5-9B": {
     "provider": "huggingface",
@@ -176135,41 +176707,14 @@
     "base_model": "Qwen3.5-9B",
     "mode": "chat",
     "source": "https://huggingface.co/Qwen/Qwen3.5-9B",
-    "input_cost_per_token": 7.399999999999999E-8,
-    "output_cost_per_token": 1.0799999999999999E-7,
+    "input_cost_per_token": 8.500000000000001E-8,
+    "output_cost_per_token": 1.25E-7,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
     "supports_vision": true
-  },
-  "huggingface/together/Qwen/Qwen3.5-9B": {
-    "provider": "huggingface",
-    "base_model": "Qwen3.5-9B",
-    "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3.5-9B",
-    "input_cost_per_token": 1.7000000000000001E-7,
-    "output_cost_per_token": 2.5E-7,
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/liquid/LiquidAI/LFM3-1.7B": {
-    "provider": "huggingface",
-    "base_model": "LFM3-1.7B",
-    "mode": "chat",
-    "source": "https://huggingface.co/LiquidAI/LFM3-1.7B",
-    "input_cost_per_token": 8E-8,
-    "output_cost_per_token": 2E-7,
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
   },
   "huggingface/amazon-bedrock/google/gemma-4-26B-A4B-it": {
     "provider": "huggingface",
@@ -176270,8 +176815,8 @@
     "base_model": "gemma-4-26B-A4B-it",
     "mode": "chat",
     "source": "https://huggingface.co/google/gemma-4-26B-A4B-it",
-    "input_cost_per_token": 7.649999999999999E-8,
-    "output_cost_per_token": 2.295E-7,
+    "input_cost_per_token": 9E-8,
+    "output_cost_per_token": 2.7E-7,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
@@ -176296,8 +176841,8 @@
     "base_model": "gemma-4-26B-A4B-it",
     "mode": "chat",
     "source": "https://huggingface.co/google/gemma-4-26B-A4B-it",
-    "input_cost_per_token": 9.6E-8,
-    "output_cost_per_token": 3.4699999999999997E-7,
+    "input_cost_per_token": 1E-7,
+    "output_cost_per_token": 3.6E-7,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
@@ -176322,8 +176867,8 @@
     "base_model": "gpt-oss-120b",
     "mode": "chat",
     "source": "https://huggingface.co/openai/gpt-oss-120b",
-    "input_cost_per_token": 1E-7,
-    "output_cost_per_token": 5E-7,
+    "input_cost_per_token": 7.7E-8,
+    "output_cost_per_token": 3.8499999999999997E-7,
     "max_input_tokens": 128072,
     "max_tokens": 128072,
     "supports_function_calling": true,
@@ -176468,31 +177013,6 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/sambanova/openai/gpt-oss-120b": {
-    "provider": "huggingface",
-    "base_model": "gpt-oss-120b",
-    "mode": "chat",
-    "source": "https://huggingface.co/openai/gpt-oss-120b",
-    "input_cost_per_token": 1.4E-7,
-    "output_cost_per_token": 9.499999999999999E-7,
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
-  },
-  "huggingface/together/openai/gpt-oss-120b": {
-    "provider": "huggingface",
-    "base_model": "gpt-oss-120b",
-    "mode": "chat",
-    "source": "https://huggingface.co/openai/gpt-oss-120b",
-    "input_cost_per_token": 1.5E-7,
-    "output_cost_per_token": 6E-7,
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
   "huggingface/amazon-bedrock/google/gemma-4-31B-it": {
     "provider": "huggingface",
     "base_model": "gemma-4-31B-it",
@@ -176569,7 +177089,7 @@
     "mode": "chat",
     "source": "https://huggingface.co/google/gemma-4-31B-it",
     "input_cost_per_token": 2.3E-7,
-    "output_cost_per_token": 6.3E-7,
+    "output_cost_per_token": 7.5E-7,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
@@ -176633,17 +177153,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/open-inference/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "input_cost_per_token": 1E-7,
-    "output_cost_per_token": 3.4000000000000003E-7,
-    "max_input_tokens": 65536,
-    "max_tokens": 65536,
-    "supports_vision": true
-  },
   "huggingface/parasail/google/gemma-4-31B-it": {
     "provider": "huggingface",
     "base_model": "gemma-4-31B-it",
@@ -176672,19 +177181,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/sambanova/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "input_cost_per_token": 3.7999999999999996E-7,
-    "output_cost_per_token": 0.0000011499999999999998,
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_vision": true
-  },
   "huggingface/deepinfra/tencent/Hy4-flash": {
     "provider": "huggingface",
     "base_model": "Hy4-flash",
@@ -176704,8 +177200,8 @@
     "base_model": "Hy4-flash",
     "mode": "chat",
     "source": "https://huggingface.co/tencent/Hy4-flash",
-    "input_cost_per_token": 3.5E-8,
-    "output_cost_per_token": 1.4050000000000002E-7,
+    "input_cost_per_token": 7E-8,
+    "output_cost_per_token": 2.8100000000000004E-7,
     "max_input_tokens": 524288,
     "max_tokens": 524288,
     "supports_function_calling": true,
@@ -176724,6 +177220,41 @@
     "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/parasail/meta-llama/Llama-3.2-3B-Instruct": {
+    "provider": "huggingface",
+    "base_model": "Llama-3.2-3B-Instruct",
+    "mode": "chat",
+    "source": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
+    "input_cost_per_token": 5E-8,
+    "output_cost_per_token": 3.3E-7,
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_response_schema": true
+  },
+  "huggingface/deepinfra/google/gemma-3-4b-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-3-4b-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-3-4b-it",
+    "input_cost_per_token": 5E-8,
+    "output_cost_per_token": 1E-7,
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/parasail/google/gemma-3-4b-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-3-4b-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-3-4b-it",
+    "input_cost_per_token": 4E-8,
+    "output_cost_per_token": 5E-8,
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
     "supports_response_schema": true,
     "supports_vision": true
   },
@@ -176796,46 +177327,39 @@
     "base_model": "gpt-oss-20b",
     "mode": "chat",
     "source": "https://huggingface.co/openai/gpt-oss-20b",
-    "input_cost_per_token": 1.61E-7,
-    "output_cost_per_token": 2.41E-7,
+    "input_cost_per_token": 2E-7,
+    "output_cost_per_token": 3E-7,
     "max_input_tokens": 131072,
     "max_tokens": 131072,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/parasail/meta-llama/Llama-3.2-3B-Instruct": {
+  "huggingface/deepinfra/meta-models/Muse-Glimmer-30B": {
     "provider": "huggingface",
-    "base_model": "Llama-3.2-3B-Instruct",
+    "base_model": "Muse-Glimmer-30B",
     "mode": "chat",
-    "source": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
-    "input_cost_per_token": 5E-8,
-    "output_cost_per_token": 3.3E-7,
+    "source": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+    "input_cost_per_token": 3E-7,
+    "output_cost_per_token": 0.0000012,
     "max_input_tokens": 131072,
     "max_tokens": 131072,
-    "supports_response_schema": true
-  },
-  "huggingface/deepinfra/google/gemma-3-4b-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-3-4b-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-3-4b-it",
-    "input_cost_per_token": 5E-8,
-    "output_cost_per_token": 1E-7,
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/parasail/google/gemma-3-4b-it": {
+  "huggingface/modelrun/meta-models/Muse-Glimmer-30B": {
     "provider": "huggingface",
-    "base_model": "gemma-3-4b-it",
+    "base_model": "Muse-Glimmer-30B",
     "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-3-4b-it",
-    "input_cost_per_token": 4E-8,
-    "output_cost_per_token": 5E-8,
+    "source": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+    "input_cost_per_token": 1.3E-7,
+    "output_cost_per_token": 9E-7,
     "max_input_tokens": 131072,
     "max_tokens": 131072,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
     "supports_response_schema": true,
     "supports_vision": true
   },
@@ -177068,20 +177592,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/together/moonshotai/Kimi-K3": {
-    "provider": "huggingface",
-    "base_model": "Kimi-K3",
-    "mode": "chat",
-    "source": "https://huggingface.co/moonshotai/Kimi-K3",
-    "input_cost_per_token": 0.000003,
-    "output_cost_per_token": 0.000014999999999999999,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/wafer/moonshotai/Kimi-K3": {
     "provider": "huggingface",
     "base_model": "Kimi-K3",
@@ -177096,43 +177606,15 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/deepinfra/meta-models/Muse-Glimmer-30B": {
+  "huggingface/deepinfra/tencent/Hy4": {
     "provider": "huggingface",
-    "base_model": "Muse-Glimmer-30B",
+    "base_model": "Hy4",
     "mode": "chat",
-    "source": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-    "input_cost_per_token": 3E-7,
-    "output_cost_per_token": 0.0000012,
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/modelrun/meta-models/Muse-Glimmer-30B": {
-    "provider": "huggingface",
-    "base_model": "Muse-Glimmer-30B",
-    "mode": "chat",
-    "source": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-    "input_cost_per_token": 1.3E-7,
-    "output_cost_per_token": 9E-7,
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/together/meta-models/Muse-Glimmer-30B": {
-    "provider": "huggingface",
-    "base_model": "Muse-Glimmer-30B",
-    "mode": "chat",
-    "source": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-    "input_cost_per_token": 3.5E-7,
-    "output_cost_per_token": 0.0000015,
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
+    "source": "https://huggingface.co/tencent/Hy4",
+    "input_cost_per_token": 8.34E-7,
+    "output_cost_per_token": 0.000002501,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
@@ -177164,15 +177646,50 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/amazon-bedrock/Qwen/Qwen3-Coder-30B-A3B-Instruct": {
+  "huggingface/venice/dphn/Dolphin-Mistral-24B-Venice-Edition": {
     "provider": "huggingface",
-    "base_model": "Qwen3-Coder-30B-A3B-Instruct",
+    "base_model": "Dolphin-Mistral-24B-Venice-Edition",
     "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
-    "input_cost_per_token": 1.5E-7,
-    "output_cost_per_token": 6E-7,
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
+    "source": "https://huggingface.co/dphn/Dolphin-Mistral-24B-Venice-Edition",
+    "input_cost_per_token": 2E-7,
+    "output_cost_per_token": 9E-7,
+    "max_input_tokens": 128000,
+    "max_tokens": 128000
+  },
+  "huggingface/azure/deepseek-ai/DeepSeek-V4-Pro": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V4-Pro",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+    "input_cost_per_token": 0.00000191,
+    "output_cost_per_token": 0.00000383,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true
+  },
+  "huggingface/deepinfra/deepseek-ai/DeepSeek-V4-Pro": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V4-Pro",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+    "input_cost_per_token": 0.0000013,
+    "output_cost_per_token": 0.0000026,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/relace/deepseek-ai/DeepSeek-V4-Pro": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V4-Pro",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+    "input_cost_per_token": 8.881879999999999E-7,
+    "output_cost_per_token": 0.0000015082,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true
   },
@@ -177223,7 +177740,7 @@
     "base_model": "MiniMax-M3.1-Flash",
     "mode": "chat",
     "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
-    "input_cost_per_token": 1.35E-7,
+    "input_cost_per_token": 1.19E-7,
     "output_cost_per_token": 5.4E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
@@ -177288,60 +177805,17 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/together/MiniMaxAI/MiniMax-M3.1-Flash": {
+  "huggingface/amazon-bedrock/Qwen/Qwen3-Coder-30B-A3B-Instruct": {
     "provider": "huggingface",
-    "base_model": "MiniMax-M3.1-Flash",
+    "base_model": "Qwen3-Coder-30B-A3B-Instruct",
     "mode": "chat",
-    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+    "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
     "input_cost_per_token": 1.5E-7,
     "output_cost_per_token": 6E-7,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
     "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/venice/MiniMaxAI/MiniMax-M3.1-Flash": {
-    "provider": "huggingface",
-    "base_model": "MiniMax-M3.1-Flash",
-    "mode": "chat",
-    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
-    "input_cost_per_token": 1.125E-7,
-    "output_cost_per_token": 4.5E-7,
-    "max_input_tokens": 1000000,
-    "max_tokens": 1000000,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_vision": true
-  },
-  "huggingface/deepinfra/tencent/Hy4": {
-    "provider": "huggingface",
-    "base_model": "Hy4",
-    "mode": "chat",
-    "source": "https://huggingface.co/tencent/Hy4",
-    "input_cost_per_token": 8.34E-7,
-    "output_cost_per_token": 0.000002501,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/together/tencent/Hy4": {
-    "provider": "huggingface",
-    "base_model": "Hy4",
-    "mode": "chat",
-    "source": "https://huggingface.co/tencent/Hy4",
-    "input_cost_per_token": 8.34E-7,
-    "output_cost_per_token": 0.000002501,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
+    "supports_tool_choice": true
   },
   "huggingface/azure/deepseek-ai/DeepSeek-V4-Flash": {
     "provider": "huggingface",
@@ -177393,53 +177867,6 @@
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
-  },
-  "huggingface/venice/dphn/Dolphin-Mistral-24B-Venice-Edition": {
-    "provider": "huggingface",
-    "base_model": "Dolphin-Mistral-24B-Venice-Edition",
-    "mode": "chat",
-    "source": "https://huggingface.co/dphn/Dolphin-Mistral-24B-Venice-Edition",
-    "input_cost_per_token": 2E-7,
-    "output_cost_per_token": 9E-7,
-    "max_input_tokens": 128000,
-    "max_tokens": 128000
-  },
-  "huggingface/azure/deepseek-ai/DeepSeek-V4-Pro": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4-Pro",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
-    "input_cost_per_token": 0.00000191,
-    "output_cost_per_token": 0.00000383,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
-  },
-  "huggingface/deepinfra/deepseek-ai/DeepSeek-V4-Pro": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4-Pro",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
-    "input_cost_per_token": 0.0000013,
-    "output_cost_per_token": 0.0000026,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/relace/deepseek-ai/DeepSeek-V4-Pro": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4-Pro",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
-    "input_cost_per_token": 6.829E-7,
-    "output_cost_per_token": 0.0000015591999999999998,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
   },
   "huggingface/amazon-bedrock/meta-llama/Llama-3.3-70B-Instruct": {
     "provider": "huggingface",
@@ -177523,33 +177950,6 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/liquid/LiquidAI/LFM2.5-24B-A2B": {
-    "provider": "huggingface",
-    "base_model": "LFM2.5-24B-A2B",
-    "mode": "chat",
-    "source": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
-    "input_cost_per_token": 5E-8,
-    "output_cost_per_token": 7E-7,
-    "max_input_tokens": 128000,
-    "max_tokens": 128000,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/parasail/Qwen/Qwen3-VL-8B-Instruct": {
-    "provider": "huggingface",
-    "base_model": "Qwen3-VL-8B-Instruct",
-    "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
-    "input_cost_per_token": 2.5E-7,
-    "output_cost_per_token": 7.5E-7,
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/mistral/mistralai/Mistral-Large-4-1T-A52B": {
     "provider": "huggingface",
     "base_model": "Mistral-Large-4-1T-A52B",
@@ -177564,95 +177964,19 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/baseten/reflection/Beam-1.0-501B-A23B": {
+  "huggingface/parasail/Qwen/Qwen3-VL-8B-Instruct": {
     "provider": "huggingface",
-    "base_model": "Beam-1.0-501B-A23B",
+    "base_model": "Qwen3-VL-8B-Instruct",
     "mode": "chat",
-    "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
-    "input_cost_per_token": 4E-7,
-    "output_cost_per_token": 0.0000012,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_response_schema": true
-  },
-  "huggingface/coreweave/reflection/Beam-1.0-501B-A23B": {
-    "provider": "huggingface",
-    "base_model": "Beam-1.0-501B-A23B",
-    "mode": "chat",
-    "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
-    "input_cost_per_token": 3E-7,
-    "output_cost_per_token": 0.000001,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/digitalocean/reflection/Beam-1.0-501B-A23B": {
-    "provider": "huggingface",
-    "base_model": "Beam-1.0-501B-A23B",
-    "mode": "chat",
-    "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
-    "input_cost_per_token": 4E-7,
-    "output_cost_per_token": 0.0000012,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/nebius/reflection/Beam-1.0-501B-A23B": {
-    "provider": "huggingface",
-    "base_model": "Beam-1.0-501B-A23B",
-    "mode": "chat",
-    "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+    "source": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
     "input_cost_per_token": 2.5E-7,
-    "output_cost_per_token": 0.000001,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/together/reflection/Beam-1.0-501B-A23B": {
-    "provider": "huggingface",
-    "base_model": "Beam-1.0-501B-A23B",
-    "mode": "chat",
-    "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
-    "input_cost_per_token": 4E-7,
-    "output_cost_per_token": 0.0000012,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/deepinfra/RadixArk/DaisyRose-27B": {
-    "provider": "huggingface",
-    "base_model": "DaisyRose-27B",
-    "mode": "chat",
-    "source": "https://huggingface.co/RadixArk/DaisyRose-27B",
-    "input_cost_per_token": 1.5E-7,
-    "output_cost_per_token": 0.0000018749999999999998,
+    "output_cost_per_token": 7.5E-7,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
     "supports_vision": true
-  },
-  "huggingface/deepinfra/deepseek-ai/DeepSeek-V3.2": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V3.2",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
-    "input_cost_per_token": 2.6E-7,
-    "output_cost_per_token": 3.7999999999999996E-7,
-    "max_input_tokens": 163840,
-    "max_tokens": 163840,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
   },
   "huggingface/featherless-ai/deepseek-ai/DeepSeek-V3.2": {
     "provider": "huggingface",
@@ -177698,8 +178022,8 @@
     "base_model": "Qwen3.6-35B-A3B",
     "mode": "chat",
     "source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
-    "input_cost_per_token": 1.17E-7,
-    "output_cost_per_token": 8.78E-7,
+    "input_cost_per_token": 1.2E-7,
+    "output_cost_per_token": 9E-7,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
@@ -177775,45 +178099,116 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/together/meta-models/Muse-Spark-Open-816B-A42B": {
+  "huggingface/baseten/reflection/Beam-1.0-501B-A23B": {
     "provider": "huggingface",
-    "base_model": "Muse-Spark-Open-816B-A42B",
+    "base_model": "Beam-1.0-501B-A23B",
     "mode": "chat",
-    "source": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
-    "input_cost_per_token": 0.0000012499999999999999,
-    "output_cost_per_token": 0.00000425,
+    "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+    "input_cost_per_token": 4E-7,
+    "output_cost_per_token": 0.0000012,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_response_schema": true
+  },
+  "huggingface/coreweave/reflection/Beam-1.0-501B-A23B": {
+    "provider": "huggingface",
+    "base_model": "Beam-1.0-501B-A23B",
+    "mode": "chat",
+    "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+    "input_cost_per_token": 3E-7,
+    "output_cost_per_token": 0.000001,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
+    "supports_response_schema": true
   },
-  "huggingface/deepinfra/Qwen/Qwen3.5-35B-A3B": {
+  "huggingface/digitalocean/reflection/Beam-1.0-501B-A23B": {
     "provider": "huggingface",
-    "base_model": "Qwen3.5-35B-A3B",
+    "base_model": "Beam-1.0-501B-A23B",
     "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
-    "input_cost_per_token": 1.4E-7,
+    "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+    "input_cost_per_token": 4E-7,
+    "output_cost_per_token": 0.0000012,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/nebius/reflection/Beam-1.0-501B-A23B": {
+    "provider": "huggingface",
+    "base_model": "Beam-1.0-501B-A23B",
+    "mode": "chat",
+    "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+    "input_cost_per_token": 2.5E-7,
     "output_cost_per_token": 0.000001,
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_response_schema": true,
-    "supports_vision": true
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
   },
-  "huggingface/parasail/Qwen/Qwen3.5-35B-A3B": {
+  "huggingface/reflection/reflection/Beam-1.0-501B-A23B": {
     "provider": "huggingface",
-    "base_model": "Qwen3.5-35B-A3B",
+    "base_model": "Beam-1.0-501B-A23B",
     "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
+    "source": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+    "input_cost_per_token": 1.25E-7,
+    "output_cost_per_token": 4E-7,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576
+  },
+  "huggingface/liquid/LiquidAI/LFM2.5-24B-A2B": {
+    "provider": "huggingface",
+    "base_model": "LFM2.5-24B-A2B",
+    "mode": "chat",
+    "source": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
+    "input_cost_per_token": 5E-8,
+    "output_cost_per_token": 7E-7,
+    "max_input_tokens": 128000,
+    "max_tokens": 128000,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/deepinfra/RadixArk/DaisyRose-27B": {
+    "provider": "huggingface",
+    "base_model": "DaisyRose-27B",
+    "mode": "chat",
+    "source": "https://huggingface.co/RadixArk/DaisyRose-27B",
     "input_cost_per_token": 1.5E-7,
-    "output_cost_per_token": 0.000001,
+    "output_cost_per_token": 0.0000018749999999999998,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
     "supports_vision": true
+  },
+  "huggingface/deepinfra/Qwen/Qwen3-14B": {
+    "provider": "huggingface",
+    "base_model": "Qwen3-14B",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3-14B",
+    "input_cost_per_token": 1.2E-7,
+    "output_cost_per_token": 2.4E-7,
+    "max_input_tokens": 40960,
+    "max_tokens": 40960,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/nextbit/Qwen/Qwen3-14B": {
+    "provider": "huggingface",
+    "base_model": "Qwen3-14B",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3-14B",
+    "input_cost_per_token": 1.7000000000000001E-7,
+    "output_cost_per_token": 3.4000000000000003E-7,
+    "max_input_tokens": 40960,
+    "max_tokens": 40960,
+    "supports_response_schema": true
   },
   "huggingface/deepinfra/thinkingmachines/Inkling-Small": {
     "provider": "huggingface",
@@ -177873,6 +178268,19 @@
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
     "input_cost_per_token": 6E-8,
     "output_cost_per_token": 1.8E-7,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/digitalocean/deepseek-ai/DeepSeek-V4-Flash-0731": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V4-Flash-0731",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
+    "input_cost_per_token": 1.19E-7,
+    "output_cost_per_token": 2.38E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -177943,42 +178351,6 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/deepinfra/meta-llama/Llama-4-Scout-17B-16E-Instruct": {
-    "provider": "huggingface",
-    "base_model": "Llama-4-Scout-17B-16E-Instruct",
-    "mode": "chat",
-    "source": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
-    "input_cost_per_token": 1E-7,
-    "output_cost_per_token": 3E-7,
-    "max_input_tokens": 327680,
-    "max_tokens": 327680,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/deepinfra/Qwen/Qwen3-14B": {
-    "provider": "huggingface",
-    "base_model": "Qwen3-14B",
-    "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3-14B",
-    "input_cost_per_token": 1.2E-7,
-    "output_cost_per_token": 2.4E-7,
-    "max_input_tokens": 40960,
-    "max_tokens": 40960,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/nextbit/Qwen/Qwen3-14B": {
-    "provider": "huggingface",
-    "base_model": "Qwen3-14B",
-    "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3-14B",
-    "input_cost_per_token": 1.7000000000000001E-7,
-    "output_cost_per_token": 3.4000000000000003E-7,
-    "max_input_tokens": 40960,
-    "max_tokens": 40960,
-    "supports_response_schema": true
-  },
   "huggingface/coreweave/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16": {
     "provider": "huggingface",
     "base_model": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
@@ -178030,6 +178402,18 @@
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
+  },
+  "huggingface/deepinfra/meta-llama/Llama-4-Scout-17B-16E-Instruct": {
+    "provider": "huggingface",
+    "base_model": "Llama-4-Scout-17B-16E-Instruct",
+    "mode": "chat",
+    "source": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+    "input_cost_per_token": 1E-7,
+    "output_cost_per_token": 3E-7,
+    "max_input_tokens": 327680,
+    "max_tokens": 327680,
+    "supports_response_schema": true,
+    "supports_vision": true
   },
   "huggingface/baseten/deepseek-ai/DeepSeek-V4-Pro-0813": {
     "provider": "huggingface",
@@ -178178,27 +178562,13 @@
     "base_model": "MiMo-V2.6-Pro-RL",
     "mode": "chat",
     "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
-    "input_cost_per_token": 0.00000264,
-    "output_cost_per_token": 0.00000528,
+    "input_cost_per_token": 0.0000023759999999999998,
+    "output_cost_per_token": 0.0000047519999999999996,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
-  },
-  "huggingface/deepinfra/inclusionAI/LingSante-3.1-air-VL": {
-    "provider": "huggingface",
-    "base_model": "LingSante-3.1-air-VL",
-    "mode": "chat",
-    "source": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
-    "input_cost_per_token": 1.2E-7,
-    "output_cost_per_token": 3.6E-7,
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
   },
   "huggingface/cloudflare/Qwen/Qwen2.5-Coder-32B-Instruct": {
     "provider": "huggingface",
@@ -178234,44 +178604,30 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/coreweave/MiniMaxAI/MiniMax-M3": {
+  "huggingface/deepinfra/Qwen/Qwen3.5-35B-A3B": {
     "provider": "huggingface",
-    "base_model": "MiniMax-M3",
+    "base_model": "Qwen3.5-35B-A3B",
     "mode": "chat",
-    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
-    "input_cost_per_token": 2.3E-7,
-    "output_cost_per_token": 9.6E-7,
+    "source": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
+    "input_cost_per_token": 1.4E-7,
+    "output_cost_per_token": 0.000001,
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/parasail/Qwen/Qwen3.5-35B-A3B": {
+    "provider": "huggingface",
+    "base_model": "Qwen3.5-35B-A3B",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
+    "input_cost_per_token": 1.5E-7,
+    "output_cost_per_token": 0.000001,
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/deepinfra/MiniMaxAI/MiniMax-M3": {
-    "provider": "huggingface",
-    "base_model": "MiniMax-M3",
-    "mode": "chat",
-    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
-    "input_cost_per_token": 2.8E-7,
-    "output_cost_per_token": 0.0000011,
-    "max_input_tokens": 524288,
-    "max_tokens": 524288,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_vision": true
-  },
-  "huggingface/parasail/MiniMaxAI/MiniMax-M3": {
-    "provider": "huggingface",
-    "base_model": "MiniMax-M3",
-    "mode": "chat",
-    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
-    "input_cost_per_token": 3E-7,
-    "output_cost_per_token": 0.0000012,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
     "supports_vision": true
   },
   "huggingface/baseten/zai-org/GLM-5.2": {
@@ -178389,19 +178745,6 @@
     "supports_function_calling": true,
     "supports_tool_choice": true
   },
-  "huggingface/together/zai-org/GLM-5.2": {
-    "provider": "huggingface",
-    "base_model": "GLM-5.2",
-    "mode": "chat",
-    "source": "https://huggingface.co/zai-org/GLM-5.2",
-    "input_cost_per_token": 0.0000014,
-    "output_cost_per_token": 0.0000044,
-    "max_input_tokens": 1048575,
-    "max_tokens": 1048575,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
   "huggingface/wafer/zai-org/GLM-5.2": {
     "provider": "huggingface",
     "base_model": "GLM-5.2",
@@ -178409,19 +178752,6 @@
     "source": "https://huggingface.co/zai-org/GLM-5.2",
     "input_cost_per_token": 7E-9,
     "output_cost_per_token": 0.0000057999999999999995,
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/deepinfra/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-    "provider": "huggingface",
-    "base_model": "MiMo-V2.6-Flash-RL",
-    "mode": "chat",
-    "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
-    "input_cost_per_token": 1.4E-7,
-    "output_cost_per_token": 2.8E-7,
     "max_input_tokens": 1048576,
     "max_tokens": 1048576,
     "supports_function_calling": true,
@@ -178551,15 +178881,15 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/together/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
+  "huggingface/deepinfra/inclusionAI/LingSante-3.1-air-VL": {
     "provider": "huggingface",
-    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "base_model": "LingSante-3.1-air-VL",
     "mode": "chat",
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "input_cost_per_token": 1.5E-7,
-    "output_cost_per_token": 5E-7,
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
+    "source": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+    "input_cost_per_token": 1.2E-7,
+    "output_cost_per_token": 3.6E-7,
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
@@ -178689,17 +179019,45 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/groq/MiniMaxAI/MiniMax-M2.7": {
+  "huggingface/coreweave/MiniMaxAI/MiniMax-M3": {
     "provider": "huggingface",
-    "base_model": "MiniMax-M2.7",
+    "base_model": "MiniMax-M3",
     "mode": "chat",
-    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7",
-    "input_cost_per_token": 6E-7,
-    "output_cost_per_token": 0.0000018,
-    "max_input_tokens": 196608,
-    "max_tokens": 196608,
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+    "input_cost_per_token": 2.3E-7,
+    "output_cost_per_token": 9.6E-7,
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
     "supports_function_calling": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/deepinfra/MiniMaxAI/MiniMax-M3": {
+    "provider": "huggingface",
+    "base_model": "MiniMax-M3",
+    "mode": "chat",
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+    "input_cost_per_token": 2.8E-7,
+    "output_cost_per_token": 0.0000011,
+    "max_input_tokens": 524288,
+    "max_tokens": 524288,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "huggingface/parasail/MiniMaxAI/MiniMax-M3": {
+    "provider": "huggingface",
+    "base_model": "MiniMax-M3",
+    "mode": "chat",
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+    "input_cost_per_token": 3E-7,
+    "output_cost_per_token": 0.0000012,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
   },
   "huggingface/coreweave/moonshotai/Kimi-K2.7-Code": {
     "provider": "huggingface",
@@ -178751,6 +179109,8 @@
     "output_cost_per_token": 0.000006,
     "max_input_tokens": 1000000,
     "max_tokens": 1000000,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
     "supports_response_schema": true
   },
   "huggingface/featherless-ai/XiaomiMiMo/MiMo-V2.6-Flash-MOPD": {
@@ -178852,18 +179212,6 @@
     "supports_tool_choice": true,
     "supports_vision": true
   },
-  "huggingface/amazon-bedrock/zai-org/GLM-5": {
-    "provider": "huggingface",
-    "base_model": "GLM-5",
-    "mode": "chat",
-    "source": "https://huggingface.co/zai-org/GLM-5",
-    "input_cost_per_token": 0.000001,
-    "output_cost_per_token": 0.0000032,
-    "max_input_tokens": 202752,
-    "max_tokens": 202752,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
-  },
   "huggingface/digitalocean/MiniMaxAI/MiniMax-M2.5": {
     "provider": "huggingface",
     "base_model": "MiniMax-M2.5",
@@ -178905,19 +179253,17 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/deepinfra/Qwen/Qwen3.5-27B": {
+  "huggingface/groq/MiniMaxAI/MiniMax-M2.7": {
     "provider": "huggingface",
-    "base_model": "Qwen3.5-27B",
+    "base_model": "MiniMax-M2.7",
     "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3.5-27B",
-    "input_cost_per_token": 2.6E-7,
-    "output_cost_per_token": 0.0000026,
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7",
+    "input_cost_per_token": 6E-7,
+    "output_cost_per_token": 0.0000018,
+    "max_input_tokens": 196608,
+    "max_tokens": 196608,
     "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
+    "supports_tool_choice": true
   },
   "huggingface/coreweave/ibm-granite/granite-4.2-8b": {
     "provider": "huggingface",
@@ -178991,19 +179337,6 @@
     "output_cost_per_token": 1.5E-7,
     "max_input_tokens": 128000,
     "max_tokens": 128000,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/deepinfra/deepseek-ai/DeepSeek-V3": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V3",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
-    "input_cost_per_token": 3.2E-7,
-    "output_cost_per_token": 8.9E-7,
-    "max_input_tokens": 163840,
-    "max_tokens": 163840,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
@@ -179233,6 +179566,32 @@
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
+  },
+  "huggingface/amazon-bedrock/zai-org/GLM-5": {
+    "provider": "huggingface",
+    "base_model": "GLM-5",
+    "mode": "chat",
+    "source": "https://huggingface.co/zai-org/GLM-5",
+    "input_cost_per_token": 0.000001,
+    "output_cost_per_token": 0.0000032,
+    "max_input_tokens": 202752,
+    "max_tokens": 202752,
+    "supports_function_calling": true,
+    "supports_tool_choice": true
+  },
+  "huggingface/deepinfra/Qwen/Qwen3.5-27B": {
+    "provider": "huggingface",
+    "base_model": "Qwen3.5-27B",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3.5-27B",
+    "input_cost_per_token": 2.6E-7,
+    "output_cost_per_token": 0.0000026,
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
   },
   "huggingface/deepinfra/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8": {
     "provider": "huggingface",
@@ -180883,15 +181242,57 @@
       "mx-central-1"
     ]
   },
-  "cloudflare/workers-ai/@cf/openai/gpt-oss-120b": {
+  "cloudflare/workers-ai/@cf/aisingapore/gemma-sea-lion-v4-27b-it": {
     "base_model": "cloudflare/workers-ai/",
     "mode": "chat",
-    "input_cost_per_token": 3.5E-7,
-    "output_cost_per_token": 7.5E-7,
+    "input_cost_per_token": 3.51E-7,
+    "output_cost_per_token": 5.55E-7,
     "source": "https://models.dev/api.json",
     "max_input_tokens": 128000,
-    "max_output_tokens": 16384,
-    "max_tokens": 16384,
+    "max_output_tokens": 128000,
+    "max_tokens": 128000,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/aisingapore/gemma-sea-lion-v4-27b-it": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 3.51E-7,
+    "output_cost_per_token": 5.55E-7,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 128000,
+    "max_output_tokens": 128000,
+    "max_tokens": 128000,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/zai-org/glm-5.3": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 0.0000014,
+    "output_cost_per_token": 0.0000044,
+    "source": "https://models.dev/api.json",
+    "cache_read_input_token_cost": 2.6E-7,
+    "supports_prompt_caching": true,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "max_tokens": 1048576,
     "supported_modalities": [
       "text"
     ],
@@ -180903,20 +181304,22 @@
     "supports_reasoning": true,
     "reasoning_effort_levels": [
       "low",
-      "medium",
-      "high"
+      "high",
+      "max"
     ],
     "provider": "cloudflare"
   },
-  "workers-ai/workers-ai/@cf/openai/gpt-oss-120b": {
+  "workers-ai/workers-ai/@cf/zai-org/glm-5.3": {
     "base_model": "cloudflare/workers-ai/",
     "mode": "chat",
-    "input_cost_per_token": 3.5E-7,
-    "output_cost_per_token": 7.5E-7,
+    "input_cost_per_token": 0.0000014,
+    "output_cost_per_token": 0.0000044,
     "source": "https://models.dev/api.json",
-    "max_input_tokens": 128000,
-    "max_output_tokens": 16384,
-    "max_tokens": 16384,
+    "cache_read_input_token_cost": 2.6E-7,
+    "supports_prompt_caching": true,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "max_tokens": 1048576,
     "supported_modalities": [
       "text"
     ],
@@ -180928,9 +181331,141 @@
     "supports_reasoning": true,
     "reasoning_effort_levels": [
       "low",
-      "medium",
-      "high"
+      "high",
+      "max"
     ],
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/zai-org/glm-4.7-flash": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 6.05E-8,
+    "output_cost_per_token": 4E-7,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 131072,
+    "max_tokens": 131072,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_response_schema": true,
+    "supports_reasoning": true,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/zai-org/glm-4.7-flash": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 6.05E-8,
+    "output_cost_per_token": 4E-7,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 131072,
+    "max_tokens": 131072,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_response_schema": true,
+    "supports_reasoning": true,
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/cloudflare/clairic-flash": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 1E-7,
+    "output_cost_per_token": 0,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 65536,
+    "max_output_tokens": 65536,
+    "max_tokens": 65536,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": false,
+    "supports_response_schema": true,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/cloudflare/clairic-flash": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 1E-7,
+    "output_cost_per_token": 0,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 65536,
+    "max_output_tokens": 65536,
+    "max_tokens": 65536,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": false,
+    "supports_response_schema": true,
+    "supports_reasoning": false,
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/google/gemma-4-26b-a4b-it": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 1E-7,
+    "output_cost_per_token": 3E-7,
+    "source": "https://models.dev/api.json",
+    "cache_read_input_token_cost": 5E-8,
+    "supports_prompt_caching": true,
+    "max_input_tokens": 256000,
+    "max_output_tokens": 16384,
+    "max_tokens": 16384,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": true,
+    "supports_response_schema": true,
+    "supports_reasoning": true,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/google/gemma-4-26b-a4b-it": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 1E-7,
+    "output_cost_per_token": 3E-7,
+    "source": "https://models.dev/api.json",
+    "cache_read_input_token_cost": 5E-8,
+    "supports_prompt_caching": true,
+    "max_input_tokens": 256000,
+    "max_output_tokens": 16384,
+    "max_tokens": 16384,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": true,
+    "supports_response_schema": true,
+    "supports_reasoning": true,
     "provider": "workers-ai"
   },
   "cloudflare/workers-ai/@cf/openai/gpt-oss-20b": {
@@ -180983,63 +181518,53 @@
     ],
     "provider": "workers-ai"
   },
-  "cloudflare/workers-ai/@cf/deepseek-ai/deepseek-v4.1-flash-1214": {
+  "cloudflare/workers-ai/@cf/openai/gpt-oss-120b": {
     "base_model": "cloudflare/workers-ai/",
     "mode": "chat",
-    "input_cost_per_token": 3E-7,
-    "output_cost_per_token": 0.0000012,
+    "input_cost_per_token": 3.5E-7,
+    "output_cost_per_token": 7.5E-7,
     "source": "https://models.dev/api.json",
-    "cache_read_input_token_cost": 6E-9,
-    "supports_prompt_caching": true,
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 384000,
-    "max_tokens": 384000,
+    "max_input_tokens": 128000,
+    "max_output_tokens": 16384,
+    "max_tokens": 16384,
     "supported_modalities": [
-      "text",
-      "image"
+      "text"
     ],
     "supported_output_modalities": [
       "text"
     ],
-    "supports_vision": true,
     "supports_function_calling": true,
     "supports_response_schema": true,
     "supports_reasoning": true,
     "reasoning_effort_levels": [
-      "none",
       "low",
-      "high",
-      "max"
+      "medium",
+      "high"
     ],
     "provider": "cloudflare"
   },
-  "workers-ai/workers-ai/@cf/deepseek-ai/deepseek-v4.1-flash-1214": {
+  "workers-ai/workers-ai/@cf/openai/gpt-oss-120b": {
     "base_model": "cloudflare/workers-ai/",
     "mode": "chat",
-    "input_cost_per_token": 3E-7,
-    "output_cost_per_token": 0.0000012,
+    "input_cost_per_token": 3.5E-7,
+    "output_cost_per_token": 7.5E-7,
     "source": "https://models.dev/api.json",
-    "cache_read_input_token_cost": 6E-9,
-    "supports_prompt_caching": true,
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 384000,
-    "max_tokens": 384000,
+    "max_input_tokens": 128000,
+    "max_output_tokens": 16384,
+    "max_tokens": 16384,
     "supported_modalities": [
-      "text",
-      "image"
+      "text"
     ],
     "supported_output_modalities": [
       "text"
     ],
-    "supports_vision": true,
     "supports_function_calling": true,
     "supports_response_schema": true,
     "supports_reasoning": true,
     "reasoning_effort_levels": [
-      "none",
       "low",
-      "high",
-      "max"
+      "medium",
+      "high"
     ],
     "provider": "workers-ai"
   },
@@ -181078,6 +181603,174 @@
       "text"
     ],
     "supports_function_calling": true,
+    "supports_reasoning": false,
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 2.93E-7,
+    "output_cost_per_token": 0.000002253,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 24000,
+    "max_output_tokens": 24000,
+    "max_tokens": 24000,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 2.93E-7,
+    "output_cost_per_token": 0.000002253,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 24000,
+    "max_output_tokens": 24000,
+    "max_tokens": 24000,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/meta/llama-3.2-11b-vision-instruct": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 4.85E-8,
+    "output_cost_per_token": 6.76E-7,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 128000,
+    "max_output_tokens": 128000,
+    "max_tokens": 128000,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": false,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/meta/llama-3.2-11b-vision-instruct": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 4.85E-8,
+    "output_cost_per_token": 6.76E-7,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 128000,
+    "max_output_tokens": 128000,
+    "max_tokens": 128000,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": false,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/meta/llama-guard-3-8b": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 4.84E-7,
+    "output_cost_per_token": 3E-8,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 131072,
+    "max_tokens": 131072,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/meta/llama-guard-3-8b": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 4.84E-7,
+    "output_cost_per_token": 3E-8,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 131072,
+    "max_tokens": 131072,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/meta/llama-4-scout-17b-16e-instruct": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 2.7E-7,
+    "output_cost_per_token": 8.5E-7,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 131000,
+    "max_output_tokens": 16384,
+    "max_tokens": 16384,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": true,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/meta/llama-4-scout-17b-16e-instruct": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 2.7E-7,
+    "output_cost_per_token": 8.5E-7,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 131000,
+    "max_output_tokens": 16384,
+    "max_tokens": 16384,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": true,
+    "supports_response_schema": false,
     "supports_reasoning": false,
     "provider": "workers-ai"
   },
@@ -181145,90 +181838,6 @@
     ],
     "provider": "workers-ai"
   },
-  "cloudflare/workers-ai/@cf/mistralai/mistral-small-3.1-24b-instruct": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 3.51E-7,
-    "output_cost_per_token": 5.55E-7,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 128000,
-    "max_output_tokens": 128000,
-    "max_tokens": 128000,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": true,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/mistralai/mistral-small-3.1-24b-instruct": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 3.51E-7,
-    "output_cost_per_token": 5.55E-7,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 128000,
-    "max_output_tokens": 128000,
-    "max_tokens": 128000,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": true,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/qwen/qwen2.5-coder-32b-instruct": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 6.6E-7,
-    "output_cost_per_token": 0.000001,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 32768,
-    "max_output_tokens": 32768,
-    "max_tokens": 32768,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": false,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/qwen/qwen2.5-coder-32b-instruct": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 6.6E-7,
-    "output_cost_per_token": 0.000001,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 32768,
-    "max_output_tokens": 32768,
-    "max_tokens": 32768,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": false,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
   "cloudflare/workers-ai/@cf/qwen/qwen3.8-27b": {
     "base_model": "cloudflare/workers-ai/",
     "mode": "chat",
@@ -181287,41 +181896,57 @@
     ],
     "provider": "workers-ai"
   },
-  "cloudflare/workers-ai/@cf/google/gemma-4-26b-a4b-it": {
+  "cloudflare/workers-ai/@cf/qwen/qwen2.5-coder-32b-instruct": {
     "base_model": "cloudflare/workers-ai/",
     "mode": "chat",
-    "input_cost_per_token": 1E-7,
-    "output_cost_per_token": 3E-7,
+    "input_cost_per_token": 6.6E-7,
+    "output_cost_per_token": 0.000001,
     "source": "https://models.dev/api.json",
-    "cache_read_input_token_cost": 5E-8,
-    "supports_prompt_caching": true,
-    "max_input_tokens": 256000,
-    "max_output_tokens": 16384,
-    "max_tokens": 16384,
+    "max_input_tokens": 32768,
+    "max_output_tokens": 32768,
+    "max_tokens": 32768,
     "supported_modalities": [
-      "text",
-      "image"
+      "text"
     ],
     "supported_output_modalities": [
       "text"
     ],
-    "supports_vision": true,
-    "supports_function_calling": true,
-    "supports_response_schema": true,
-    "supports_reasoning": true,
+    "supports_function_calling": false,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
     "provider": "cloudflare"
   },
-  "workers-ai/workers-ai/@cf/google/gemma-4-26b-a4b-it": {
+  "workers-ai/workers-ai/@cf/qwen/qwen2.5-coder-32b-instruct": {
     "base_model": "cloudflare/workers-ai/",
     "mode": "chat",
-    "input_cost_per_token": 1E-7,
-    "output_cost_per_token": 3E-7,
+    "input_cost_per_token": 6.6E-7,
+    "output_cost_per_token": 0.000001,
     "source": "https://models.dev/api.json",
-    "cache_read_input_token_cost": 5E-8,
+    "max_input_tokens": 32768,
+    "max_output_tokens": 32768,
+    "max_tokens": 32768,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/deepseek-ai/deepseek-v4.1-flash-1214": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 3E-7,
+    "output_cost_per_token": 0.0000012,
+    "source": "https://models.dev/api.json",
+    "cache_read_input_token_cost": 6E-9,
     "supports_prompt_caching": true,
-    "max_input_tokens": 256000,
-    "max_output_tokens": 16384,
-    "max_tokens": 16384,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 384000,
+    "max_tokens": 384000,
     "supported_modalities": [
       "text",
       "image"
@@ -181333,6 +181958,86 @@
     "supports_function_calling": true,
     "supports_response_schema": true,
     "supports_reasoning": true,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "high",
+      "max"
+    ],
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/deepseek-ai/deepseek-v4.1-flash-1214": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 3E-7,
+    "output_cost_per_token": 0.0000012,
+    "source": "https://models.dev/api.json",
+    "cache_read_input_token_cost": 6E-9,
+    "supports_prompt_caching": true,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 384000,
+    "max_tokens": 384000,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": true,
+    "supports_response_schema": true,
+    "supports_reasoning": true,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "high",
+      "max"
+    ],
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/mistralai/mistral-small-3.1-24b-instruct": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 3.51E-7,
+    "output_cost_per_token": 5.55E-7,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 128000,
+    "max_output_tokens": 128000,
+    "max_tokens": 128000,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": true,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/mistralai/mistral-small-3.1-24b-instruct": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "input_cost_per_token": 3.51E-7,
+    "output_cost_per_token": 5.55E-7,
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 128000,
+    "max_output_tokens": 128000,
+    "max_tokens": 128000,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": true,
+    "supports_response_schema": false,
+    "supports_reasoning": false,
     "provider": "workers-ai"
   },
   "cloudflare/workers-ai/@cf/ibm-granite/granite-4.0-h-micro": {
@@ -181374,382 +182079,6 @@
     "supports_response_schema": false,
     "supports_reasoning": false,
     "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/zai-org/glm-4.7-flash": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 6.05E-8,
-    "output_cost_per_token": 4E-7,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 131072,
-    "max_output_tokens": 131072,
-    "max_tokens": 131072,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_response_schema": true,
-    "supports_reasoning": true,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/zai-org/glm-4.7-flash": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 6.05E-8,
-    "output_cost_per_token": 4E-7,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 131072,
-    "max_output_tokens": 131072,
-    "max_tokens": 131072,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_response_schema": true,
-    "supports_reasoning": true,
-    "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/zai-org/glm-5.3": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 0.0000014,
-    "output_cost_per_token": 0.0000044,
-    "source": "https://models.dev/api.json",
-    "cache_read_input_token_cost": 2.6E-7,
-    "supports_prompt_caching": true,
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_response_schema": true,
-    "supports_reasoning": true,
-    "reasoning_effort_levels": [
-      "low",
-      "high",
-      "max"
-    ],
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/zai-org/glm-5.3": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 0.0000014,
-    "output_cost_per_token": 0.0000044,
-    "source": "https://models.dev/api.json",
-    "cache_read_input_token_cost": 2.6E-7,
-    "supports_prompt_caching": true,
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_response_schema": true,
-    "supports_reasoning": true,
-    "reasoning_effort_levels": [
-      "low",
-      "high",
-      "max"
-    ],
-    "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/aisingapore/gemma-sea-lion-v4-27b-it": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 3.51E-7,
-    "output_cost_per_token": 5.55E-7,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 128000,
-    "max_output_tokens": 128000,
-    "max_tokens": 128000,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": false,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/aisingapore/gemma-sea-lion-v4-27b-it": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 3.51E-7,
-    "output_cost_per_token": 5.55E-7,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 128000,
-    "max_output_tokens": 128000,
-    "max_tokens": 128000,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": false,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/meta/llama-4-scout-17b-16e-instruct": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 2.7E-7,
-    "output_cost_per_token": 8.5E-7,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 131000,
-    "max_output_tokens": 16384,
-    "max_tokens": 16384,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": true,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/meta/llama-4-scout-17b-16e-instruct": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 2.7E-7,
-    "output_cost_per_token": 8.5E-7,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 131000,
-    "max_output_tokens": 16384,
-    "max_tokens": 16384,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": true,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 2.93E-7,
-    "output_cost_per_token": 0.000002253,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 24000,
-    "max_output_tokens": 24000,
-    "max_tokens": 24000,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 2.93E-7,
-    "output_cost_per_token": 0.000002253,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 24000,
-    "max_output_tokens": 24000,
-    "max_tokens": 24000,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/meta/llama-guard-3-8b": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 4.84E-7,
-    "output_cost_per_token": 3E-8,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 131072,
-    "max_output_tokens": 131072,
-    "max_tokens": 131072,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": false,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/meta/llama-guard-3-8b": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 4.84E-7,
-    "output_cost_per_token": 3E-8,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 131072,
-    "max_output_tokens": 131072,
-    "max_tokens": 131072,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": false,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/meta/llama-3.2-11b-vision-instruct": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 4.85E-8,
-    "output_cost_per_token": 6.76E-7,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 128000,
-    "max_output_tokens": 128000,
-    "max_tokens": 128000,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": false,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/meta/llama-3.2-11b-vision-instruct": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 4.85E-8,
-    "output_cost_per_token": 6.76E-7,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 128000,
-    "max_output_tokens": 128000,
-    "max_tokens": 128000,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": false,
-    "supports_response_schema": false,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/cloudflare/clairic-flash": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 1E-7,
-    "output_cost_per_token": 0,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 65536,
-    "max_output_tokens": 65536,
-    "max_tokens": 65536,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": false,
-    "supports_response_schema": true,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/cloudflare/clairic-flash": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "input_cost_per_token": 1E-7,
-    "output_cost_per_token": 0,
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 65536,
-    "max_output_tokens": 65536,
-    "max_tokens": 65536,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": false,
-    "supports_response_schema": true,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
-  "azure/fw-kimi-k3.1-pro": {
-    "base_model": "fw-kimi-k3.1-pro",
-    "mode": "chat",
-    "input_cost_per_token": 0.0000025,
-    "output_cost_per_token": 0.0000125,
-    "source": "https://models.dev/api.json",
-    "cache_read_input_token_cost": 2.5E-7,
-    "supports_prompt_caching": true,
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": true,
-    "supports_response_schema": true,
-    "supports_reasoning": true,
-    "reasoning_effort_levels": [
-      "low",
-      "medium",
-      "high",
-      "max"
-    ],
-    "provider": "azure"
   },
   "azure/cohere-embed-v-4-0": {
     "base_model": "embed-v-4-0",
