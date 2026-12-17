@@ -10346,7 +10346,6 @@
     "prompt_cache_min_tokens": 2048,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "is_deprecated": true,
     "deprecation_date": "2026-02-19",
     "deprecation_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
@@ -10848,7 +10847,6 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "supports_cache_point": false,
     "is_deprecated": true,
@@ -11072,7 +11070,6 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
     "is_deprecated": true,
     "max_tokens": 8192,
@@ -11293,7 +11290,6 @@
     "supports_vision": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "is_deprecated": true,
     "deprecation_date": "2026-11-13",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
@@ -11518,7 +11514,6 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "is_deprecated": true,
     "max_tokens": 8192,
     "model_parameters": [
@@ -11773,7 +11768,6 @@
     "supports_vision": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
     "is_deprecated": true,
     "deprecation_date": "2026-01-05",
@@ -12207,7 +12201,6 @@
     "supports_tool_choice": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "supports_cache_point": false,
     "max_tokens": 8191,
@@ -12665,7 +12658,6 @@
     "prompt_cache_min_tokens": 1024,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "max_tokens": 32000,
     "tool_use_system_prompt_tokens": 159,
     "model_parameters": [
@@ -14494,35 +14486,8 @@
     },
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "supports_audio_input": false,
-    "supports_audio_output": false,
-    "supported_regions": [
-      "us-east-1",
-      "us-east-2",
-      "us-west-1",
-      "us-west-2",
-      "eu-central-1",
-      "eu-north-1",
-      "eu-south-1",
-      "eu-south-2",
-      "eu-west-1",
-      "eu-west-3",
-      "ap-east-2",
-      "ap-northeast-1",
-      "ap-northeast-2",
-      "ap-northeast-3",
-      "ap-south-1",
-      "ap-south-2",
-      "ap-southeast-1",
-      "ap-southeast-2",
-      "ap-southeast-3",
-      "ap-southeast-4",
-      "ap-southeast-5",
-      "ap-southeast-7",
-      "il-central-1"
-    ],
-    "max_tokens": 64000,
     "is_deprecated": true,
+    "max_tokens": 64000,
     "tool_use_system_prompt_tokens": 159,
     "model_parameters": [
       {
@@ -18218,35 +18183,8 @@
     },
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "supports_audio_input": false,
-    "supports_audio_output": false,
-    "supported_regions": [
-      "us-east-1",
-      "us-east-2",
-      "us-west-1",
-      "us-west-2",
-      "eu-central-1",
-      "eu-north-1",
-      "eu-south-1",
-      "eu-south-2",
-      "eu-west-1",
-      "eu-west-3",
-      "ap-east-2",
-      "ap-northeast-1",
-      "ap-northeast-2",
-      "ap-northeast-3",
-      "ap-south-1",
-      "ap-south-2",
-      "ap-southeast-1",
-      "ap-southeast-2",
-      "ap-southeast-3",
-      "ap-southeast-4",
-      "ap-southeast-5",
-      "ap-southeast-7",
-      "il-central-1"
-    ],
-    "max_tokens": 64000,
     "is_deprecated": true,
+    "max_tokens": 64000,
     "tool_use_system_prompt_tokens": 159,
     "model_parameters": [
       {
@@ -72914,7 +72852,6 @@
     "supports_tool_choice": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
     "max_tokens": 8191,
     "model_parameters": [
@@ -79503,7 +79440,6 @@
     "supports_tool_choice": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
     "max_tokens": 8191,
     "model_parameters": [
@@ -82943,7 +82879,6 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
     "is_deprecated": true,
     "max_tokens": 4096,
@@ -85785,7 +85720,6 @@
     "supports_tool_choice": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
     "max_tokens": 8191,
     "model_parameters": [
@@ -90448,6 +90382,8 @@
     "supports_vision": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
+    "max_tokens": 4096,
+    "supports_cache_point": false,
     "supports_audio_input": false,
     "supports_audio_output": false,
     "supported_regions": [
@@ -90469,8 +90405,6 @@
       "ap-southeast-2",
       "sa-east-1"
     ],
-    "max_tokens": 4096,
-    "supports_cache_point": false,
     "is_deprecated": true,
     "model_parameters": [
       {
@@ -91992,7 +91926,7 @@
     "base_model": "claude-3-7-sonnet",
     "max_input_tokens": 200000,
     "max_output_tokens": 8192,
-    "source": "https://aws.amazon.com/bedrock/pricing/",
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-west-1/index.json",
     "supports_assistant_prefill": true,
     "supports_computer_use": true,
     "supports_function_calling": true,
@@ -92443,6 +92377,8 @@
     "supports_vision": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
+    "max_tokens": 4096,
+    "supports_cache_point": false,
     "supports_audio_input": false,
     "supports_audio_output": false,
     "supported_regions": [
@@ -92464,8 +92400,6 @@
       "ap-southeast-2",
       "sa-east-1"
     ],
-    "max_tokens": 4096,
-    "supports_cache_point": false,
     "is_deprecated": true,
     "model_parameters": [
       {
@@ -94686,7 +94620,6 @@
     "supports_tool_choice": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
     "max_tokens": 8191,
     "model_parameters": [
@@ -96909,7 +96842,6 @@
     "prompt_cache_min_tokens": 2048,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "is_deprecated": true,
     "deprecation_date": "2026-02-19",
     "deprecation_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
@@ -148334,7 +148266,6 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "supports_cache_point": false,
     "is_deprecated": true,
@@ -148558,7 +148489,6 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
     "is_deprecated": true,
     "max_tokens": 8192,
@@ -148782,7 +148712,6 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "is_deprecated": true,
     "max_tokens": 8192,
     "model_parameters": [
@@ -150135,35 +150064,8 @@
     },
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "supports_audio_input": false,
-    "supports_audio_output": false,
-    "supported_regions": [
-      "us-east-1",
-      "us-east-2",
-      "us-west-1",
-      "us-west-2",
-      "eu-central-1",
-      "eu-north-1",
-      "eu-south-1",
-      "eu-south-2",
-      "eu-west-1",
-      "eu-west-3",
-      "ap-east-2",
-      "ap-northeast-1",
-      "ap-northeast-2",
-      "ap-northeast-3",
-      "ap-south-1",
-      "ap-south-2",
-      "ap-southeast-1",
-      "ap-southeast-2",
-      "ap-southeast-3",
-      "ap-southeast-4",
-      "ap-southeast-5",
-      "ap-southeast-7",
-      "il-central-1"
-    ],
-    "max_tokens": 64000,
     "is_deprecated": true,
+    "max_tokens": 64000,
     "tool_use_system_prompt_tokens": 159,
     "model_parameters": [
       {
@@ -170787,6 +170689,15 @@
         "supported_endpoints": [
           "/v1/chat/completions",
           "/v1/completions"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Seed",
+        "type": "number",
+        "supported_endpoints": [
+          "/v1/chat/completions",
+          "/v1/responses"
         ]
       },
       {
@@ -203476,35 +203387,8 @@
     },
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "supports_audio_input": false,
-    "supports_audio_output": false,
-    "supported_regions": [
-      "us-east-1",
-      "us-east-2",
-      "us-west-1",
-      "us-west-2",
-      "eu-central-1",
-      "eu-north-1",
-      "eu-south-1",
-      "eu-south-2",
-      "eu-west-1",
-      "eu-west-3",
-      "ap-east-2",
-      "ap-northeast-1",
-      "ap-northeast-2",
-      "ap-northeast-3",
-      "ap-south-1",
-      "ap-south-2",
-      "ap-southeast-1",
-      "ap-southeast-2",
-      "ap-southeast-3",
-      "ap-southeast-4",
-      "ap-southeast-5",
-      "ap-southeast-7",
-      "il-central-1"
-    ],
-    "max_tokens": 64000,
     "is_deprecated": true,
+    "max_tokens": 64000,
     "tool_use_system_prompt_tokens": 159,
     "model_parameters": [
       {
@@ -216623,6 +216507,9 @@
   "gpt-4o-mini-search-preview": {
     "mode": "chat",
     "base_model": "gpt-4o-mini-search",
+    "deprecation_date": "2026-07-23",
+    "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
+    "successor_model": "gpt-5.6-terra",
     "max_input_tokens": 128000,
     "max_output_tokens": 16384,
     "fedramp_uplift_multiplier": 1.1,
@@ -216637,6 +216524,7 @@
     "supports_web_search": true,
     "provider": "openai",
     "web_search_billing_unit": "per_request",
+    "is_deprecated": true,
     "max_tokens": 16384,
     "model_parameters": [
       {
@@ -218358,6 +218246,9 @@
   "gpt-4o-search-preview": {
     "mode": "chat",
     "base_model": "gpt-4o-search",
+    "deprecation_date": "2026-07-23",
+    "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
+    "successor_model": "gpt-5.6-terra",
     "max_input_tokens": 128000,
     "max_output_tokens": 16384,
     "fedramp_uplift_multiplier": 1.1,
@@ -218372,6 +218263,7 @@
     "supports_web_search": true,
     "provider": "openai",
     "web_search_billing_unit": "per_request",
+    "is_deprecated": true,
     "max_tokens": 16384,
     "model_parameters": [
       {
@@ -358854,7 +358746,6 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_assistant_prefill": true,
     "supports_cache_point": false,
     "is_deprecated": true,
@@ -359078,7 +358969,6 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
     "is_deprecated": true,
     "max_tokens": 8192,
@@ -359302,7 +359192,6 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "is_deprecated": true,
     "max_tokens": 8192,
     "model_parameters": [
@@ -359757,7 +359646,6 @@
     "supports_vision": true,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_cache_point": false,
     "is_deprecated": true,
     "deprecation_date": "2026-01-05",
@@ -360925,7 +360813,6 @@
     "prompt_cache_min_tokens": 1024,
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
     "max_tokens": 32000,
     "tool_use_system_prompt_tokens": 159,
     "model_parameters": [
@@ -361896,35 +361783,8 @@
     },
     "supports_tool_schema_defs": true,
     "provider": "bedrock",
-    "supports_audio_input": false,
-    "supports_audio_output": false,
-    "supported_regions": [
-      "us-east-1",
-      "us-east-2",
-      "us-west-1",
-      "us-west-2",
-      "eu-central-1",
-      "eu-north-1",
-      "eu-south-1",
-      "eu-south-2",
-      "eu-west-1",
-      "eu-west-3",
-      "ap-east-2",
-      "ap-northeast-1",
-      "ap-northeast-2",
-      "ap-northeast-3",
-      "ap-south-1",
-      "ap-south-2",
-      "ap-southeast-1",
-      "ap-southeast-2",
-      "ap-southeast-3",
-      "ap-southeast-4",
-      "ap-southeast-5",
-      "ap-southeast-7",
-      "il-central-1"
-    ],
-    "max_tokens": 64000,
     "is_deprecated": true,
+    "max_tokens": 64000,
     "tool_use_system_prompt_tokens": 159,
     "model_parameters": [
       {
@@ -483853,7 +483713,7 @@
     "base_model": "gemini-2.5-flash-native-audio",
     "deprecation_date": "2027-03-31",
     "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "max_input_tokens": 1048576,
     "max_output_tokens": 8192,
     "source": "https://ai.google.dev/pricing",
@@ -1005736,9 +1005596,7 @@
     "supports_prompt_caching": true,
     "supports_response_schema": true,
     "supports_vision": true,
-    "supports_tool_schema_defs": true,
-    "supports_audio_input": false,
-    "supports_audio_output": false
+    "supports_tool_schema_defs": true
   },
   "bedrock/anthropic.claude-sonnet-4-5-20250929-v1:0": {
     "mode": "image_generation",
@@ -1076751,7 +1076609,7 @@
     "base_model": "claude-3-7-sonnet",
     "max_input_tokens": 200000,
     "max_output_tokens": 8192,
-    "source": "https://aws.amazon.com/bedrock/pricing/",
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-east-1/index.json",
     "supports_assistant_prefill": true,
     "supports_computer_use": true,
     "supports_function_calling": true,
@@ -1128856,6 +1128714,25 @@
       "shared_group": "gemini-3"
     },
     "web_search_billing_unit": "per_query",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "cache_read_input_token_cost": 1.5E-7,
+        "cache_read_input_token_cost_batches": 7.5E-8,
+        "cache_read_input_token_cost_flex": 7.5E-8,
+        "input_cost_per_token": 0.0000015,
+        "input_cost_per_token_batches": 7.5E-7,
+        "input_cost_per_token_flex": 7.5E-7,
+        "output_cost_per_reasoning_token": 0.0000075,
+        "output_cost_per_token": 0.0000075,
+        "output_cost_per_token_batches": 0.00000375,
+        "output_cost_per_token_flex": 0.00000375,
+        "input_cost_per_token_priority": 0.0000027,
+        "output_cost_per_token_priority": 0.0000135,
+        "cache_read_input_token_cost_priority": 2.7E-7,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "provider": "vertex_ai",
     "supports_audio_output": false,
     "supports_code_execution": true,
@@ -1128934,6 +1128811,25 @@
       "shared_group": "gemini-3"
     },
     "web_search_billing_unit": "per_query",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "cache_read_input_token_cost": 1.5E-7,
+        "cache_read_input_token_cost_batches": 7.5E-8,
+        "cache_read_input_token_cost_flex": 7.5E-8,
+        "input_cost_per_token": 0.0000015,
+        "input_cost_per_token_batches": 7.5E-7,
+        "input_cost_per_token_flex": 7.5E-7,
+        "output_cost_per_reasoning_token": 0.0000075,
+        "output_cost_per_token": 0.0000075,
+        "output_cost_per_token_batches": 0.00000375,
+        "output_cost_per_token_flex": 0.00000375,
+        "input_cost_per_token_priority": 0.0000027,
+        "output_cost_per_token_priority": 0.0000135,
+        "cache_read_input_token_cost_priority": 2.7E-7,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "provider": "vertex_ai",
     "max_tokens": 65536,
     "supports_audio_output": false,
@@ -1129009,6 +1128905,25 @@
     "supports_web_search": true,
     "supports_search_tools_with_functions": true,
     "web_search_billing_unit": "per_query",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "cache_read_input_token_cost": 1.5E-7,
+        "cache_read_input_token_cost_batches": 7.5E-8,
+        "cache_read_input_token_cost_flex": 7.5E-8,
+        "cache_read_input_token_cost_priority": 2.7E-7,
+        "input_cost_per_token": 0.0000015,
+        "input_cost_per_token_batches": 7.5E-7,
+        "input_cost_per_token_flex": 7.5E-7,
+        "input_cost_per_token_priority": 0.0000027,
+        "output_cost_per_reasoning_token": 0.0000075,
+        "output_cost_per_token": 0.0000075,
+        "output_cost_per_token_batches": 0.00000375,
+        "output_cost_per_token_flex": 0.00000375,
+        "output_cost_per_token_priority": 0.0000135,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "provider": "vertex_ai",
     "service_tiers": [
       "priority",
@@ -1129136,6 +1129051,20 @@
     "supports_web_search": true,
     "supports_search_tools_with_functions": true,
     "web_search_billing_unit": "per_query",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "cache_read_input_token_cost": 2E-7,
+        "cache_read_input_token_cost_batches": 1E-7,
+        "input_cost_per_audio_token": 0.000002,
+        "input_cost_per_token": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_reasoning_token": 0.00001,
+        "output_cost_per_token": 0.00001,
+        "output_cost_per_token_batches": 0.000005,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "provider": "gemini",
     "max_tokens": 65536,
     "model_parameters": [
@@ -1129494,6 +1129423,25 @@
       "shared_group": "gemini-3"
     },
     "web_search_billing_unit": "per_query",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "cache_read_input_token_cost": 1.5E-7,
+        "cache_read_input_token_cost_batches": 7.5E-8,
+        "cache_read_input_token_cost_flex": 7.5E-8,
+        "input_cost_per_token": 0.0000015,
+        "input_cost_per_token_batches": 7.5E-7,
+        "input_cost_per_token_flex": 7.5E-7,
+        "output_cost_per_reasoning_token": 0.0000075,
+        "output_cost_per_token": 0.0000075,
+        "output_cost_per_token_batches": 0.00000375,
+        "output_cost_per_token_flex": 0.00000375,
+        "input_cost_per_token_priority": 0.0000027,
+        "output_cost_per_token_priority": 0.0000135,
+        "cache_read_input_token_cost_priority": 2.7E-7,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "provider": "gemini",
     "supports_code_execution": true,
     "supports_file_search": true,
@@ -1129566,6 +1129514,25 @@
     },
     "web_search_billing_unit": "per_query",
     "successor_model": "gemini/gemini-3.8-flash",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "cache_read_input_token_cost": 1.5E-7,
+        "cache_read_input_token_cost_batches": 7.5E-8,
+        "cache_read_input_token_cost_flex": 7.5E-8,
+        "input_cost_per_token": 0.0000015,
+        "input_cost_per_token_batches": 7.5E-7,
+        "input_cost_per_token_flex": 7.5E-7,
+        "output_cost_per_reasoning_token": 0.0000075,
+        "output_cost_per_token": 0.0000075,
+        "output_cost_per_token_batches": 0.00000375,
+        "output_cost_per_token_flex": 0.00000375,
+        "input_cost_per_token_priority": 0.0000027,
+        "output_cost_per_token_priority": 0.0000135,
+        "cache_read_input_token_cost_priority": 2.7E-7,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "provider": "gemini",
     "max_tokens": 65536,
     "supports_code_execution": true,
@@ -1129639,6 +1129606,25 @@
     },
     "web_search_billing_unit": "per_query",
     "supports_computer_use": true,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "cache_read_input_token_cost": 1.5E-7,
+        "cache_read_input_token_cost_batches": 7.5E-8,
+        "cache_read_input_token_cost_flex": 7.5E-8,
+        "input_cost_per_token": 0.0000015,
+        "input_cost_per_token_batches": 7.5E-7,
+        "input_cost_per_token_flex": 7.5E-7,
+        "output_cost_per_reasoning_token": 0.0000075,
+        "output_cost_per_token": 0.0000075,
+        "output_cost_per_token_batches": 0.00000375,
+        "output_cost_per_token_flex": 0.00000375,
+        "input_cost_per_token_priority": 0.0000027,
+        "output_cost_per_token_priority": 0.0000135,
+        "cache_read_input_token_cost_priority": 2.7E-7,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "provider": "gemini",
     "service_tiers": [
       "priority",
@@ -1146106,6 +1146092,15 @@
     "supports_web_search": true,
     "supports_search_tools_with_functions": true,
     "web_search_billing_unit": "per_query",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_audio_token": 0.000002,
+        "input_cost_per_token": 0.000002,
+        "output_cost_per_token": 0.00001,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "provider": "gemini",
     "model_parameters": [
       {
@@ -1160114,11 +1160109,11 @@
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
+    "supports_prompt_caching": false,
     "source": "https://openrouter.ai/api/v1/models",
     "supports_audio_input": false,
     "supports_pdf_input": false,
     "supports_vision": false,
-    "supports_prompt_caching": false,
     "supports_reasoning": false,
     "supports_web_search": false,
     "model_parameters": [
@@ -1186734,6 +1186729,7 @@
     "max_tokens": 163840,
     "supports_function_calling": true,
     "supports_tool_choice": true,
+    "supports_response_schema": true,
     "model_parameters": [
       {
         "id": "max_tokens",
@@ -1186750,10 +1186746,7 @@
           "/v1/completions"
         ]
       }
-    ],
-    "supports_prompt_caching": true,
-    "supports_response_schema": true,
-    "supports_vision": false
+    ]
   },
   "huggingface/nscale/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B": {
     "mode": "chat",
@@ -1225443,6 +1225436,22 @@
     ],
     "regional_processing_uplift_multiplier_eu": 1.1,
     "regional_processing_uplift_multiplier_us": 1.1,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-03-01T08:00:00Z",
+        "cache_creation_input_token_cost_above_12hr_above_272k_tokens_ultrafast": 0.00006,
+        "cache_creation_input_token_cost_above_12hr_ultrafast": 0.00003,
+        "cache_creation_input_token_cost_above_272k_tokens_ultrafast": 0.00003,
+        "cache_creation_input_token_cost_ultrafast": 0.000015,
+        "cache_read_input_token_cost_above_272k_tokens_ultrafast": 0.0000012,
+        "cache_read_input_token_cost_ultrafast": 6E-7,
+        "input_cost_per_token_above_272k_tokens_ultrafast": 0.000024,
+        "input_cost_per_token_ultrafast": 0.000012,
+        "output_cost_per_token_above_272k_tokens_ultrafast": 0.00009,
+        "output_cost_per_token_ultrafast": 0.00006,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      }
+    ],
     "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -1225772,6 +1225781,22 @@
     ],
     "regional_processing_uplift_multiplier_eu": 1.1,
     "regional_processing_uplift_multiplier_us": 1.1,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-03-01T08:00:00Z",
+        "cache_creation_input_token_cost_above_12hr_above_272k_tokens_ultrafast": 0.00024,
+        "cache_creation_input_token_cost_above_12hr_ultrafast": 0.00012,
+        "cache_creation_input_token_cost_above_272k_tokens_ultrafast": 0.00012,
+        "cache_creation_input_token_cost_ultrafast": 0.00006,
+        "cache_read_input_token_cost_above_272k_tokens_ultrafast": 0.0000048,
+        "cache_read_input_token_cost_ultrafast": 0.0000024,
+        "input_cost_per_token_above_272k_tokens_ultrafast": 0.000096,
+        "input_cost_per_token_ultrafast": 0.000048,
+        "output_cost_per_token_above_272k_tokens_ultrafast": 0.00036,
+        "output_cost_per_token_ultrafast": 0.00024,
+        "source": "https://developers.openai.com/api/docs/pricing"
+      }
+    ],
     "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -1228901,6 +1228926,74 @@
         ]
       }
     ]
+  },
+  "meta/muse-ember-1.1": {
+    "mode": "responses",
+    "base_model": "muse-ember-1.1",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 524288,
+    "source": "https://dev.meta.ai/docs/pricing-rate-limits",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_minimal_reasoning_effort": true,
+    "supports_none_reasoning_effort": false,
+    "supports_parallel_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "provider": "meta"
+  },
+  "muse-ember-1.1": {
+    "mode": "responses",
+    "base_model": "muse-ember-1.1",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 524288,
+    "source": "https://dev.meta.ai/docs/pricing-rate-limits",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_minimal_reasoning_effort": true,
+    "supports_none_reasoning_effort": false,
+    "supports_parallel_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "provider": "meta"
   },
   "azure/gpt-realtime-2.1-2026-07-07": {
     "successor_model": "azure/gpt-live-1",
@@ -1233674,7 +1233767,7 @@
     "metadata": {
       "notes": "TypeSafe AI Jev 1.14.0, provider-hosted by TypeSafe AI and served through Unity Gateway, queried through the System One API. The proprietary pricing page lists 'Jev 1.14' at 0.600 DBU per 1M input tokens; input_cost_per_token is that times $0.070 per DBU. Output is free. No cache rates are published, so cache tokens bill at the input rate."
     },
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -1233851,13 +1233944,13 @@
     "supports_prompt_caching": true,
     "supports_response_schema": true,
     "supports_reasoning": true,
-    "source": "https://docs.sailresearch.com/models",
+    "source": "https://docs.sailresearch.com/pricing",
     "provider": "sail",
     "base_model": "kimi-k3"
   },
   "sail/zai-org/GLM-5.3": {
     "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "supports_function_calling": true,
     "supports_tool_choice": true,
@@ -1233870,14 +1233963,14 @@
   },
   "sail/zai-org/GLM-5.3-Flash": {
     "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true,
     "supports_reasoning": true,
-    "source": "https://docs.sailresearch.com/models",
+    "source": "https://docs.sailresearch.com/pricing",
     "provider": "sail",
     "base_model": "glm-5.3-flash"
   },
@@ -1233909,14 +1234002,40 @@
   },
   "sail/deepseek-ai/DeepSeek-V4.1-Flash": {
     "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
+    "max_output_tokens": 384000,
     "mode": "chat",
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true,
     "supports_reasoning": true,
-    "source": "https://docs.sailresearch.com/models",
+    "source": "https://docs.sailresearch.com/pricing",
+    "provider": "sail",
+    "base_model": "deepseek-v4.1-flash"
+  },
+  "sail/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_prompt_caching": true,
+    "supports_response_schema": true,
+    "supports_reasoning": true,
+    "source": "https://docs.sailresearch.com/pricing",
+    "provider": "sail",
+    "base_model": "deepseek-v4.1-flash"
+  },
+  "sail/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_prompt_caching": true,
+    "supports_response_schema": true,
+    "supports_reasoning": true,
+    "source": "https://docs.sailresearch.com/pricing",
     "provider": "sail",
     "base_model": "deepseek-v4.1-flash"
   },
@@ -1234633,6 +1234752,33 @@
     "provider": "fal_ai",
     "base_model": "tripo3d/h3.1/multiview-to-3d"
   },
+  "fal_ai/tripo3d/h3.5/text-to-3d": {
+    "metadata": {
+      "comment": "text-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+    },
+    "mode": "image_generation",
+    "source": "https://fal.ai/models/tripo3d/h3.5/text-to-3d",
+    "provider": "fal_ai",
+    "base_model": "tripo3d/h3.5/text-to-3d"
+  },
+  "fal_ai/tripo3d/h3.5/image-to-3d": {
+    "metadata": {
+      "comment": "image-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+    },
+    "mode": "image_generation",
+    "source": "https://fal.ai/models/tripo3d/h3.5/image-to-3d",
+    "provider": "fal_ai",
+    "base_model": "tripo3d/h3.5/image-to-3d"
+  },
+  "fal_ai/tripo3d/h3.5/multiview-to-3d": {
+    "metadata": {
+      "comment": "multiview-to-3D, returns a mesh; fal bills $0.01 per credit and reports the credit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+    },
+    "mode": "image_generation",
+    "source": "https://fal.ai/models/tripo3d/h3.5/multiview-to-3d",
+    "provider": "fal_ai",
+    "base_model": "tripo3d/h3.5/multiview-to-3d"
+  },
   "fal_ai/fal-ai/hunyuan-3d/v3.1/pro/image-to-3d": {
     "metadata": {
       "comment": "image-to-3D, returns a mesh; fal bills $0.02 per unit and reports the unit count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
@@ -1235052,7 +1235198,7 @@
     "base_model": "minimax"
   },
   "gemini-live-2.5-flash-native-audio": {
-    "deprecation_date": "2026-12-13",
+    "deprecation_date": "2027-03-31",
     "deprecation_source": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
     "successor_model": "gemini-3.8-live",
     "max_input_tokens": 131072,
@@ -1235087,8 +1235233,7 @@
     "supports_web_search": true,
     "gemini_native_audio": true,
     "provider": "vertex_ai",
-    "base_model": "gemini-live-2.5-flash-native-audio",
-    "is_deprecated": true
+    "base_model": "gemini-live-2.5-flash-native-audio"
   },
   "vertex_ai/gemini-3.8-flash-cyber": {
     "max_input_tokens": 1048576,
@@ -1237824,7 +1237969,7 @@
   },
   "parallel_ai/decision": {
     "max_input_tokens": 32000,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://docs.parallel.ai/getting-started/pricing#decisions-api",
     "supported_endpoints": [
       "/v1/decisions",
@@ -1237877,7 +1238022,7 @@
   },
   "perplexity/pplx-decider-v1.2": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://docs.perplexity.ai/docs/decisions/quickstart",
     "provider": "perplexity",
     "base_model": "pplx-decider"
@@ -1237888,7 +1238033,7 @@
   },
   "perplexity/pplx-decider-flash-v1.2": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://docs.perplexity.ai/docs/decisions/quickstart",
     "provider": "perplexity",
     "base_model": "pplx-decider-flash"
@@ -1239443,7 +1239588,7 @@
   },
   "vercel_ai_gateway/openai/gpt-6-luna-decisions": {
     "max_input_tokens": 1050000,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://ai-gateway.vercel.sh/v1/models",
     "provider": "vercel_ai_gateway",
     "base_model": "gpt-6-luna-decisions"
@@ -1239453,7 +1239598,7 @@
     "metadata": {
       "notes": "Vercel AI Gateway model list entry typesafe-ai/jev, read 2026-11-09: input 0.000000042 per token, output 0, context window 32000. A direct /v1/decisions probe with a 768x768 input_image answered 200 on 2026-11-10, while a 96x96 one answered 400 invalid request body."
     },
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://ai-gateway.vercel.sh/v1/models",
     "supported_modalities": [
       "text",
@@ -1239469,7 +1239614,7 @@
     "metadata": {
       "notes": "Vercel AI Gateway model list entry typesafe-ai/jev-1.13.0, read 2026-11-09: input 0.000000042 per token, output 0, context window 32000. Direct /v1/decisions probes on 2026-11-10 asking whether a 768x768 picture is a smooth gradient answered 0.99 for a gradient and 0.12 for solid gray."
     },
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://ai-gateway.vercel.sh/v1/models",
     "supported_modalities": [
       "text",
@@ -1239484,7 +1239629,7 @@
     "metadata": {
       "notes": "Vercel AI Gateway model list entry typesafe-ai/jev-1.14.0, read 2026-11-09: input 0.000000042 per token, output 0, context window 32000. Direct /v1/decisions probes on 2026-11-10 asking whether a 768x768 picture is a smooth gradient answered 0.84 for a gradient and 0.13 for solid gray."
     },
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://ai-gateway.vercel.sh/v1/models",
     "supported_modalities": [
       "text",
@@ -1239494,6 +1239639,29 @@
     "supports_vision": true,
     "provider": "vercel_ai_gateway",
     "base_model": "typesafe-ai/jev-1.14.0"
+  },
+  "vercel_ai_gateway/typesafe-ai/jev-1.16.0": {
+    "max_input_tokens": 32000,
+    "metadata": {
+      "notes": "Vercel AI Gateway model list entry typesafe-ai/jev-1.16.0, read 2026-12-16: input 0.000000021 per token, output 0, context window 32000. That is TypeSafe's introductory rate. Vercel's list states no end date, so the scheduled price follows TypeSafe's models page, which applies the standard $0.042 per million input tokens from January 1, 2027 at 00:00 UTC."
+    },
+    "mode": "decisions",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T00:00:00Z",
+        "input_cost_per_token": 4.2E-8,
+        "source": "https://docs.typesafe.ai/models"
+      }
+    ],
+    "source": "https://ai-gateway.vercel.sh/v1/models",
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_box_questions": true,
+    "supports_vision": true,
+    "provider": "vercel_ai_gateway",
+    "base_model": "typesafe-ai/jev-1.16.0"
   },
   "vertex_ai/chirp_3": {
     "metadata": {
@@ -1239783,6 +1239951,49 @@
     "supports_xhigh_reasoning_effort": true,
     "provider": "vertex_ai",
     "base_model": "muse-ember-1.0"
+  },
+  "vertex_ai/meta/muse-ember-1.1": {
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 524288,
+    "mode": "responses",
+    "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/meta/muse-ember-1-1",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supported_regions": [
+      "global"
+    ],
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_minimal_reasoning_effort": true,
+    "supports_native_structured_output": true,
+    "supports_none_reasoning_effort": false,
+    "supports_pdf_input": false,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "provider": "vertex_ai",
+    "base_model": "muse-ember-1.1",
+    "default_reasoning_effort": "max",
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "supports_forced_tool_choice": false,
+    "supports_reasoning_effort": true,
+    "supports_tool_choice": false
   },
   "vertex_ai/meta/muse-spark-1.3": {
     "max_input_tokens": 1048576,
@@ -1240308,7 +1240519,7 @@
     "regional_processing_uplift_multiplier_us": 1.1
   },
   "gemini/gemini-3.1-flash-live-preview": {
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "max_input_tokens": 131072,
     "max_output_tokens": 65536,
     "mode": "realtime",
@@ -1240375,6 +1240586,21 @@
     ],
     "supports_prompt_caching": false,
     "supports_speech_metadata": true,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 0.000001,
+        "input_cost_per_token_batches": 5E-7,
+        "input_cost_per_token_flex": 5E-7,
+        "input_cost_per_token_priority": 0.0000018,
+        "output_cost_per_audio_token": 0.000018,
+        "output_cost_per_token": 0.000018,
+        "output_cost_per_token_batches": 0.000009,
+        "output_cost_per_token_flex": 0.000009,
+        "output_cost_per_token_priority": 0.0000324,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "provider": "gemini",
     "base_model": "gemini-3.8-flash-tts"
   },
@@ -1240388,6 +1240614,21 @@
     ],
     "supports_prompt_caching": false,
     "supports_speech_metadata": true,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 0.000001,
+        "input_cost_per_token_batches": 5E-7,
+        "input_cost_per_token_flex": 5E-7,
+        "input_cost_per_token_priority": 0.0000018,
+        "output_cost_per_audio_token": 0.000012,
+        "output_cost_per_token": 0.000012,
+        "output_cost_per_token_batches": 0.000006,
+        "output_cost_per_token_flex": 0.000006,
+        "output_cost_per_token_priority": 0.0000216,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      }
+    ],
     "provider": "gemini",
     "base_model": "gemini-3.8-flash-lite-tts"
   },
@@ -1240400,6 +1240641,7 @@
     "base_model": "search"
   },
   "us.openai.gpt-daybreak-blue-5.6-sol": {
+    "supports_bedrock_converse_reasoning_effort_block": true,
     "supports_bedrock_runtime_chat_completions_response_format": true,
     "supports_bedrock_converse_tool_result_images": false,
     "max_input_tokens": 922000,
@@ -1240466,6 +1240708,7 @@
     "max_tokens": 1050000
   },
   "global.openai.gpt-daybreak-blue-5.6-sol": {
+    "supports_bedrock_converse_reasoning_effort_block": true,
     "supports_bedrock_runtime_chat_completions_response_format": true,
     "supports_bedrock_converse_tool_result_images": false,
     "max_input_tokens": 922000,
@@ -1240596,6 +1240839,7 @@
     "max_tokens": 128000
   },
   "us.openai.gpt-daybreak-blue-6-sol": {
+    "supports_bedrock_converse_reasoning_effort_block": true,
     "supports_bedrock_runtime_chat_completions_response_format": true,
     "supports_bedrock_converse_tool_result_images": false,
     "max_input_tokens": 922000,
@@ -1240662,6 +1240906,7 @@
     "max_tokens": 128000
   },
   "global.openai.gpt-daybreak-blue-6-sol": {
+    "supports_bedrock_converse_reasoning_effort_block": true,
     "supports_bedrock_runtime_chat_completions_response_format": true,
     "supports_bedrock_converse_tool_result_images": false,
     "max_input_tokens": 922000,
@@ -1240792,6 +1241037,7 @@
     "max_tokens": 128000
   },
   "us.openai.gpt-daybreak-blue-6-luna": {
+    "supports_bedrock_converse_reasoning_effort_block": true,
     "supports_bedrock_runtime_chat_completions_response_format": true,
     "supports_bedrock_converse_tool_result_images": false,
     "max_input_tokens": 922000,
@@ -1240858,6 +1241104,7 @@
     "max_tokens": 128000
   },
   "global.openai.gpt-daybreak-blue-6-luna": {
+    "supports_bedrock_converse_reasoning_effort_block": true,
     "supports_bedrock_runtime_chat_completions_response_format": true,
     "supports_bedrock_converse_tool_result_images": false,
     "max_input_tokens": 922000,
@@ -1241743,8 +1241990,13 @@
       "/v1/images/generations",
       "/v1/images/edits"
     ],
+    "provider_specific_entry": {
+      "volcengine_image": {
+        "output_cost_per_image_4K": 0.079
+      }
+    },
     "metadata": {
-      "comment": "BytePlus ModelArk list price in USD (price page last updated 2026-11-24, fetched 2026-11-25): $0.008 per input image and $0.020 per output image at P <= 1536^2 x 1.05^2 (2,601,123.84) pixels, $0.035 above. Base field is the 2K tier. Layer decomposition outputs bill at the same per-image rate."
+      "comment": "BytePlus ModelArk list price in USD (price page fetched 2026-12-16): $0.008 per input image and $0.020 per output image at P <= 1536^2 x 1.05^2 (2,601,123.84) pixels, $0.035 up to 2048^2 x 1.05^2 (4,624,220.16), and $0.079 above that up to 2880^2. Base field is the 2K tier. Layer decomposition outputs bill at the same per-image rate."
     },
     "provider": "volcengine",
     "base_model": "dola-seedream-5-5"
@@ -1245505,7 +1245757,7 @@
     "supports_vision": true,
     "supports_web_search": true,
     "gemini_audio_only_live": true,
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supports_response_schema": false,
     "provider": "gemini",
     "base_model": "gemini-3.8-live"
@@ -1245534,7 +1245786,7 @@
     "supports_vision": true,
     "supports_web_search": true,
     "gemini_audio_only_live": true,
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "supports_reasoning": true,
     "supports_response_schema": false,
     "provider": "gemini",
@@ -1245853,7 +1246105,8 @@
     "supports_tool_choice": true,
     "supports_vision": false,
     "provider": "aiand",
-    "base_model": "motif-technologies/motif-3"
+    "base_model": "motif-technologies/motif-3",
+    "is_deprecated": true
   },
   "aiand/openai/gpt-oss-120b": {
     "max_input_tokens": 131072,
@@ -1245941,7 +1246194,7 @@
   },
   "bespoke/nimble-latest": {
     "max_input_tokens": 8192,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://github.com/bespokelabsai/nimble",
     "supported_endpoints": [
       "/v1/systemone"
@@ -1245954,7 +1246207,7 @@
   },
   "bespoke/nimble": {
     "max_input_tokens": 8192,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://ollama.com/library/nimble",
     "supported_endpoints": [
       "/v1/systemone"
@@ -1245967,7 +1246220,7 @@
   },
   "bespoke/bespokelabs/Bespoke-Nimble-9B": {
     "max_input_tokens": 8192,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://github.com/bespokelabsai/nimble",
     "supported_endpoints": [
       "/v1/systemone"
@@ -1245979,7 +1246232,7 @@
     "base_model": "bespokelabs/bespoke-nimble-9b"
   },
   "laya/english": {
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://github.com/NandhaKishorM/laya",
     "supported_endpoints": [
       "/v1/systemone"
@@ -1245991,7 +1246244,7 @@
     "base_model": "english"
   },
   "laya/multilingual": {
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://github.com/NandhaKishorM/laya",
     "supported_endpoints": [
       "/v1/systemone"
@@ -1246003,7 +1246256,7 @@
     "base_model": "multilingual"
   },
   "laya/typed-decisions": {
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://github.com/NandhaKishorM/laya",
     "supported_endpoints": [
       "/v1/systemone"
@@ -1246015,7 +1246268,7 @@
     "base_model": "typed-decisions"
   },
   "strands_decider/strands-decider-2B-hobson-v19": {
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://huggingface.co/StrandsAgents/strands-decider-2B-hobson-v19",
     "metadata": {
       "notes": "Self-hosted decision model; infrastructure costs are paid separately"
@@ -1246025,7 +1246278,7 @@
   },
   "nace/drex-v1.0": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://console.nace.ai/docs/drex/reference/models",
     "supports_vision": true,
     "provider": "nace",
@@ -1246033,7 +1246286,7 @@
   },
   "nace/drex-v1.5": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://console.nace.ai/docs/drex/reference/models",
     "supports_vision": true,
     "provider": "nace",
@@ -1246041,14 +1246294,14 @@
   },
   "nace/drex-v2.0": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://console.nace.ai/docs/drex/reference/models",
     "provider": "nace",
     "base_model": "drex"
   },
   "nace/drex-latest": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://console.nace.ai/docs/drex/reference/models",
     "supports_vision": true,
     "provider": "nace",
@@ -1246056,7 +1246309,7 @@
   },
   "nace/drex-max": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://console.nace.ai/docs/drex/guides/drex-max",
     "supports_vision": true,
     "provider": "nace",
@@ -1246064,7 +1246317,7 @@
   },
   "nace/drex-max-v1.1": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://console.nace.ai/docs/drex/guides/drex-max",
     "supports_vision": true,
     "provider": "nace",
@@ -1246130,6 +1246383,25 @@
     "base_model": "jev-1.14.0",
     "supports_decisions": true
   },
+  "typesafe/jev-1.16.0": {
+    "max_input_tokens": 65536,
+    "metadata": {
+      "notes": "TypeSafe's models page, read 2026-12-16: 50% off Jev 1.16 API usage through December 31, 2026 (UTC), the introductory rate for jev-1.16.0 is $0.021 per million input tokens and the standard rate of $0.042 applies from January 1, 2027 at 00:00 UTC."
+    },
+    "mode": "decisions",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T00:00:00Z",
+        "input_cost_per_token": 4.2E-8,
+        "source": "https://docs.typesafe.ai/models"
+      }
+    ],
+    "source": "https://docs.typesafe.ai/models",
+    "supports_box_questions": true,
+    "supports_vision": true,
+    "provider": "typesafe",
+    "base_model": "jev-1.16.0"
+  },
   "typesafe/jev-latest": {
     "max_input_tokens": 65536,
     "mode": "decisions",
@@ -1246156,7 +1246428,17 @@
   },
   "typesafe/jev-preview": {
     "max_input_tokens": 65536,
+    "metadata": {
+      "notes": "The models page, read 2026-12-16, points the jev-preview alias to jev-1.16.0, so it carries that row's price. TypeSafe's models page, read 2026-12-16: 50% off Jev 1.16 API usage through December 31, 2026 (UTC), the introductory rate for jev-1.16.0 is $0.021 per million input tokens and the standard rate of $0.042 applies from January 1, 2027 at 00:00 UTC."
+    },
     "mode": "decisions",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T00:00:00Z",
+        "input_cost_per_token": 4.2E-8,
+        "source": "https://docs.typesafe.ai/models"
+      }
+    ],
     "source": "https://docs.typesafe.ai/models",
     "supports_box_questions": true,
     "supports_vision": false,
@@ -1246180,7 +1246462,7 @@
   },
   "eu_jev/eu-jeff-1.0.0": {
     "max_input_tokens": 32768,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://eu-jev.com/docs",
     "supported_endpoints": [
       "/v1/systemone"
@@ -1246190,7 +1246472,7 @@
   },
   "eu_jev/eu-jeff-latest": {
     "max_input_tokens": 32768,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://eu-jev.com/docs",
     "supported_endpoints": [
       "/v1/systemone"
@@ -1246276,7 +1246558,7 @@
   },
   "fireworks_ai/accounts/fireworks/routers/rune": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://docs.fireworks.ai",
     "provider": "fireworks_ai",
     "base_model": "accounts/fireworks/routers/rune"
@@ -1247642,6 +1247924,15 @@
       "/v1/audio/speech"
     ],
     "supports_speech_metadata": true,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 0.000001,
+        "output_cost_per_audio_token": 0.000018,
+        "output_cost_per_token": 0.000018,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "provider": "vertex_ai",
     "base_model": "gemini-3.8-flash-tts"
   },
@@ -1247654,6 +1247945,15 @@
       "/v1/audio/speech"
     ],
     "supports_speech_metadata": true,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 0.000001,
+        "output_cost_per_audio_token": 0.000012,
+        "output_cost_per_token": 0.000012,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "provider": "vertex_ai",
     "base_model": "gemini-3.8-flash-lite-tts"
   },
@@ -1247702,10 +1248002,10 @@
     "is_deprecated": true
   },
   "global.zai.glm-5.3": {
-    "max_input_tokens": 1000000,
+    "max_input_tokens": 872000,
     "max_output_tokens": 128000,
     "mode": "chat",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
+    "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -1247725,10 +1248025,10 @@
     "base_model": "glm"
   },
   "us.zai.glm-5.3": {
-    "max_input_tokens": 1000000,
+    "max_input_tokens": 872000,
     "max_output_tokens": 128000,
     "mode": "chat",
-    "source": "https://aws.amazon.com/bedrock/pricing/",
+    "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -1248194,6 +1248494,17 @@
     "supports_web_search": true,
     "supports_search_tools_with_functions": true,
     "web_search_billing_unit": "per_query",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "cache_read_input_token_cost": 2E-7,
+        "input_cost_per_audio_token": 0.000002,
+        "input_cost_per_token": 0.000002,
+        "output_cost_per_reasoning_token": 0.00001,
+        "output_cost_per_token": 0.00001,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "provider": "vertex_ai",
     "base_model": "gemini-robotics-er-2"
   },
@@ -1248689,6 +1249000,23 @@
     ],
     "provider": "meta",
     "base_model": "muse-image-1.0"
+  },
+  "meta/muse-image-2.0": {
+    "mode": "image_generation",
+    "source": "https://dev.meta.ai/docs/pricing-rate-limits",
+    "supported_endpoints": [
+      "/v1/images/generations",
+      "/v1/images/edits"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "image"
+    ],
+    "provider": "meta",
+    "base_model": "muse-image-2.0"
   },
   "fireworks_ai/accounts/fireworks/models/minimax-m3p1-flash": {
     "max_input_tokens": 1048576,
@@ -1249686,6 +1250014,20 @@
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "responses",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-03-01T08:00:00Z",
+        "cache_creation_input_token_cost_above_272k_tokens_ultrafast": 0.000132,
+        "cache_creation_input_token_cost_ultrafast": 0.000066,
+        "cache_read_input_token_cost_above_272k_tokens_ultrafast": 0.00000528,
+        "cache_read_input_token_cost_ultrafast": 0.00000264,
+        "input_cost_per_token_above_272k_tokens_ultrafast": 0.0001056,
+        "input_cost_per_token_ultrafast": 0.0000528,
+        "output_cost_per_token_above_272k_tokens_ultrafast": 0.000396,
+        "output_cost_per_token_ultrafast": 0.000264,
+        "source": "https://aws.amazon.com/bedrock/pricing/"
+      }
+    ],
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-openai.html",
     "supported_endpoints": [
       "/v1/responses",
@@ -1263579,6 +1263921,26 @@
     "provider": "fal_ai",
     "base_model": "muse-image/text-to-image"
   },
+  "fal_ai/meta/muse-image-2": {
+    "mode": "image_generation",
+    "source": "https://fal.ai/models/meta/muse-image-2",
+    "supported_endpoints": [
+      "/v1/images/generations"
+    ],
+    "provider": "fal_ai",
+    "base_model": "muse-image-2"
+  },
+  "fal_ai/meta/muse-image-2/edit": {
+    "mode": "image_generation",
+    "source": "https://fal.ai/models/meta/muse-image-2/edit",
+    "supported_endpoints": [
+      "/v1/images/edits",
+      "/v1/images/generations"
+    ],
+    "supports_vision": true,
+    "provider": "fal_ai",
+    "base_model": "muse-image-2/edit"
+  },
   "fal_ai/minimax/h3-max-turbo/extend-video": {
     "metadata": {
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 768p rate"
@@ -1270115,21 +1270477,32 @@
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The Databricks pricing page says cache write pricing for Gemini 4 Hydrogen (33.482 DBU per 1M tokens, 60.268 Priority) is effective as of January 12, 2027, so until then cache writes bill at the input rate. Gemini 4 Hydrogen on Databricks is available only through Unity Gateway with the model service name system.ai.gemini-4-hydrogen on a global endpoint, and Databricks supports text input only."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The Databricks pricing page says cache write pricing for Gemini 4 Hydrogen (33.482 DBU per 1M tokens, 60.268 Priority) is effective as of January 12, 2027, so until then cache writes bill at the input rate. Gemini 4 Hydrogen on Databricks is available only through Unity Gateway with the model service name system.ai.gemini-4-hydrogen on a global endpoint, and Databricks accepts text, image, video, and audio inputs."
     },
     "mode": "chat",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-12T08:00:00Z",
+        "cache_creation_input_token_cost": 0.00000234374,
+        "cache_creation_input_token_cost_priority": 0.00000421876,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
-      "text"
+      "text",
+      "image",
+      "audio",
+      "video"
     ],
     "supported_output_modalities": [
       "text"
     ],
-    "supports_audio_input": false,
+    "supports_audio_input": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_video_input": false,
-    "supports_vision": false,
+    "supports_video_input": true,
+    "supports_vision": true,
     "provider": "databricks",
     "base_model": "system.ai.gemini-4-hydrogen"
   },
@@ -1270735,6 +1271108,15 @@
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "responses",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-05-17T08:00:00Z",
+        "cache_read_input_token_cost": 5E-8,
+        "input_cost_per_token": 0.000001,
+        "output_cost_per_token": 0.000005,
+        "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+      }
+    ],
     "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
     "supported_endpoints": [
       "/v1/responses"
@@ -1270751,6 +1271133,15 @@
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "responses",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-05-17T08:00:00Z",
+        "cache_read_input_token_cost": 1E-8,
+        "input_cost_per_token": 1E-7,
+        "output_cost_per_token": 5E-7,
+        "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+      }
+    ],
     "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
     "supported_endpoints": [
       "/v1/responses"
@@ -1270787,14 +1271178,14 @@
   },
   "openrouter/inception/mercury-decide": {
     "max_input_tokens": 65536,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://openrouter.ai/inception/mercury-decide",
     "provider": "openrouter",
     "base_model": "mercury-decide"
   },
   "openrouter/inception/mercury-decide:free": {
     "max_input_tokens": 65536,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://openrouter.ai/inception/mercury-decide:free",
     "provider": "openrouter",
     "base_model": "mercury-decide"
@@ -1270811,7 +1271202,7 @@
   },
   "openrouter/liquid/d1": {
     "max_input_tokens": 65536,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://openrouter.ai/liquid/d1",
     "provider": "openrouter",
     "base_model": "liquid/d1"
@@ -1270829,7 +1271220,7 @@
   },
   "openrouter/perplexity/pplx-decider-v1.1-27b": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://openrouter.ai/perplexity/pplx-decider-v1.1-27b",
     "provider": "openrouter",
     "base_model": "pplx-decider-v1.1-27b"
@@ -1288954,14 +1289345,14 @@
   },
   "perplexity/pplx-decider-v1.3": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://docs.perplexity.ai/docs/decisions/decisions",
     "provider": "perplexity",
     "base_model": "pplx-decider"
   },
   "perplexity/pplx-decider-flash-v1.3": {
     "max_input_tokens": 262144,
-    "mode": "evaluation",
+    "mode": "decisions",
     "source": "https://docs.perplexity.ai/docs/decisions/decisions",
     "provider": "perplexity",
     "base_model": "pplx-decider-flash"
@@ -1289875,6 +1290266,14 @@
       "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The Databricks pricing page says cache write pricing for Gemini 4 Neon (66.964 DBU per 1M tokens, 120.536 Priority) is effective as of January 12, 2027, so until then cache writes bill at the input rate. Gemini 4 Neon on Databricks is available only through Unity Gateway with the model service name system.ai.gemini-4-neon."
     },
     "mode": "chat",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-12T08:00:00Z",
+        "cache_creation_input_token_cost": 0.00000468748,
+        "cache_creation_input_token_cost_priority": 0.00000843752,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -1290282,6 +1290681,89 @@
     "provider": "gemini",
     "base_model": "gemini-4-live-translate"
   },
+  "gemini/gemini-live-1": {
+    "gemini_audio_only_live": true,
+    "max_input_tokens": 131072,
+    "max_output_tokens": 65536,
+    "mode": "realtime",
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
+    "rpm": 150,
+    "search_free_requests": {
+      "count": 5000,
+      "period": "month",
+      "shared_group": "gemini-3"
+    },
+    "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-live-1",
+    "supported_endpoints": [
+      "/v1/realtime"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "tpm": 250000,
+    "web_search_billing_unit": "per_query",
+    "provider": "gemini",
+    "base_model": "gemini-live-1"
+  },
+  "gemini/gemini-live-duplex-1": {
+    "gemini_audio_only_live": true,
+    "metadata": {
+      "notes": "Session time bills at 0.09 USD per minute for audio and 0.105 USD per minute for audio plus 1 FPS video, modeled as input_cost_per_second plus input_cost_per_video_per_second. Token rates cover thinking tokens only, and cache_read applies to implicit cached thinking input. WebRTC sessions that end with no conversation bill a 15 second minimum once per interaction id."
+    },
+    "mode": "realtime",
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "rpm": 10,
+    "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-live-duplex-1",
+    "supported_endpoints": [
+      "/v1/realtime"
+    ],
+    "supported_modalities": [
+      "text",
+      "audio",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_audio_output": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "tpm": 200000,
+    "provider": "gemini",
+    "base_model": "gemini-live-duplex-1"
+  },
   "runwayml/eleven_v4_turbo": {
     "metadata": {
       "comment": "3 credits per 1,000 characters @ $0.01 per credit = $0.00003 per character; 1 credit minimum not modeled"
@@ -1290304,6 +1290786,565 @@
     "supports_vision": true,
     "provider": "together_ai",
     "base_model": "stepfun-ai/step-5"
+  },
+  "anthropic_google_cloud/claude-fable-5-2": {
+    "supports_low_reasoning_effort": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "prompt_cache_min_tokens": 512,
+    "provider_specific_entry": {
+      "us": 1.1,
+      "fast": 2
+    },
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "supports_adaptive_thinking": true,
+    "supports_anthropic_compaction": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_fast_mode": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": true,
+    "supports_output_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_speed": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true,
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-fable-5-2"
+  },
+  "anthropic_google_cloud/claude-fable-5-1": {
+    "supports_low_reasoning_effort": true,
+    "supports_web_search": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "thinking_always_on": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "prompt_cache_min_tokens": 512,
+    "supports_native_structured_output": true,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-fable-5-1"
+  },
+  "anthropic_google_cloud/claude-fable-5": {
+    "supports_low_reasoning_effort": true,
+    "supports_web_search": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "thinking_always_on": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "prompt_cache_min_tokens": 512,
+    "supports_native_structured_output": true,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-fable-5"
+  },
+  "anthropic_google_cloud/claude-mythos-5-2": {
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "thinking_always_on": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "fast": 2,
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "prompt_cache_min_tokens": 512,
+    "supports_native_structured_output": true,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "supports_fast_mode": true,
+    "supports_speed": true,
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-mythos-5-2"
+  },
+  "anthropic_google_cloud/claude-mythos-5-1": {
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "thinking_always_on": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "prompt_cache_min_tokens": 512,
+    "supports_native_structured_output": true,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-mythos-5-1"
+  },
+  "anthropic_google_cloud/claude-mythos-5": {
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "prompt_cache_min_tokens": 512,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "supports_adaptive_thinking": true,
+    "thinking_always_on": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_output_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_native_structured_output": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-mythos-5"
+  },
+  "anthropic_google_cloud/claude-opus-5-5": {
+    "supports_low_reasoning_effort": true,
+    "supports_web_search": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "thinking_always_on": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "default_reasoning_effort": "medium",
+    "supports_response_schema": true,
+    "supports_native_structured_output": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "us": 1.1,
+      "fast": 2
+    },
+    "supports_output_config": true,
+    "supports_speed": true,
+    "supports_fast_mode": true,
+    "prompt_cache_min_tokens": 512,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-opus-5-5"
+  },
+  "anthropic_google_cloud/claude-opus-5": {
+    "supports_low_reasoning_effort": true,
+    "supports_web_search": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "thinking_on_by_default": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_per_turn_effort": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_thinking_cache_preservation": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_native_structured_output": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "supports_speed": false,
+    "supports_fast_mode": false,
+    "prompt_cache_min_tokens": 512,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-opus-5"
+  },
+  "anthropic_google_cloud/claude-opus-4-8": {
+    "supports_low_reasoning_effort": true,
+    "supports_web_search": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_thinking_cache_preservation": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_native_structured_output": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "supports_speed": false,
+    "supports_fast_mode": false,
+    "prompt_cache_min_tokens": 1024,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-opus-4-8"
+  },
+  "anthropic_google_cloud/claude-opus-4-7": {
+    "supports_low_reasoning_effort": true,
+    "supports_web_search": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_thinking_cache_preservation": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_native_structured_output": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "prompt_cache_min_tokens": 2048,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-opus-4-7"
+  },
+  "anthropic_google_cloud/claude-opus-4-6": {
+    "supports_low_reasoning_effort": true,
+    "supports_web_search": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "supports_legacy_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_thinking_cache_preservation": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_native_structured_output": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "supports_max_reasoning_effort": true,
+    "supports_speed": false,
+    "prompt_cache_min_tokens": 4096,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-opus-4-6"
+  },
+  "anthropic_google_cloud/claude-opus-4-5-20251101": {
+    "supports_low_reasoning_effort": true,
+    "supports_web_search": true,
+    "deprecation_date": "2027-01-22",
+    "deprecation_source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "max_input_tokens": 200000,
+    "max_output_tokens": 64000,
+    "mode": "chat",
+    "supports_assistant_prefill": true,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_thinking_cache_preservation": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_native_structured_output": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_output_config": true,
+    "prompt_cache_min_tokens": 4096,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "successor_model": "anthropic_google_cloud/claude-opus-5-5",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-opus-4-5"
+  },
+  "anthropic_google_cloud/claude-sonnet-5-5": {
+    "supports_between_tools_thinking": true,
+    "supports_low_reasoning_effort": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_native_structured_output": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "supports_forced_tool_use": false,
+    "thinking_always_on": true,
+    "prompt_cache_min_tokens": 512,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "supports_web_search": true,
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-sonnet-5-5"
+  },
+  "anthropic_google_cloud/claude-sonnet-5": {
+    "supports_low_reasoning_effort": true,
+    "supports_web_search": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "thinking_on_by_default": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_native_structured_output": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_thinking_cache_preservation": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "prompt_cache_min_tokens": 1024,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-sonnet-5"
+  },
+  "anthropic_google_cloud/claude-sonnet-4-6": {
+    "supports_low_reasoning_effort": true,
+    "supports_web_search": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "supports_legacy_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_thinking_cache_preservation": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_native_structured_output": true,
+    "supports_max_reasoning_effort": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_output_config": true,
+    "prompt_cache_min_tokens": 1024,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-sonnet-4-6"
+  },
+  "anthropic_google_cloud/claude-haiku-5-5": {
+    "supports_low_reasoning_effort": true,
+    "supports_anthropic_compaction": true,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "supports_adaptive_thinking": true,
+    "thinking_on_by_default": true,
+    "supports_mid_conversation_system": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_native_structured_output": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "default_reasoning_effort": "medium",
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_output_config": true,
+    "supports_forced_tool_use": true,
+    "thinking_always_on": false,
+    "prompt_cache_min_tokens": 512,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "supports_web_search": true,
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-haiku-5-5"
+  },
+  "anthropic_google_cloud/claude-haiku-4-5-20251001": {
+    "supports_web_search": true,
+    "max_input_tokens": 200000,
+    "max_output_tokens": 64000,
+    "mode": "chat",
+    "supports_assistant_prefill": true,
+    "supports_function_calling": true,
+    "supports_native_structured_output": true,
+    "supports_computer_use": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "prompt_cache_min_tokens": 4096,
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "provider": "anthropic_google_cloud",
+    "base_model": "claude-haiku-4-5"
+  },
+  "anthropic_google_cloud/claude-fable-latest": {
+    "alias_of": "anthropic_google_cloud/claude-fable-5-2",
+    "base_model": "claude-fable"
+  },
+  "anthropic_google_cloud/claude-opus-latest": {
+    "alias_of": "anthropic_google_cloud/claude-opus-5-5",
+    "base_model": "claude-opus"
+  },
+  "anthropic_google_cloud/claude-sonnet-latest": {
+    "alias_of": "anthropic_google_cloud/claude-sonnet-5-5",
+    "base_model": "claude-sonnet"
+  },
+  "anthropic_google_cloud/claude-haiku-latest": {
+    "alias_of": "anthropic_google_cloud/claude-haiku-5-5",
+    "base_model": "claude-haiku"
   },
   "fal_ai/blackforestlabs/flux-3.1/text-to-image": {
     "metadata": {
@@ -1290482,6 +1291523,16 @@
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate; promotional 50% off rate through 2027-01-13 (UTC) per the page; the regular rates of $0.068 (480p), $0.14 (720p) and $0.28 (1080p) per second apply from 2027-01-14 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
     },
     "mode": "video_generation",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-14T00:00:00Z",
+        "output_cost_per_second": 0.28,
+        "output_cost_per_second_1080p": 0.28,
+        "output_cost_per_second_480p": 0.068,
+        "output_cost_per_second_720p": 0.14,
+        "source": "https://fal.ai/models/alibaba/happy-wan/prime/image-to-video"
+      }
+    ],
     "source": "https://fal.ai/models/alibaba/happy-wan/prime/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -1290501,6 +1291552,16 @@
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate; promotional 50% off rate through 2027-01-13 (UTC) per the page; the regular rates of $0.068 (480p), $0.14 (720p) and $0.28 (1080p) per second apply from 2027-01-14 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
     },
     "mode": "video_generation",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-14T00:00:00Z",
+        "output_cost_per_second": 0.28,
+        "output_cost_per_second_1080p": 0.28,
+        "output_cost_per_second_480p": 0.068,
+        "output_cost_per_second_720p": 0.14,
+        "source": "https://fal.ai/models/alibaba/happy-wan/prime/text-to-video"
+      }
+    ],
     "source": "https://fal.ai/models/alibaba/happy-wan/prime/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -1290671,6 +1291732,16 @@
     "supports_vision": true,
     "supports_web_search": true,
     "web_search_billing_unit": "per_query",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_audio_token": 0.000002,
+        "input_cost_per_token": 0.000002,
+        "output_cost_per_reasoning_token": 0.00001,
+        "output_cost_per_token": 0.00001,
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+      }
+    ],
     "provider": "vertex_ai",
     "base_model": "gemini-robotics-er-2-streaming"
   },
@@ -1290755,54 +1291826,6 @@
     "supports_prompt_caching": false,
     "provider": "vertex_ai",
     "base_model": "gemini-transcribe-live-1"
-  },
-  "meta/muse-ember-1.1": {
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 524288,
-    "metadata": {
-      "notes": "Muse Ember 1.1 is free on Meta Model API from December 8 until 11:59pm Pacific Time on December 15, 2026, so the token costs are 0 until then. From December 16, 2026 the regular rates apply: input $0.07, cached input $0.002, and output $0.35 per 1M tokens, at any context length."
-    },
-    "mode": "chat",
-    "scheduled_pricing": [
-      {
-        "cache_read_input_token_cost": 2E-9,
-        "effective_at": "2026-12-16T08:00:00Z",
-        "input_cost_per_token": 7E-8,
-        "output_cost_per_token": 3.5E-7,
-        "source": "https://dev.meta.ai/docs/pricing-rate-limits"
-      }
-    ],
-    "source": "https://dev.meta.ai/docs/pricing-rate-limits",
-    "supported_endpoints": [
-      "/v1/chat/completions",
-      "/v1/responses",
-      "/v1/messages"
-    ],
-    "supported_modalities": [
-      "text",
-      "image",
-      "video",
-      "audio"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_max_reasoning_effort": true,
-    "supports_minimal_reasoning_effort": true,
-    "supports_none_reasoning_effort": false,
-    "supports_parallel_function_calling": true,
-    "supports_pdf_input": true,
-    "supports_prompt_caching": true,
-    "supports_reasoning": true,
-    "supports_response_schema": true,
-    "supports_system_messages": true,
-    "supports_tool_choice": true,
-    "supports_vision": true,
-    "supports_web_search": true,
-    "supports_xhigh_reasoning_effort": true,
-    "provider": "meta",
-    "base_model": "muse-ember-1.1"
   },
   "fal_ai/google/nano-banana-3": {
     "metadata": {
@@ -1291126,6 +1292149,16 @@
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate; promotional 50% off rate through 2027-01-13 (UTC) per the page; the regular rates of $0.068 (480p), $0.14 (720p) and $0.28 (1080p) per second apply from 2027-01-14 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
     },
     "mode": "video_generation",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-14T00:00:00Z",
+        "output_cost_per_second": 0.28,
+        "output_cost_per_second_1080p": 0.28,
+        "output_cost_per_second_480p": 0.068,
+        "output_cost_per_second_720p": 0.14,
+        "source": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video"
+      }
+    ],
     "source": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -1291144,6 +1292177,16 @@
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate; promotional 50% off rate through 2027-01-13 (UTC) per the page; the regular rates of $0.068 (480p), $0.14 (720p) and $0.28 (1080p) per second apply from 2027-01-14 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
     },
     "mode": "video_generation",
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-14T00:00:00Z",
+        "output_cost_per_second": 0.28,
+        "output_cost_per_second_1080p": 0.28,
+        "output_cost_per_second_480p": 0.068,
+        "output_cost_per_second_720p": 0.14,
+        "source": "https://fal.ai/models/alibaba/happy-wan/us/prime/image-to-video"
+      }
+    ],
     "source": "https://fal.ai/models/alibaba/happy-wan/us/prime/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -1292056,7 +1293099,8 @@
     "supports_xhigh_reasoning_effort": true,
     "use_openai_responses_path": true,
     "provider": "bedrock_mantle",
-    "base_model": "gpt-6.3-astra"
+    "base_model": "gpt-6.3-astra",
+    "supports_custom_tools": true
   },
   "runwayml/kling_4_5": {
     "metadata": {
@@ -1292340,7 +1293384,8 @@
     "supports_web_search": true,
     "supports_xhigh_reasoning_effort": true,
     "provider": "azure",
-    "base_model": "gpt-6.3-astra"
+    "base_model": "gpt-6.3-astra",
+    "supports_custom_tools": true
   },
   "azure/us/gpt-6.3-astra": {
     "deprecation_date": "2027-12-11",
@@ -1292452,6 +1293497,63 @@
     "supports_xhigh_reasoning_effort": true,
     "provider": "azure",
     "base_model": "apac/gpt-6.3-astra"
+  },
+  "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast": {
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 262144,
+    "mode": "chat",
+    "source": "https://inference.baseten.co/v1/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "provider": "baseten",
+    "base_model": "deepseek-v4.1-flash-1214-fast"
+  },
+  "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "source": "https://api.together.ai/v1/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "provider": "together_ai",
+    "base_model": "deepseek-v4.1-flash"
+  },
+  "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot": {
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "source": "https://api.together.ai/v1/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "provider": "together_ai",
+    "base_model": "deepseek-v4.1-flash-1214-spot"
+  },
+  "fireworks_ai/accounts/fireworks/models/minimax-m4": {
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+    "supports_function_calling": true,
+    "supports_mid_conversation_system": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "provider": "fireworks_ai",
+    "base_model": "minimax-m4"
   },
   "openai/gpt-5.4-pro": {
     "max_tokens": 1000000,
@@ -1292657,6 +1293759,63 @@
     "provider": "azure",
     "base_model": "dall-e-3"
   },
+  "openrouter/levanto/sage2": {
+    "provider": "openrouter",
+    "base_model": "sage2",
+    "mode": "decisions",
+    "max_input_tokens": 32768,
+    "max_output_tokens": 29491,
+    "max_tokens": 29491,
+    "supports_decisions": true
+  },
+  "openrouter/meta/muse-image-2": {
+    "provider": "openrouter",
+    "base_model": "muse-image-2",
+    "mode": "image_generation",
+    "max_input_tokens": 65536,
+    "max_output_tokens": 58982,
+    "max_tokens": 58982,
+    "supports_vision": true
+  },
+  "openrouter/meta/muse-video-2": {
+    "provider": "openrouter",
+    "base_model": "muse-video-2",
+    "mode": "chat",
+    "max_input_tokens": 0,
+    "max_output_tokens": 0,
+    "max_tokens": 0,
+    "supports_vision": true,
+    "supports_audio_input": true
+  },
+  "openrouter/typesafe/jev-1.16": {
+    "provider": "openrouter",
+    "base_model": "jev-1.16",
+    "mode": "decisions",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 235929,
+    "max_tokens": 235929,
+    "supports_vision": true,
+    "supports_decisions": true
+  },
+  "openrouter/langchain/raven-1:free": {
+    "provider": "openrouter",
+    "base_model": "raven-1:free",
+    "mode": "decisions",
+    "max_input_tokens": 5000000,
+    "max_output_tokens": 4500000,
+    "max_tokens": 4500000,
+    "supports_decisions": true
+  },
+  "openrouter/perplexity/guardian-1-decider": {
+    "provider": "openrouter",
+    "base_model": "guardian-1-decider",
+    "mode": "decisions",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 235929,
+    "max_tokens": 235929,
+    "supports_vision": true,
+    "supports_decisions": true
+  },
   "openrouter/nvidia/nemotron-3.5-decision-8b": {
     "provider": "openrouter",
     "base_model": "nemotron-3.5-decision-8b",
@@ -1292685,6 +1293844,16 @@
     "supports_response_schema": true,
     "supports_audio_input": true,
     "supports_audio_output": true
+  },
+  "openrouter/~perplexity/guardian-decider-latest": {
+    "provider": "openrouter",
+    "base_model": "guardian-decider-latest",
+    "mode": "decisions",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 235929,
+    "max_tokens": 235929,
+    "supports_vision": true,
+    "supports_decisions": true
   },
   "openrouter/google/gemini-decision-2": {
     "provider": "openrouter",
@@ -1292718,20 +1293887,6 @@
     "max_output_tokens": 28800,
     "max_tokens": 28800,
     "supports_vision": true
-  },
-  "openrouter/qwen/qwen3.8-flash-next": {
-    "provider": "openrouter",
-    "base_model": "qwen3.8-flash-next",
-    "mode": "chat",
-    "max_input_tokens": 262144,
-    "max_output_tokens": 32768,
-    "max_tokens": 32768,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_reasoning": true,
-    "supports_response_schema": true,
-    "supports_vision": true,
-    "supports_prompt_caching": true
   },
   "openrouter/liquid/d1.3": {
     "provider": "openrouter",
@@ -1292800,11 +1293955,10 @@
     "base_model": "deepseek-v4.1-flash-1214:batch",
     "mode": "chat",
     "max_input_tokens": 1048576,
-    "max_output_tokens": 943718,
-    "max_tokens": 943718,
+    "max_output_tokens": 384000,
+    "max_tokens": 384000,
     "supports_reasoning": true,
-    "supports_vision": true,
-    "supports_prompt_caching": true
+    "supports_vision": true
   },
   "openrouter/cloudflare/clef-2": {
     "provider": "openrouter",
@@ -1292982,15 +1294136,14 @@
     "provider": "openrouter",
     "base_model": "qwen4-35b-a3b",
     "mode": "chat",
-    "max_input_tokens": 1048576,
+    "max_input_tokens": 500000,
     "max_output_tokens": 65536,
     "max_tokens": 65536,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
-    "supports_vision": true,
-    "supports_prompt_caching": true
+    "supports_vision": true
   },
   "openrouter/qwen/qwen4-35b-a3b:tee": {
     "provider": "openrouter",
@@ -1296758,18 +1297911,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/cohere/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4.1-Flash-1214",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
     "provider": "huggingface",
     "base_model": "DeepSeek-V4.1-Flash-1214",
@@ -1296818,18 +1297959,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/featherless-ai/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4.1-Flash-1214",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/fireworks-ai/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
     "provider": "huggingface",
     "base_model": "DeepSeek-V4.1-Flash-1214",
@@ -1296854,13 +1297983,25 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/inference-net/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+  "huggingface/ionstream/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
     "provider": "huggingface",
     "base_model": "DeepSeek-V4.1-Flash-1214",
     "mode": "chat",
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "max_input_tokens": 1040000,
-    "max_tokens": 1040000,
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/krea/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V4.1-Flash-1214",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
@@ -1296962,18 +1298103,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/primalabs/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4.1-Flash-1214",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/primeintellect/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
     "provider": "huggingface",
     "base_model": "DeepSeek-V4.1-Flash-1214",
@@ -1297022,7 +1298151,7 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/wafer/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+  "huggingface/sail-research/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
     "provider": "huggingface",
     "base_model": "DeepSeek-V4.1-Flash-1214",
     "mode": "chat",
@@ -1297032,6 +1298161,17 @@
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/tenstorrent/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V4.1-Flash-1214",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
     "supports_vision": true
   },
   "huggingface/deepinfra/Qwen/Qwen4-35B-A3B": {
@@ -1297223,29 +1298363,7 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/featherless-ai/Amazon-FMR/Ergo": {
-    "provider": "huggingface",
-    "base_model": "Ergo",
-    "mode": "chat",
-    "source": "https://huggingface.co/Amazon-FMR/Ergo",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
   "huggingface/inference-net/Amazon-FMR/Ergo": {
-    "provider": "huggingface",
-    "base_model": "Ergo",
-    "mode": "chat",
-    "source": "https://huggingface.co/Amazon-FMR/Ergo",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/io-net/Amazon-FMR/Ergo": {
     "provider": "huggingface",
     "base_model": "Ergo",
     "mode": "chat",
@@ -1297266,16 +1298384,6 @@
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
-  },
-  "huggingface/pareto-inference/Amazon-FMR/Ergo": {
-    "provider": "huggingface",
-    "base_model": "Ergo",
-    "mode": "chat",
-    "source": "https://huggingface.co/Amazon-FMR/Ergo",
-    "max_input_tokens": 1048568,
-    "max_tokens": 1048568,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
   },
   "huggingface/particle-ai/Amazon-FMR/Ergo": {
     "provider": "huggingface",
@@ -1297572,18 +1298680,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/pareto-inference/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4.1-Flash-1017",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/particle-ai/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
     "provider": "huggingface",
     "base_model": "DeepSeek-V4.1-Flash-1017",
@@ -1297726,6 +1298822,18 @@
     "supports_tool_choice": true,
     "supports_vision": true
   },
+  "huggingface/azure/moonshotai/Kimi-K3.1-Pro": {
+    "provider": "huggingface",
+    "base_model": "Kimi-K3.1-Pro",
+    "mode": "chat",
+    "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
   "huggingface/baseten/moonshotai/Kimi-K3.1-Pro": {
     "provider": "huggingface",
     "base_model": "Kimi-K3.1-Pro",
@@ -1297735,6 +1298843,7 @@
     "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true,
+    "supports_response_schema": true,
     "supports_vision": true
   },
   "huggingface/deepinfra/moonshotai/Kimi-K3.1-Pro": {
@@ -1297869,18 +1298978,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/pareto-inference/moonshotai/Kimi-K3.1-Pro": {
-    "provider": "huggingface",
-    "base_model": "Kimi-K3.1-Pro",
-    "mode": "chat",
-    "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
   "huggingface/particle-ai/moonshotai/Kimi-K3.1-Pro": {
     "provider": "huggingface",
     "base_model": "Kimi-K3.1-Pro",
@@ -1297959,18 +1299056,6 @@
     "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
     "max_input_tokens": 770000,
     "max_tokens": 770000,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/featherless-ai/Qwen/Qwen3.8-Flash-Next": {
-    "provider": "huggingface",
-    "base_model": "Qwen3.8-Flash-Next",
-    "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
@@ -1298061,18 +1299146,6 @@
     "supports_vision": true
   },
   "huggingface/parasail/Qwen/Qwen3.8-27B": {
-    "provider": "huggingface",
-    "base_model": "Qwen3.8-27B",
-    "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3.8-27B",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/pearl-research/Qwen/Qwen3.8-27B": {
     "provider": "huggingface",
     "base_model": "Qwen3.8-27B",
     "mode": "chat",
@@ -1298210,30 +1299283,6 @@
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
     "max_input_tokens": 1040000,
     "max_tokens": 1040000,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/ionstream/deepseek-ai/DeepSeek-V4.1-Flash": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4.1-Flash",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/makora/deepseek-ai/DeepSeek-V4.1-Flash": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4.1-Flash",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
@@ -1298604,34 +1299653,17 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/amazon-bedrock/meta-llama/Llama-3.1-8B-Instruct": {
+  "huggingface/cerebras/thinkingmachines/Inkling-2-Small": {
     "provider": "huggingface",
-    "base_model": "Llama-3.1-8B-Instruct",
+    "base_model": "Inkling-2-Small",
     "mode": "chat",
-    "source": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
-    "max_input_tokens": 131072,
-    "max_tokens": 131072
-  },
-  "huggingface/coreweave/meta-llama/Llama-3.1-8B-Instruct": {
-    "provider": "huggingface",
-    "base_model": "Llama-3.1-8B-Instruct",
-    "mode": "chat",
-    "source": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
+    "source": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
     "supports_function_calling": true,
     "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/groq/meta-llama/Llama-3.1-8B-Instruct": {
-    "provider": "huggingface",
-    "base_model": "Llama-3.1-8B-Instruct",
-    "mode": "chat",
-    "source": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
+    "supports_response_schema": true,
+    "supports_vision": true
   },
   "huggingface/cloudflare/thinkingmachines/Inkling-2-Small": {
     "provider": "huggingface",
@@ -1298646,18 +1299678,6 @@
     "supports_vision": true
   },
   "huggingface/digitalocean/thinkingmachines/Inkling-2-Small": {
-    "provider": "huggingface",
-    "base_model": "Inkling-2-Small",
-    "mode": "chat",
-    "source": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/fireworks-ai/thinkingmachines/Inkling-2-Small": {
     "provider": "huggingface",
     "base_model": "Inkling-2-Small",
     "mode": "chat",
@@ -1298716,6 +1299736,35 @@
     "supports_tool_choice": true,
     "supports_response_schema": true,
     "supports_vision": true
+  },
+  "huggingface/amazon-bedrock/meta-llama/Llama-3.1-8B-Instruct": {
+    "provider": "huggingface",
+    "base_model": "Llama-3.1-8B-Instruct",
+    "mode": "chat",
+    "source": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072
+  },
+  "huggingface/coreweave/meta-llama/Llama-3.1-8B-Instruct": {
+    "provider": "huggingface",
+    "base_model": "Llama-3.1-8B-Instruct",
+    "mode": "chat",
+    "source": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/groq/meta-llama/Llama-3.1-8B-Instruct": {
+    "provider": "huggingface",
+    "base_model": "Llama-3.1-8B-Instruct",
+    "mode": "chat",
+    "source": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_function_calling": true,
+    "supports_tool_choice": true
   },
   "huggingface/cohere/zai-org/GLM-5.3-Flash": {
     "provider": "huggingface",
@@ -1299050,6 +1300099,161 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
+  "huggingface/amazon-bedrock/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/coreweave/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/crusoe/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 260079,
+    "max_tokens": 260079,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/featherless-ai/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/friendli/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/inferact-vllm/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/makora/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/modal/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/modelrun/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/nextbit/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/parasail/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/primeintellect/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/sambanova/google/gemma-4-31B-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-4-31B-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "huggingface/amazon-bedrock/google/gemma-4-26B-A4B-it": {
     "provider": "huggingface",
     "base_model": "gemma-4-26B-A4B-it",
@@ -1299245,137 +1300449,15 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/amazon-bedrock/google/gemma-4-31B-it": {
+  "huggingface/sambanova/openai/gpt-oss-120b": {
     "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
+    "base_model": "gpt-oss-120b",
     "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/coreweave/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/crusoe/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "max_input_tokens": 260079,
-    "max_tokens": 260079,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/friendli/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/inferact-vllm/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/makora/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/modal/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
+    "source": "https://huggingface.co/openai/gpt-oss-120b",
     "max_input_tokens": 131072,
     "max_tokens": 131072,
     "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/modelrun/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/nextbit/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/parasail/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/primeintellect/google/gemma-4-31B-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-4-31B-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-4-31B-it",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
+    "supports_tool_choice": true
   },
   "huggingface/deepinfra/tencent/Hy4-flash": {
     "provider": "huggingface",
@@ -1299421,16 +1300503,6 @@
     "max_input_tokens": 131072,
     "max_tokens": 131072,
     "supports_response_schema": true
-  },
-  "huggingface/parasail/google/gemma-3-4b-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-3-4b-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-3-4b-it",
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_response_schema": true,
-    "supports_vision": true
   },
   "huggingface/amazon-bedrock/openai/gpt-oss-20b": {
     "provider": "huggingface",
@@ -1299487,26 +1300559,15 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/baseten/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
+  "huggingface/parasail/google/gemma-3-4b-it": {
     "provider": "huggingface",
-    "base_model": "NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "base_model": "gemma-3-4b-it",
     "mode": "chat",
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
-    "max_input_tokens": 202800,
-    "max_tokens": 202800,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
-  },
-  "huggingface/fireworks-ai/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
-    "provider": "huggingface",
-    "base_model": "NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
-    "mode": "chat",
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
+    "source": "https://huggingface.co/google/gemma-3-4b-it",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_response_schema": true,
+    "supports_vision": true
   },
   "huggingface/amazon-bedrock/moonshotai/Kimi-K3": {
     "provider": "huggingface",
@@ -1299603,17 +1300664,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/relace/moonshotai/Kimi-K3": {
-    "provider": "huggingface",
-    "base_model": "Kimi-K3",
-    "mode": "chat",
-    "source": "https://huggingface.co/moonshotai/Kimi-K3",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_vision": true
-  },
   "huggingface/river/moonshotai/Kimi-K3": {
     "provider": "huggingface",
     "base_model": "Kimi-K3",
@@ -1299648,56 +1300698,6 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/deepinfra/tencent/Hy4": {
-    "provider": "huggingface",
-    "base_model": "Hy4",
-    "mode": "chat",
-    "source": "https://huggingface.co/tencent/Hy4",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/nextbit/google/gemma-3-12b-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-3-12b-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-3-12b-it",
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/venice/dphn/Dolphin-Mistral-24B-Venice-Edition": {
-    "provider": "huggingface",
-    "base_model": "Dolphin-Mistral-24B-Venice-Edition",
-    "mode": "chat",
-    "source": "https://huggingface.co/dphn/Dolphin-Mistral-24B-Venice-Edition",
-    "max_input_tokens": 128000,
-    "max_tokens": 128000
-  },
-  "huggingface/azure/deepseek-ai/DeepSeek-V4-Pro": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4-Pro",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
-  },
-  "huggingface/relace/deepseek-ai/DeepSeek-V4-Pro": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V4-Pro",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
-  },
   "huggingface/digitalocean/MiniMaxAI/MiniMax-M3.1-Flash": {
     "provider": "huggingface",
     "base_model": "MiniMax-M3.1-Flash",
@@ -1299723,18 +1300723,6 @@
     "supports_vision": true
   },
   "huggingface/fireworks-ai/MiniMaxAI/MiniMax-M3.1-Flash": {
-    "provider": "huggingface",
-    "base_model": "MiniMax-M3.1-Flash",
-    "mode": "chat",
-    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/inferact-vllm/MiniMaxAI/MiniMax-M3.1-Flash": {
     "provider": "huggingface",
     "base_model": "MiniMax-M3.1-Flash",
     "mode": "chat",
@@ -1299794,15 +1300782,16 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
-  "huggingface/amazon-bedrock/Qwen/Qwen3-Coder-30B-A3B-Instruct": {
+  "huggingface/venice/MiniMaxAI/MiniMax-M3.1-Flash": {
     "provider": "huggingface",
-    "base_model": "Qwen3-Coder-30B-A3B-Instruct",
+    "base_model": "MiniMax-M3.1-Flash",
     "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+    "max_input_tokens": 1000000,
+    "max_tokens": 1000000,
     "supports_function_calling": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "supports_vision": true
   },
   "huggingface/azure/deepseek-ai/DeepSeek-V4-Flash": {
     "provider": "huggingface",
@@ -1299835,6 +1300824,133 @@
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
+  },
+  "huggingface/deepinfra/tencent/Hy4": {
+    "provider": "huggingface",
+    "base_model": "Hy4",
+    "mode": "chat",
+    "source": "https://huggingface.co/tencent/Hy4",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/nextbit/google/gemma-3-12b-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-3-12b-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-3-12b-it",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/venice/dphn/Dolphin-Mistral-24B-Venice-Edition": {
+    "provider": "huggingface",
+    "base_model": "Dolphin-Mistral-24B-Venice-Edition",
+    "mode": "chat",
+    "source": "https://huggingface.co/dphn/Dolphin-Mistral-24B-Venice-Edition",
+    "max_input_tokens": 128000,
+    "max_tokens": 128000
+  },
+  "huggingface/amazon-bedrock/Qwen/Qwen3-Coder-30B-A3B-Instruct": {
+    "provider": "huggingface",
+    "base_model": "Qwen3-Coder-30B-A3B-Instruct",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true
+  },
+  "huggingface/azure/deepseek-ai/DeepSeek-V4-Pro": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V4-Pro",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true
+  },
+  "huggingface/relace/deepseek-ai/DeepSeek-V4-Pro": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V4-Pro",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true
+  },
+  "huggingface/baseten/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
+    "provider": "huggingface",
+    "base_model": "NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "mode": "chat",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "max_input_tokens": 202800,
+    "max_tokens": 202800,
+    "supports_function_calling": true,
+    "supports_tool_choice": true
+  },
+  "huggingface/coreweave/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
+    "provider": "huggingface",
+    "base_model": "NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "mode": "chat",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/fireworks-ai/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16": {
+    "provider": "huggingface",
+    "base_model": "NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "mode": "chat",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/parasail/Qwen/Qwen3-VL-8B-Instruct": {
+    "provider": "huggingface",
+    "base_model": "Qwen3-VL-8B-Instruct",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/parasail/Qwen/Qwen3-Coder-Next": {
+    "provider": "huggingface",
+    "base_model": "Qwen3-Coder-Next",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/mistral/mistralai/Mistral-Large-4-1T-A52B": {
+    "provider": "huggingface",
+    "base_model": "Mistral-Large-4-1T-A52B",
+    "mode": "chat",
+    "source": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
   },
   "huggingface/amazon-bedrock/meta-llama/Llama-3.3-70B-Instruct": {
     "provider": "huggingface",
@@ -1299893,52 +1301009,6 @@
     "max_tokens": 131072,
     "supports_response_schema": true
   },
-  "huggingface/parasail/Qwen/Qwen3-Coder-Next": {
-    "provider": "huggingface",
-    "base_model": "Qwen3-Coder-Next",
-    "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/mistral/mistralai/Mistral-Large-4-1T-A52B": {
-    "provider": "huggingface",
-    "base_model": "Mistral-Large-4-1T-A52B",
-    "mode": "chat",
-    "source": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/parasail/Qwen/Qwen3-VL-8B-Instruct": {
-    "provider": "huggingface",
-    "base_model": "Qwen3-VL-8B-Instruct",
-    "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/featherless-ai/deepseek-ai/DeepSeek-V3.2": {
-    "provider": "huggingface",
-    "base_model": "DeepSeek-V3.2",
-    "mode": "chat",
-    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
   "huggingface/coreweave/Qwen/Qwen3.6-35B-A3B": {
     "provider": "huggingface",
     "base_model": "Qwen3.6-35B-A3B",
@@ -1299959,17 +1301029,6 @@
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/modal/thinkingmachines/Inkling": {
-    "provider": "huggingface",
-    "base_model": "Inkling",
-    "mode": "chat",
-    "source": "https://huggingface.co/thinkingmachines/Inkling",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
     "supports_vision": true
   },
   "huggingface/baseten/meta-models/Muse-Spark-Open-816B-A42B": {
@@ -1300069,6 +1301128,28 @@
     "max_input_tokens": 1048576,
     "max_tokens": 1048576
   },
+  "huggingface/featherless-ai/deepseek-ai/DeepSeek-V3.2": {
+    "provider": "huggingface",
+    "base_model": "DeepSeek-V3.2",
+    "mode": "chat",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/modal/thinkingmachines/Inkling": {
+    "provider": "huggingface",
+    "base_model": "Inkling",
+    "mode": "chat",
+    "source": "https://huggingface.co/thinkingmachines/Inkling",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "huggingface/liquid/LiquidAI/LFM2.5-24B-A2B": {
     "provider": "huggingface",
     "base_model": "LFM2.5-24B-A2B",
@@ -1300079,18 +1301160,6 @@
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
-  },
-  "huggingface/deepinfra/RadixArk/DaisyRose-27B": {
-    "provider": "huggingface",
-    "base_model": "DaisyRose-27B",
-    "mode": "chat",
-    "source": "https://huggingface.co/RadixArk/DaisyRose-27B",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
   },
   "huggingface/nextbit/Qwen/Qwen3-14B": {
     "provider": "huggingface",
@@ -1300232,6 +1301301,18 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
+  "huggingface/deepinfra/RadixArk/DaisyRose-27B": {
+    "provider": "huggingface",
+    "base_model": "DaisyRose-27B",
+    "mode": "chat",
+    "source": "https://huggingface.co/RadixArk/DaisyRose-27B",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
   "huggingface/coreweave/deepseek-ai/DeepSeek-V4-Pro-0813": {
     "provider": "huggingface",
     "base_model": "DeepSeek-V4-Pro-0813",
@@ -1300308,6 +1301389,112 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
+  "huggingface/baseten/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
+    "provider": "huggingface",
+    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "mode": "chat",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "huggingface/coreweave/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
+    "provider": "huggingface",
+    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "mode": "chat",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/crusoe/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
+    "provider": "huggingface",
+    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "mode": "chat",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/deepinfra/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
+    "provider": "huggingface",
+    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "mode": "chat",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/nebius/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
+    "provider": "huggingface",
+    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "mode": "chat",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/primalabs/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
+    "provider": "huggingface",
+    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "mode": "chat",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/river/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
+    "provider": "huggingface",
+    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "mode": "chat",
+    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/deepinfra/Qwen/Qwen3-Coder-480B-A35B-Instruct": {
+    "provider": "huggingface",
+    "base_model": "Qwen3-Coder-480B-A35B-Instruct",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/parasail/Qwen/Qwen3.5-35B-A3B": {
+    "provider": "huggingface",
+    "base_model": "Qwen3.5-35B-A3B",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
   "huggingface/deepinfra/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
     "provider": "huggingface",
     "base_model": "MiMo-V2.6-Pro-RL",
@@ -1300330,6 +1301517,38 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
+  "huggingface/featherless-ai/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
+    "provider": "huggingface",
+    "base_model": "MiMo-V2.6-Flash-RL",
+    "mode": "chat",
+    "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/makora/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
+    "provider": "huggingface",
+    "base_model": "MiMo-V2.6-Flash-RL",
+    "mode": "chat",
+    "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
+  "huggingface/amazon-bedrock/meta-llama/Llama-3.1-70B-Instruct": {
+    "provider": "huggingface",
+    "base_model": "Llama-3.1-70B-Instruct",
+    "mode": "chat",
+    "source": "https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_function_calling": true,
+    "supports_tool_choice": true
+  },
   "huggingface/cloudflare/Qwen/Qwen2.5-Coder-32B-Instruct": {
     "provider": "huggingface",
     "base_model": "Qwen2.5-Coder-32B-Instruct",
@@ -1300338,22 +1301557,109 @@
     "max_input_tokens": 32768,
     "max_tokens": 32768
   },
-  "huggingface/deepinfra/Qwen/Qwen3-Coder-480B-A35B-Instruct": {
+  "huggingface/nebius/google/gemma-3-27b-it": {
     "provider": "huggingface",
-    "base_model": "Qwen3-Coder-480B-A35B-Instruct",
+    "base_model": "gemma-3-27b-it",
     "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
+    "source": "https://huggingface.co/google/gemma-3-27b-it",
+    "max_input_tokens": 110000,
+    "max_tokens": 110000,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/parasail/google/gemma-3-27b-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-3-27b-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-3-27b-it",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/parasail/ByteDance-Seed/UI-TARS-1.5-7B": {
+    "provider": "huggingface",
+    "base_model": "UI-TARS-1.5-7B",
+    "mode": "chat",
+    "source": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B",
+    "max_input_tokens": 128000,
+    "max_tokens": 128000,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/tenstorrent/Qwen/Qwen3-32B": {
+    "provider": "huggingface",
+    "base_model": "Qwen3-32B",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3-32B",
+    "max_input_tokens": 20000,
+    "max_tokens": 20000,
+    "supports_function_calling": true,
+    "supports_tool_choice": true
+  },
+  "huggingface/cloudflare/zai-org/GLM-4.7-Flash": {
+    "provider": "huggingface",
+    "base_model": "GLM-4.7-Flash",
+    "mode": "chat",
+    "source": "https://huggingface.co/zai-org/GLM-4.7-Flash",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/parasail/Qwen/Qwen3.5-35B-A3B": {
+  "huggingface/coreweave/MiniMaxAI/MiniMax-M3": {
     "provider": "huggingface",
-    "base_model": "Qwen3.5-35B-A3B",
+    "base_model": "MiniMax-M3",
     "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/parasail/MiniMaxAI/MiniMax-M3": {
+    "provider": "huggingface",
+    "base_model": "MiniMax-M3",
+    "mode": "chat",
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "huggingface/azure/moonshotai/Kimi-K2.7-Code": {
+    "provider": "huggingface",
+    "base_model": "Kimi-K2.7-Code",
+    "mode": "chat",
+    "source": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/coreweave/moonshotai/Kimi-K2.7-Code": {
+    "provider": "huggingface",
+    "base_model": "Kimi-K2.7-Code",
+    "mode": "chat",
+    "source": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/inceptron/moonshotai/Kimi-K2.7-Code": {
+    "provider": "huggingface",
+    "base_model": "Kimi-K2.7-Code",
+    "mode": "chat",
+    "source": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
     "max_input_tokens": 262144,
     "max_tokens": 262144,
     "supports_function_calling": true,
@@ -1300447,239 +1301753,16 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/featherless-ai/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
+  "huggingface/coreweave/ibm-granite/granite-4.2-8b": {
     "provider": "huggingface",
-    "base_model": "MiMo-V2.6-Flash-RL",
+    "base_model": "granite-4.2-8b",
     "mode": "chat",
-    "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/makora/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-    "provider": "huggingface",
-    "base_model": "MiMo-V2.6-Flash-RL",
-    "mode": "chat",
-    "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/baseten/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
-    "provider": "huggingface",
-    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "mode": "chat",
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_vision": true
-  },
-  "huggingface/coreweave/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
-    "provider": "huggingface",
-    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "mode": "chat",
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/crusoe/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
-    "provider": "huggingface",
-    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "mode": "chat",
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/deepinfra/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
-    "provider": "huggingface",
-    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "mode": "chat",
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/nebius/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
-    "provider": "huggingface",
-    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "mode": "chat",
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/primalabs/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
-    "provider": "huggingface",
-    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "mode": "chat",
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/river/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16": {
-    "provider": "huggingface",
-    "base_model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "mode": "chat",
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/deepinfra/inclusionAI/LingSante-3.1-air-VL": {
-    "provider": "huggingface",
-    "base_model": "LingSante-3.1-air-VL",
-    "mode": "chat",
-    "source": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/nextbit/google/gemma-2-27b-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-2-27b-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-2-27b-it",
-    "max_input_tokens": 8192,
-    "max_tokens": 8192,
-    "supports_response_schema": true
-  },
-  "huggingface/amazon-bedrock/meta-llama/Llama-3.1-70B-Instruct": {
-    "provider": "huggingface",
-    "base_model": "Llama-3.1-70B-Instruct",
-    "mode": "chat",
-    "source": "https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct",
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
-  },
-  "huggingface/nebius/google/gemma-3-27b-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-3-27b-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-3-27b-it",
-    "max_input_tokens": 110000,
-    "max_tokens": 110000,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/parasail/google/gemma-3-27b-it": {
-    "provider": "huggingface",
-    "base_model": "gemma-3-27b-it",
-    "mode": "chat",
-    "source": "https://huggingface.co/google/gemma-3-27b-it",
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/parasail/ByteDance-Seed/UI-TARS-1.5-7B": {
-    "provider": "huggingface",
-    "base_model": "UI-TARS-1.5-7B",
-    "mode": "chat",
-    "source": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B",
-    "max_input_tokens": 128000,
-    "max_tokens": 128000,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/tenstorrent/Qwen/Qwen3-32B": {
-    "provider": "huggingface",
-    "base_model": "Qwen3-32B",
-    "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3-32B",
-    "max_input_tokens": 20000,
-    "max_tokens": 20000,
-    "supports_function_calling": true,
-    "supports_tool_choice": true
-  },
-  "huggingface/cloudflare/zai-org/GLM-4.7-Flash": {
-    "provider": "huggingface",
-    "base_model": "GLM-4.7-Flash",
-    "mode": "chat",
-    "source": "https://huggingface.co/zai-org/GLM-4.7-Flash",
+    "source": "https://huggingface.co/ibm-granite/granite-4.2-8b",
     "max_input_tokens": 131072,
     "max_tokens": 131072,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
-  },
-  "huggingface/coreweave/MiniMaxAI/MiniMax-M3": {
-    "provider": "huggingface",
-    "base_model": "MiniMax-M3",
-    "mode": "chat",
-    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/parasail/MiniMaxAI/MiniMax-M3": {
-    "provider": "huggingface",
-    "base_model": "MiniMax-M3",
-    "mode": "chat",
-    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_vision": true
-  },
-  "huggingface/coreweave/moonshotai/Kimi-K2.7-Code": {
-    "provider": "huggingface",
-    "base_model": "Kimi-K2.7-Code",
-    "mode": "chat",
-    "source": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
-  },
-  "huggingface/inceptron/moonshotai/Kimi-K2.7-Code": {
-    "provider": "huggingface",
-    "base_model": "Kimi-K2.7-Code",
-    "mode": "chat",
-    "source": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true,
-    "supports_vision": true
   },
   "huggingface/fireworks-ai/Qwen/Qwen3.8-2.4T-A95B": {
     "provider": "huggingface",
@@ -1300703,16 +1301786,17 @@
     "supports_tool_choice": true,
     "supports_response_schema": true
   },
-  "huggingface/featherless-ai/XiaomiMiMo/MiMo-V2.6-Flash-MOPD": {
+  "huggingface/deepinfra/inclusionAI/LingSante-3.1-air-VL": {
     "provider": "huggingface",
-    "base_model": "MiMo-V2.6-Flash-MOPD",
+    "base_model": "LingSante-3.1-air-VL",
     "mode": "chat",
-    "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
-    "max_input_tokens": 1048576,
-    "max_tokens": 1048576,
+    "source": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+    "max_input_tokens": 131072,
+    "max_tokens": 131072,
     "supports_function_calling": true,
     "supports_tool_choice": true,
-    "supports_response_schema": true
+    "supports_response_schema": true,
+    "supports_vision": true
   },
   "huggingface/parasail/Gryphe/MythoMax-L2-13b": {
     "provider": "huggingface",
@@ -1300721,6 +1301805,15 @@
     "source": "https://huggingface.co/Gryphe/MythoMax-L2-13b",
     "max_input_tokens": 4096,
     "max_tokens": 4096,
+    "supports_response_schema": true
+  },
+  "huggingface/nextbit/google/gemma-2-27b-it": {
+    "provider": "huggingface",
+    "base_model": "gemma-2-27b-it",
+    "mode": "chat",
+    "source": "https://huggingface.co/google/gemma-2-27b-it",
+    "max_input_tokens": 8192,
+    "max_tokens": 8192,
     "supports_response_schema": true
   },
   "huggingface/parasail/Qwen/Qwen2.5-VL-72B-Instruct": {
@@ -1300754,6 +1301847,17 @@
     "max_tokens": 131072,
     "supports_response_schema": true
   },
+  "huggingface/nebius/Qwen/Qwen3-30B-A3B-Instruct-2507": {
+    "provider": "huggingface",
+    "base_model": "Qwen3-30B-A3B-Instruct-2507",
+    "mode": "chat",
+    "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true
+  },
   "huggingface/amazon-bedrock/moonshotai/Kimi-K2.5": {
     "provider": "huggingface",
     "base_model": "Kimi-K2.5",
@@ -1300763,6 +1301867,18 @@
     "max_tokens": 262144,
     "supports_function_calling": true,
     "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "huggingface/azure/moonshotai/Kimi-K2.5": {
+    "provider": "huggingface",
+    "base_model": "Kimi-K2.5",
+    "mode": "chat",
+    "source": "https://huggingface.co/moonshotai/Kimi-K2.5",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
     "supports_vision": true
   },
   "huggingface/digitalocean/MiniMaxAI/MiniMax-M2.5": {
@@ -1300798,13 +1301914,13 @@
     "supports_function_calling": true,
     "supports_tool_choice": true
   },
-  "huggingface/coreweave/ibm-granite/granite-4.2-8b": {
+  "huggingface/featherless-ai/XiaomiMiMo/MiMo-V2.6-Flash-MOPD": {
     "provider": "huggingface",
-    "base_model": "granite-4.2-8b",
+    "base_model": "MiMo-V2.6-Flash-MOPD",
     "mode": "chat",
-    "source": "https://huggingface.co/ibm-granite/granite-4.2-8b",
-    "max_input_tokens": 131072,
-    "max_tokens": 131072,
+    "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+    "max_input_tokens": 1048576,
+    "max_tokens": 1048576,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
@@ -1300816,17 +1301932,6 @@
     "source": "https://huggingface.co/Sao10K/L3-8B-Lunaris-v1",
     "max_input_tokens": 8192,
     "max_tokens": 8192,
-    "supports_response_schema": true
-  },
-  "huggingface/cohere/CohereLabs/c4ai-command-r-08-2024": {
-    "provider": "huggingface",
-    "base_model": "c4ai-command-r-08-2024",
-    "mode": "chat",
-    "source": "https://huggingface.co/CohereLabs/c4ai-command-r-08-2024",
-    "max_input_tokens": 128000,
-    "max_tokens": 128000,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
     "supports_response_schema": true
   },
   "huggingface/cohere/CohereLabs/c4ai-command-r-plus-08-2024": {
@@ -1300887,17 +1301992,6 @@
     "source": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507",
     "max_input_tokens": 131072,
     "max_tokens": 131072,
-    "supports_function_calling": true,
-    "supports_tool_choice": true,
-    "supports_response_schema": true
-  },
-  "huggingface/nebius/Qwen/Qwen3-30B-A3B-Instruct-2507": {
-    "provider": "huggingface",
-    "base_model": "Qwen3-30B-A3B-Instruct-2507",
-    "mode": "chat",
-    "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507",
-    "max_input_tokens": 262144,
-    "max_tokens": 262144,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true
@@ -1300994,6 +1302088,18 @@
     "source": "https://huggingface.co/RekaAI/reka-edge-2603",
     "max_input_tokens": 16384,
     "max_tokens": 16384,
+    "supports_function_calling": true,
+    "supports_tool_choice": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "huggingface/azure/moonshotai/Kimi-K2.6": {
+    "provider": "huggingface",
+    "base_model": "Kimi-K2.6",
+    "mode": "chat",
+    "source": "https://huggingface.co/moonshotai/Kimi-K2.6",
+    "max_input_tokens": 262144,
+    "max_tokens": 262144,
     "supports_function_calling": true,
     "supports_tool_choice": true,
     "supports_response_schema": true,
@@ -1302047,80 +1303153,6 @@
       "mx-central-1"
     ]
   },
-  "cloudflare/workers-ai/@cf/cloudflare/clairic-flash": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 65536,
-    "max_output_tokens": 65536,
-    "max_tokens": 65536,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": false,
-    "supports_response_schema": true,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/cloudflare/clairic-flash": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 65536,
-    "max_output_tokens": 65536,
-    "max_tokens": 65536,
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_vision": true,
-    "supports_function_calling": false,
-    "supports_response_schema": true,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
-  "cloudflare/workers-ai/@cf/daily-co/phonellm-mini-alpha-2": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 262140,
-    "max_output_tokens": 262140,
-    "max_tokens": 262140,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_reasoning": false,
-    "provider": "cloudflare"
-  },
-  "workers-ai/workers-ai/@cf/daily-co/phonellm-mini-alpha-2": {
-    "base_model": "cloudflare/workers-ai/",
-    "mode": "chat",
-    "source": "https://models.dev/api.json",
-    "max_input_tokens": 262140,
-    "max_output_tokens": 262140,
-    "max_tokens": 262140,
-    "supported_modalities": [
-      "text"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_function_calling": true,
-    "supports_reasoning": false,
-    "provider": "workers-ai"
-  },
   "cloudflare/workers-ai/@cf/thinkingmachines/inkling-2-small": {
     "base_model": "cloudflare/workers-ai/",
     "mode": "chat",
@@ -1302231,6 +1303263,80 @@
       "high",
       "max"
     ],
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/daily-co/phonellm-mini-alpha-2": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 262140,
+    "max_output_tokens": 262140,
+    "max_tokens": 262140,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/daily-co/phonellm-mini-alpha-2": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 262140,
+    "max_output_tokens": 262140,
+    "max_tokens": 262140,
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": false,
+    "provider": "workers-ai"
+  },
+  "cloudflare/workers-ai/@cf/cloudflare/clairic-flash": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 65536,
+    "max_output_tokens": 65536,
+    "max_tokens": 65536,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": false,
+    "supports_response_schema": true,
+    "supports_reasoning": false,
+    "provider": "cloudflare"
+  },
+  "workers-ai/workers-ai/@cf/cloudflare/clairic-flash": {
+    "base_model": "cloudflare/workers-ai/",
+    "mode": "chat",
+    "source": "https://models.dev/api.json",
+    "max_input_tokens": 65536,
+    "max_output_tokens": 65536,
+    "max_tokens": 65536,
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_vision": true,
+    "supports_function_calling": false,
+    "supports_response_schema": true,
+    "supports_reasoning": false,
     "provider": "workers-ai"
   },
   "azure/cohere-embed-v-4-0": {
@@ -1305155,6 +1306261,7 @@
     "provider": "vertex_ai",
     "base_model": "gpt-6.2-sol",
     "mode": "chat",
+    "supports_custom_tools": true,
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "regional_endpoint_uplift_multiplier": 1.1,
@@ -1305166,6 +1306273,7 @@
   "vertex_ai/gpt-6.2-astra": {
     "provider": "vertex_ai",
     "base_model": "gpt-6.2-astra",
+    "supports_custom_tools": true,
     "mode": "chat",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
@@ -1305186,49 +1306294,6 @@
       "us": 1.1
     },
     "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
-  },
-  "vertex_ai/meta/muse-ember-1.1": {
-    "base_model": "muse-ember-1.1",
-    "default_reasoning_effort": "max",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 524288,
-    "mode": "responses",
-    "provider": "vertex_ai",
-    "reasoning_effort_levels": [
-      "minimal",
-      "low",
-      "medium",
-      "high",
-      "xhigh",
-      "max"
-    ],
-    "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/meta/muse-ember-1-1",
-    "supported_endpoints": [
-      "/v1/responses"
-    ],
-    "supported_modalities": [
-      "text",
-      "image"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supported_regions": [
-      "global"
-    ],
-    "supports_forced_tool_choice": false,
-    "supports_function_calling": true,
-    "supports_max_reasoning_effort": true,
-    "supports_minimal_reasoning_effort": true,
-    "supports_native_structured_output": true,
-    "supports_none_reasoning_effort": false,
-    "supports_pdf_input": false,
-    "supports_reasoning": true,
-    "supports_reasoning_effort": true,
-    "supports_response_schema": true,
-    "supports_tool_choice": false,
-    "supports_vision": true,
-    "supports_xhigh_reasoning_effort": true
   },
   "vertex_ai/muse-ember-1.1": {
     "base_model": "muse-ember-1.1",
@@ -1305273,8 +1306338,21 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true
   },
+  "vertex_ai/gpt-6.3-astra": {
+    "provider": "vertex_ai",
+    "base_model": "gpt-6.3-astra",
+    "mode": "chat",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "regional_endpoint_uplift_multiplier": 1.1,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "supports_custom_tools": true,
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+  },
   "gemini-3.1-flash-live-preview": {
-    "successor_model": "gemini/gemini-4-live",
+    "successor_model": "gemini/gemini-live-1",
     "max_input_tokens": 131072,
     "max_output_tokens": 65536,
     "mode": "realtime",
